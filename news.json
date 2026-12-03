@@ -1,5 +1,22 @@
 [
  {
+  "date": "2026-12-03",
+  "type": "update",
+  "title": "Tight Lines 0.45: music and real sounds",
+  "message": "Tight Lines now has a soundtrack and recorded sound effects. Gentle acoustic music plays on the river and lake, there's a country tune at the inn, quieter music in the evening, moodier tracks in bad weather, and a tense score when you hook something legendary.",
+  "changes": [
+   {
+    "game": "Tight Lines",
+    "items": [
+     "Music that changes with where you are, the weather and big fights, fading smoothly between tracks (0.45)",
+     "Recorded splashes, bubbles, flapping fish, coins and a thump into the keep net, plus level-up and new-species jingles (0.45)",
+     "Lapping lake water, waves at the coast, birdsong, woodland rain and a creaking boat (0.45)",
+     "New Music volume in Settings. At 0% no music is downloaded (0.45)"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-11-26",
   "type": "update",
   "title": "Meet K-Buks: one currency for every Kralnu game",
