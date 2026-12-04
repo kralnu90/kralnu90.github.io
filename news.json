@@ -2,6 +2,20 @@
  {
   "date": "2026-12-04",
   "type": "update",
+  "title": "Tabletop Racing 2.1.1: install fix",
+  "message": "A quick fix: the Install button no longer hangs around once you've installed the game.",
+  "changes": [
+   {
+    "game": "Tabletop Racing",
+    "items": [
+     "The Install button now hides once the game is installed, and when you play from your home screen (2.1.1)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "type": "update",
   "title": "Tabletop Racing 2.1: clutter and landscape",
   "message": "The tracks got messier. Fallen pencils, rulers, screwdrivers and dominoes now block part of the road, loose bits can be shoved out of the way, and there's a new landscape mode with touch buttons you can move and resize.",
   "changes": [
