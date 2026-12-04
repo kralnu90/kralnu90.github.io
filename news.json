@@ -2,6 +2,25 @@
  {
   "date": "2026-12-04",
   "type": "update",
+  "title": "Tabletop Racing 2.1: clutter and landscape",
+  "message": "The tracks got messier. Fallen pencils, rulers, screwdrivers and dominoes now block part of the road, loose bits can be shoved out of the way, and there's a new landscape mode with touch buttons you can move and resize.",
+  "changes": [
+   {
+    "game": "Tabletop Racing",
+    "items": [
+     "Cars no longer roll backwards on the grid before the start (2.1.0)",
+     "Fallen pencils and a ruler on the desk, screwdrivers and a spanner on the bench, dominoes on the games table (2.1.0)",
+     "Erasers, paperclips, drawing pins, bolts, nuts, washers, dice, chips and meeples you can knock around (2.1.0)",
+     "Slow patches of pencil shavings, sawdust and popcorn (2.1.0)",
+     "Landscape mode, and touch buttons you can move and resize, with separate layouts for portrait and landscape (2.1.0)",
+     "Rivals now steer around everything in their way (2.1.0)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "type": "update",
   "title": "New on the workbench: Tabletop Racing",
   "message": "A top-down toy car racer is now on the WIP page. Race across a study desk, a workshop bench and a game-night table, drift for boosts and win a Grand Prix. It's an early build, so expect changes, and the review button is in the More menu.",
   "changes": [
