@@ -2,6 +2,20 @@
  {
   "date": "2026-12-04",
   "type": "update",
+  "title": "Tabletop Racing 2.1.2: full screen",
+  "message": "Tabletop Racing now goes full screen and hides your phone's time, signal and battery bar, in portrait and landscape. It's on by default and you can switch it off in Settings.",
+  "changes": [
+   {
+    "game": "Tabletop Racing",
+    "items": [
+     "Full screen mode, on by default (Settings › Full screen) (2.1.2)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "type": "update",
   "title": "Tabletop Racing 2.1.1: install fix",
   "message": "A quick fix: the Install button no longer hangs around once you've installed the game.",
   "changes": [
