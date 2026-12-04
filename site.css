@@ -468,3 +468,16 @@ body.wip{--ground:#16141d;--turf:#211e2b;--line:#3a3547;--chalk:#ece3cc;--mist:#
 .idm .feat li::before{background:#d0702c;border-radius:1px;width:8px;height:8px}
 .idm .fact{background:rgba(0,0,0,.35);border-color:#4a3a2c;color:#efe6d6}
 .idm .btn.gold{background:#d9b54a;border-color:#d9b54a;color:#1d1406}
+
+/* Tabletop Racing */
+.game.tgp{background:radial-gradient(70% 90% at 100% 0%,rgba(255,207,58,.16),transparent 60%),linear-gradient(150deg,#7a4a26,#2e1a0d 70%);border-color:#8f5a2f;color:#fff3dc}
+.tgp .tagline{color:#ffcf3a}
+.tgp h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800}
+.tgp h3 span{color:#ff7a1a}
+.tgp .feat li{color:#fff3dc}
+.tgp .feat li::before{background:repeating-conic-gradient(#1b1b1b 0 25%,#fff 0 50%) 0 0/5px 5px;border-radius:1px;width:10px;height:10px}
+.tgp .fact{background:rgba(0,0,0,.3);border-color:#8f5a2f;color:#fff3dc}
+.tgp .btn.gold{background:#ff7a1a;border-color:#ff7a1a;color:#fff}
+.tgp .latest{border-left-color:#ff7a1a;color:#f3dcb4}
+.tgp .phone{background:#1a0f08}
+.change.tgp{background:linear-gradient(150deg,rgba(122,74,38,.92),rgba(46,26,13,.92))} .change.tgp h4{color:#ffcf3a}

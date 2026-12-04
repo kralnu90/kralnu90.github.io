@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-04",
+  "type": "update",
+  "title": "New on the workbench: Tabletop Racing",
+  "message": "A top-down toy car racer is now on the WIP page. Race across a study desk, a workshop bench and a game-night table, drift for boosts and win a Grand Prix. It's an early build, so expect changes, and the review button is in the More menu.",
+  "changes": [
+   {
+    "game": "Tabletop Racing",
+    "items": [
+     "Three tracks: Study Desk, Workshop Bench and Game Night (2.0.0)",
+     "Drift boosts, boost pads, coffee spills and rails that bounce you off (2.0.0)",
+     "Grand Prix, Quick Race and Time Trial with a ghost car (2.0.0)",
+     "Garage with six cars and eight paints, bought with K-Buks (2.0.0)",
+     "Touch, tilt, keyboard and gamepad controls; install it to play offline (2.0.0)"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-03",
   "type": "update",
   "title": "Tight Lines 0.45: music and real sounds",
