@@ -2,6 +2,20 @@
  {
   "date": "2026-12-05",
   "type": "update",
+  "title": "Grand Tabletop Compendium: now on Android too",
+  "message": "The Compendium's Android app is out. Download the APK from the releases page on your phone and open it: every game and all the music are inside, so it plays offline from the first launch.",
+  "changes": [
+   {
+    "game": "Grand Tabletop Compendium",
+    "items": [
+     "Android app (APK) added to the 1.16.0 release, alongside the Linux .deb and AppImage"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "type": "update",
   "title": "Grand Tabletop Compendium 1.16.0: now an app for Linux",
   "message": "The Compendium is now a proper Linux app (.deb for Pop!_OS, Ubuntu, Debian and Mint, plus an AppImage), with every game and all the music inside so it plays offline from the first launch. The Android app is on the way.",
   "changes": [
