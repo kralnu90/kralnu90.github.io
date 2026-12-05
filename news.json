@@ -2,6 +2,23 @@
  {
   "date": "2026-12-05",
   "type": "update",
+  "title": "Tabletop Racing 2.2: Daily Races and things to spend your K-Buks on",
+  "message": "Three new Daily Races land every day, on Easy, Normal and Hard, each with its own twist. Win medals, build a streak, and spend your K-Buks in the Garage on upgrades and liveries, or unlock Reverse and Night versions of the tracks.",
+  "changes": [
+   {
+    "game": "Tabletop Racing",
+    "items": [
+     "Daily Races: three a day, each with a twist like lights out, no drifting or a borrowed car, with medals and a streak bonus (2.2.0)",
+     "Garage upgrades: tyres, motor and gearing, three levels each (2.2.0)",
+     "Five liveries and five boost-flame colours (2.2.0)",
+     "Unlock Reverse and Night versions of every track; Night races run on headlights (2.2.0)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "type": "update",
   "title": "Grand Tabletop Compendium: now on Android too",
   "message": "The Compendium's Android app is out. Download the APK from the releases page on your phone and open it: every game and all the music are inside, so it plays offline from the first launch.",
   "changes": [
