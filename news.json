@@ -2,6 +2,24 @@
  {
   "date": "2026-12-05",
   "type": "update",
+  "title": "Tabletop Racing 2.6: build your own track",
+  "message": "Draw a loop with your finger and it becomes a real circuit. Pick the desk, the workbench, the felt, or snap a photo of your own table and race on it. Decorate it, name it, set records on it and share it with a friend by code.",
+  "changes": [
+   {
+    "game": "Tabletop Racing",
+    "items": [
+     "My Tracks: up to 8 hand-drawn circuits (2.6.0)",
+     "Photo tracks: race on a picture of your real table (2.6.0)",
+     "Decorate with props, a rubber duck or toy bricks, and pick a track colour (2.6.0)",
+     "Share and import tracks with a code (2.6.0)",
+     "Quick race, time trial and drift on your own tracks (2.6.0)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "type": "update",
   "title": "Tabletop Racing 2.5: toy motors",
   "message": "Every car now runs on a real toy motor, each with its own trick. Battery cars top up on blue charger pads, pull-backs wind up when you hold the brake, wind-ups store your drifts for the straights and flywheels reward clean driving. Swap motors and fit gadgets in the Garage's new Mods tab.",
   "changes": [
