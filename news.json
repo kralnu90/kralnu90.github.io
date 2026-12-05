@@ -2,6 +2,23 @@
  {
   "date": "2026-12-05",
   "type": "update",
+  "title": "Tabletop Racing 2.5: toy motors",
+  "message": "Every car now runs on a real toy motor, each with its own trick. Battery cars top up on blue charger pads, pull-backs wind up when you hold the brake, wind-ups store your drifts for the straights and flywheels reward clean driving. Swap motors and fit gadgets in the Garage's new Mods tab.",
+  "changes": [
+   {
+    "game": "Tabletop Racing",
+    "items": [
+     "Four motor types: Battery, Pull-back, Wind-up and Flywheel (2.5.0)",
+     "Charger pads on every track for battery cars (2.5.0)",
+     "Garage Mods: motor kits and gadgets (Magnet, Lolly-stick spoiler, Big cell, Eraser bumper) (2.5.0)",
+     "Upgrades are now toy parts: rubber-band tyres, a bigger motor and a gear set (2.5.0)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "type": "update",
   "title": "Tabletop Racing 2.4: the table fights back",
   "message": "The living table is here. Mid-race, a giant hand might plonk a mug on the track, the cat might take a swipe at you, a phone can buzz the cars sideways, coffee gets knocked over and the lights can go out. Every event is flagged first, and you can turn it up or off in Settings.",
   "changes": [
