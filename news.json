@@ -1,5 +1,20 @@
 [
  {
+  "date": "2026-12-05",
+  "type": "update",
+  "title": "Grand Tabletop Compendium 1.15.0: parlour music",
+  "message": "The parlour has real music now. Nine tracks of lounge, jazz, piano, acoustic and waltzes play in a shuffled loop while you play, and they work offline once they've played.",
+  "changes": [
+   {
+    "game": "Grand Tabletop Compendium",
+    "items": [
+     "Nine music tracks in a shuffled loop (1.15.0)",
+     "Settings: choose Parlour tracks or the old music box, see what's playing, and Skip (1.15.0)"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-04",
   "type": "update",
   "title": "Tabletop Racing 2.1.2: full screen",
