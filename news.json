@@ -2,6 +2,21 @@
  {
   "date": "2026-12-05",
   "type": "update",
+  "title": "Grand Tabletop Compendium 1.16.0: now an app for Linux",
+  "message": "The Compendium is now a proper Linux app (.deb for Pop!_OS, Ubuntu, Debian and Mint, plus an AppImage), with every game and all the music inside so it plays offline from the first launch. The Android app is on the way.",
+  "changes": [
+   {
+    "game": "Grand Tabletop Compendium",
+    "items": [
+     "Linux app: .deb and AppImage on the GitHub releases page (1.16.0)",
+     "In the app, Get latest version opens the newest release, and a notice shows when one comes out (1.16.0)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "type": "update",
   "title": "Grand Tabletop Compendium 1.15.0: parlour music",
   "message": "The parlour has real music now. Nine tracks of lounge, jazz, piano, acoustic and waltzes play in a shuffled loop while you play, and they work offline once they've played.",
   "changes": [
