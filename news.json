@@ -2,6 +2,23 @@
  {
   "date": "2026-12-05",
   "type": "update",
+  "title": "Tabletop Racing 2.3: Race Modes",
+  "message": "Four new ways to race. Sprint across three new point-to-point courses, go head to head in a Drag duel on a ruler, chain drifts for points, or survive a 10-lap Endurance race with tyre wear and pit stops.",
+  "changes": [
+   {
+    "game": "Tabletop Racing",
+    "items": [
+     "Sprint: three new courses, Desk Dash, Bench Run and Felt Rally (2.3.0)",
+     "Drag: launch on green and nail your gear changes (2.3.0)",
+     "Drift: build a multiplier with long drift chains, and a bump breaks it (2.3.0)",
+     "Endurance: 10 laps with tyre wear, battery drain and a pit box (2.3.0)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "type": "update",
   "title": "Tabletop Racing 2.2: Daily Races and things to spend your K-Buks on",
   "message": "Three new Daily Races land every day, on Easy, Normal and Hard, each with its own twist. Win medals, build a streak, and spend your K-Buks in the Garage on upgrades and liveries, or unlock Reverse and Night versions of the tracks.",
   "changes": [
