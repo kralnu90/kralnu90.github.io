@@ -2,6 +2,22 @@
  {
   "date": "2026-12-05",
   "type": "update",
+  "title": "Tabletop Racing 2.4: the table fights back",
+  "message": "The living table is here. Mid-race, a giant hand might plonk a mug on the track, the cat might take a swipe at you, a phone can buzz the cars sideways, coffee gets knocked over and the lights can go out. Every event is flagged first, and you can turn it up or off in Settings.",
+  "changes": [
+   {
+    "game": "Tabletop Racing",
+    "items": [
+     "A hand puts mugs down on the track and later comes back for them (2.4.0)",
+     "Cat paw swipes, phone buzzes, coffee knocked over and lights-out moments (2.4.0)",
+     "Living table setting (Off / Some / Lots) and a new Busy table daily twist (2.4.0)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "type": "update",
   "title": "Tabletop Racing 2.3: Race Modes",
   "message": "Four new ways to race. Sprint across three new point-to-point courses, go head to head in a Drag duel on a ruler, chain drifts for points, or survive a 10-lap Endurance race with tyre wear and pit stops.",
   "changes": [
