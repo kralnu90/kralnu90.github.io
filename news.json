@@ -1,5 +1,24 @@
 [
  {
+  "date": "2026-12-09",
+  "type": "update",
+  "title": "Crystal Circuit 1.10.2: fights reworked",
+  "message": "Crystal Circuit's fights have been reworked from the ground up. Magic is a tool, not a main weapon, healing is capped, and every class fights differently — then check the new battle report to see exactly how you did.",
+  "changes": [
+   {
+    "game": "Crystal Circuit",
+    "items": [
+     "Fights reworked: spells cost more, each has its own cooldown, and nothing refills MP in a fight except Ethers (1.10.0)",
+     "Monk Chi Prayer replaces Chi Dash, Ranger arrows are faster and harder, and Guardian Bulwark replaces Bash (1.10.0)",
+     "Enemies are quicker, with flankers, hunters and Brutes that dash in to close the gap (1.10.0)",
+     "Battle report after every fight: damage by source, damage taken, guards and dodges, healing, MP and a health graph (1.10.1)",
+     "Button size and a drag-to-move button layout editor in Settings (1.10.0)",
+     "Guard Charm now strengthens Bulwark for Guardians, Cure costs full MP on Mage, and the battle report button stays reachable on the board (1.10.2)"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-05",
   "type": "update",
   "title": "Tabletop Racing 2.6: build your own track",
