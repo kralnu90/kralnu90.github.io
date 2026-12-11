@@ -1,6 +1,22 @@
 [
  {
   "date": "2026-12-11",
+  "type": "update",
+  "title": "What's For Dinner? 0.4: snap your fridge",
+  "message": "Take a photo of your fridge or cupboard and What's For Dinner? suggests the ingredients it can see. Tap the right ones to add them, then find recipes. It all happens on your phone, so your photo is never uploaded. The food spotter is a one-off download of about 26 MB, then it works offline.",
+  "changes": [
+   {
+    "game": "What's For Dinner?",
+    "items": [
+     "Snap your fridge: photo in, tap-to-add ingredient suggestions out (0.4.0)",
+     "Works on your phone with no uploads, and offline after a one-off download (0.4.0)",
+     "Remove the food spotter in Settings to free up space (0.4.0)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-11",
   "type": "announcement",
   "title": "New: an Apps section, and our first app, What's For Dinner?",
   "message": "Kralnu Games isn't only games any more. The new Apps section is for handy little tools, and the first one is What's For Dinner?, a mate's idea (cheers, Deepercuts). Pick what's in your fridge, tap one button, and it searches proper recipe sites with your ingredients already filled in. Free, no ads, no sign-ups, and it works offline.",
