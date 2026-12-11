@@ -9,6 +9,10 @@ The home page for Kralnu Games: free indie games you play in your browser.
 - [Tight Lines](https://kralnugames.com/tight-lines/): a survival fishing adventure
 - [The Grand Tabletop Compendium](https://kralnugames.com/grand-compendium/): thirty-one parlour, family, pub and word games in one
 
+Apps:
+
+- [What's For Dinner?](https://kralnugames.com/whats-to-cook/): pick what's in the fridge, get recipe searches (idea by Deepercuts)
+
 ☕ [Support on Ko-fi](https://ko-fi.com/kralnu90)
 
 © 2026 kralnu90. All rights reserved.
@@ -18,6 +22,7 @@ The home page for Kralnu Games: free indie games you play in your browser.
 - `index.html` — front page: three doorways, all news, about
 - `play/` — fun games (Fairway Tales, Tight Lines, Solaris Gambit, Metropolitan Misadventure, The Grand Tabletop Compendium)
 - `learn/` — learn-to-code games (Python Kitchen, Garage Code, Python Quest, Terminal Apprentice)
-- `kids/` — games for young children (coming soon)
-- `site.css` — shared styles; each section sets its own theme with a body class (`play`, `learn`, `kids`)
+- `kids/` — games for young children (Peekaboo Meadow)
+- `apps/` — handy non-game apps (What's For Dinner?)
+- `site.css` — shared styles; each section sets its own theme with a body class (`play`, `learn`, `kids`, `apps`)
 - `news.js` + `news.json` — news on every page. A section's `<section id="news" data-games="...">` only shows posts about its games.

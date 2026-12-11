@@ -14,10 +14,12 @@
   --gc-a:#2a3440; --gc-b:#12171d; --gc-orange:#ef7434; --gc-yellow:#f3c614;
   --tl-a:#1f4a52; --tl-b:#0d1f22; --tl-brass:#dcaa48; --tl-float:#e3593c;
   /* section colours, used by the nav and the doorways on every page */
-  --play:#ffb347; --learn:#f0912e; --kids:#ffd23f; --wip:#9ad3cf;
+  --play:#ffb347; --learn:#f0912e; --kids:#ffd23f; --apps:#7fb2ff; --wip:#9ad3cf;
+  --wfd-a:#4a2a18; --wfd-b:#1a110b; --wfd-orange:#fb923c;
 }
 body.play{--ground:#110e19;--turf:#1b1727;--line:#33294a;--chalk:#f2edf8;--mist:#b4a9c8;--flag:#ffb347;--flag-ink:#24160a}
 body.learn{--ground:#0d1b29;--turf:#132637;--line:#284560;--chalk:#eaf1f7;--mist:#9db3c8;--flag:#f0912e;--flag-ink:#1f1206;--display:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif}
+body.apps{--ground:#0f1622;--turf:#172131;--line:#2a3a54;--chalk:#ecf1f8;--mist:#a3b2c8;--flag:#7fb2ff;--flag-ink:#0b1424}
 body.kids{color-scheme:light;--ground:#fff8e6;--turf:#ffffff;--line:#f0dfb4;--chalk:#2b2a3d;--mist:#6a6880;--flag:#ff6b4a;--flag-ink:#ffffff;--display:"Fredoka","Trebuchet MS",system-ui,sans-serif}
 
 *,*::before,*::after{box-sizing:border-box}
@@ -40,7 +42,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .nav-links{display:flex;gap:6px}
 .nl{display:inline-flex;align-items:center;gap:7px;text-decoration:none;font:800 14px/1 var(--body);padding:9px 12px;border-radius:999px;border:1px solid transparent;color:var(--mist)}
 .nl::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor;opacity:.9}
-.nl.play::before{background:var(--play)} .nl.learn::before{background:var(--learn)} .nl.kids::before{background:var(--kids)} .nl.wip::before{background:var(--wip)}
+.nl.play::before{background:var(--play)} .nl.learn::before{background:var(--learn)} .nl.kids::before{background:var(--kids)} .nl.apps::before{background:var(--apps)} .nl.wip::before{background:var(--wip)}
 .nl:hover{color:var(--chalk);border-color:var(--line)}
 .nl[aria-current="page"]{color:var(--chalk);border-color:var(--line);background:var(--turf)}
 body.kids .nl.kids::before{background:#ffb703}
@@ -481,3 +483,35 @@ body.wip{--ground:#16141d;--turf:#211e2b;--line:#3a3547;--chalk:#ece3cc;--mist:#
 .tgp .latest{border-left-color:#ff7a1a;color:#f3dcb4}
 .tgp .phone{background:#1a0f08}
 .change.tgp{background:linear-gradient(150deg,rgba(122,74,38,.92),rgba(46,26,13,.92))} .change.tgp h4{color:#ffcf3a}
+
+/* ---------- Apps section ---------- */
+.apps-hero{background:radial-gradient(60% 90% at 85% 0%,rgba(127,178,255,.22),transparent 62%),radial-gradient(45% 70% at 5% 100%,rgba(251,146,60,.10),transparent 60%),linear-gradient(180deg,#18243a,var(--ground))}
+.apps-hero h1{font-weight:800;font-size:clamp(44px,8vw,80px);line-height:1}
+.apps-hero h1 span{color:#7fb2ff}
+.apps-hero .eyebrow{color:#fb923c}
+.apps-hero .wrap{padding-bottom:clamp(48px,8vw,80px)}
+body.apps .soon{font-family:var(--body);font-weight:800;background:var(--turf);border:1px solid var(--line);color:var(--chalk);box-shadow:none;text-decoration:none}
+body.apps .soon:hover{border-color:var(--flag)}
+body.apps .parents{border:1px dashed var(--line);background:var(--turf)}
+body.apps .parents h2{color:var(--chalk)} body.apps .parents p{color:var(--mist)} body.apps .parents b{color:var(--chalk)}
+
+/* What's For Dinner?: warm kitchen-at-night card with the app's orange */
+.game.wfd{background:radial-gradient(90% 120% at 100% 0%,rgba(251,146,60,.18),transparent 60%),linear-gradient(150deg,var(--wfd-a),var(--wfd-b) 70%);border-color:#5a3a26}
+.wfd .tagline{color:var(--wfd-orange)}
+.wfd h3 span{color:var(--wfd-orange)}
+.wfd .feat li::before{background:var(--wfd-orange)}
+.wfd .btn.gold{background:var(--wfd-orange);border-color:var(--wfd-orange);color:#1c1b1a}
+.wfd .latest{border-color:var(--wfd-orange)}
+.wfd .phone{background:#1c1b1a;box-shadow:0 18px 40px rgba(0,0,0,.5),0 0 60px rgba(251,146,60,.16),inset 0 0 0 1px rgba(255,255,255,.08)}
+.change.wfd{background:linear-gradient(150deg,rgba(74,42,24,.9),rgba(26,17,11,.9))} .change.wfd h4{color:var(--wfd-orange)}
+.qp.wfd{--qa:var(--wfd-a);--qb:var(--wfd-b);--qc:var(--wfd-orange)}
+
+/* Apps door on the home page */
+.doors.four{grid-template-columns:repeat(2,minmax(0,1fr))}
+.door.apps{background:radial-gradient(90% 80% at 100% 0%,rgba(127,178,255,.24),transparent 60%),linear-gradient(160deg,#1d2c46,#0f1622 80%);border-color:#33496d;color:#ecf1f8}
+.door.apps h3{color:#ecf1f8} .door.apps h3 span{color:#7fb2ff}
+.door.apps .count{color:#fb923c} .door.apps li{background:rgba(127,178,255,.12);border:1px solid rgba(127,178,255,.3)}
+.door.apps .go{color:#a9c9ff}
+@media (max-width:860px){.doors.four{grid-template-columns:1fr}}
+@media (max-width:420px){.nav-in{gap:8px}.nav-links{gap:2px}.nl{padding:8px 7px;gap:5px;font-size:13px}}
+@media (max-width:350px){.nl::before{display:none}.nl{padding:8px 6px}}

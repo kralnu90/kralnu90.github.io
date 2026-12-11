@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-11",
+  "type": "announcement",
+  "title": "New: an Apps section, and our first app, What's For Dinner?",
+  "message": "Kralnu Games isn't only games any more. The new Apps section is for handy little tools, and the first one is What's For Dinner?, a mate's idea (cheers, Deepercuts). Pick what's in your fridge, tap one button, and it searches proper recipe sites with your ingredients already filled in. Free, no ads, no sign-ups, and it works offline.",
+  "changes": [
+   {
+    "game": "What's For Dinner?",
+    "items": [
+     "Pick a main, a carb and a veg, or type your own if it's not on the list (0.3.0)",
+     "Add up to 3 more ingredients of your own (0.3.0)",
+     "One tap searches BBC Good Food, Allrecipes, Jamie Oliver and Tesco Real Food (0.1.0)",
+     "Short of something? Find your nearest supermarket on the map (0.1.0)",
+     "Light and dark themes, bigger text option, remembers your picks, installs and works offline (0.2.0)"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-09",
   "type": "update",
   "title": "Crystal Circuit 1.10.2: fights reworked",
