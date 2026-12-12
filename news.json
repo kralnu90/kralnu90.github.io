@@ -1,5 +1,24 @@
 [
  {
+  "date": "2026-12-12",
+  "type": "update",
+  "title": "Crystal Circuit 1.12: your rivals talk",
+  "message": "The rivals have found their voices. Brann laughs it off, Sera looks down her nose, Ilko apologises while he robs you, and Orla barely speaks at all. They gloat when they take the lead, grumble when they fall behind, taunt each other with their cards, and tell you when you've become their top grudge. Don't fancy the chatter? Turn it off in Settings.",
+  "changes": [
+   {
+    "game": "Crystal Circuit",
+    "items": [
+     "Eight rivals, eight personalities: lines for the lead, last place, doubles, wipes, traps, Pass the Buck, grudges and the podium (1.12.0)",
+     "Rival decks have their say when cards land on you, and rivals taunt each other with them too (1.12.1)",
+     "Class heroes shout as they fight in the Gauntlet, the Proving Hall and Colosseum duels, and the Gauntlet has opponent intros and a herald (1.12.0)",
+     "Boss rounds get a word from the pack before the fight (1.12.0)",
+     "New Rival chatter setting to switch it all off (1.12.0)",
+     "Achievements: fifteen to unlock across circuits, Story, Cups and the Gauntlet, each with a title for your hero card (1.11.0)"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-11",
   "type": "update",
   "title": "What's For Dinner? 0.4: snap your fridge",
