@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-16",
+  "type": "announcement",
+  "title": "New in Learn: HTML Teacher",
+  "message": "A new one for the workshop, and a bit different: HTML, the stuff every browser game is built from. Eight short Beginner lessons, each with a live preview you can poke at as you type, tag buttons so you're not hunting for angle brackets on a phone keyboard, questions on real-looking game code, and a quick quiz. It finishes with a final boss: read a whole game's index.html and label every section. Free, no sign-ups, and you can install it on your phone or laptop. Intermediate and Advanced lessons are on the way.",
+  "changes": [
+   {
+    "game": "HTML Teacher",
+    "items": [
+     "8 Beginner lessons, from your first tag to divs, classes and IDs (0.1.0)",
+     "Live preview on every lesson, with tap-to-insert tag buttons and a Reset button (0.1.0)",
+     "Spot it questions on menus, leaderboards and settings screens, and a 3-question quiz per lesson (0.1.0)",
+     "Final boss: label every section of a full game index.html (0.1.0)",
+     "Install on phone or laptop, works offline (0.1.1)"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-12",
   "type": "update",
   "title": "Crystal Circuit 1.12: your rivals talk",

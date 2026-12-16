@@ -515,3 +515,20 @@ body.apps .parents h2{color:var(--chalk)} body.apps .parents p{color:var(--mist)
 @media (max-width:860px){.doors.four{grid-template-columns:1fr}}
 @media (max-width:420px){.nav-in{gap:8px}.nav-links{gap:2px}.nl{padding:8px 7px;gap:5px;font-size:13px}}
 @media (max-width:350px){.nl::before{display:none}.nl{padding:8px 6px}}
+
+/* HTML Teacher */
+.game.ht{border:1px solid #323a48;background:linear-gradient(170deg,#1f2a3d,#0c0f14 75%);padding-top:52px}
+.ht .tabbar{position:absolute;top:0;left:0;right:0;height:34px;display:flex;align-items:flex-end;padding:0 16px;background:#151a22;border-bottom:1px solid #2a3140;border-radius:inherit;border-bottom-left-radius:0;border-bottom-right-radius:0;pointer-events:none}
+.ht .tabbar span{font:600 12px/1 "JetBrains Mono",ui-monospace,monospace;color:#c9d3e3;background:#1f2a3d;border:1px solid #2a3140;border-bottom:none;border-radius:8px 8px 0 0;padding:8px 14px 7px}
+.ht .tagline{color:#5fd39b}
+.ht h3{font-family:"JetBrains Mono",ui-monospace,monospace;font-weight:600;font-size:clamp(32px,5vw,50px);line-height:1;letter-spacing:-.02em}
+.ht h3 span{color:#7cb4ff}
+.ht .bark{border-radius:4px 14px 14px 14px;color:#e8ecf2;background:#1b2029;border:1px solid #323a48}
+.ht .bark small{color:#5fd39b}
+.ht .feat li{color:#e3e8f2}
+.ht .feat li::before{content:"<>";left:0;top:.1em;width:auto;height:auto;background:none;border-radius:0;color:#7cb4ff;font:600 12px/1.5 "JetBrains Mono",ui-monospace,monospace}
+.ht .btn.gold{background:#7cb4ff;border-color:#7cb4ff;color:#0d1626}
+.ht .latest{border-color:#7cb4ff}
+.ht .phone{background:#0c0f14;box-shadow:0 18px 40px rgba(0,0,0,.5),0 0 60px rgba(124,180,255,.18),inset 0 0 0 1px rgba(255,255,255,.08)}
+.change.ht{background:linear-gradient(150deg,rgba(31,42,61,.92),rgba(12,15,20,.92))} .change.ht h4{color:#7cb4ff}
+.qp.ht{--qa:#1f2a3d;--qb:#0c0f14;--qc:#7cb4ff}
