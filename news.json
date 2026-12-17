@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-17",
+  "type": "update",
+  "title": "HTML Teacher 0.1.2: friendlier for first-timers",
+  "message": "A polish pass after the first round of testing. The lesson list now says what you'll learn in plain English, code never runs off the side of your phone, and if you get a quiz question wrong you can try that one again straight away.",
+  "changes": [
+   {
+    "game": "HTML Teacher",
+    "items": [
+     "Plain-English lesson descriptions on the home screen (0.1.2)",
+     "Long lines of code wrap instead of scrolling sideways (0.1.2)",
+     "Spot it examples only use tags you've already learned (0.1.2)",
+     "Get a quiz question wrong? See why, then try that question again (0.1.2)",
+     "Easier-to-read text, clearer buttons, and Reset only works once you've changed something (0.1.2)"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-16",
   "type": "announcement",
   "title": "New in Learn: HTML Teacher",
