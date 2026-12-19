@@ -1,6 +1,22 @@
 [
  {
   "date": "2026-12-19",
+  "type": "update",
+  "title": "Leonida Map 0.1.3: much faster offline",
+  "message": "A speed fix after the first day of testing. The map was slow, especially offline, because every map square was hunted for the long way round in the downloaded packs. Now it finds them straight away, so the map draws several times faster and the app starts quicker. Your offline packs and progress are kept, so there's no need to download anything again.",
+  "changes": [
+   {
+    "game": "Leonida Map",
+    "items": [
+     "Map squares load from your offline packs in milliseconds instead of a third of a second each (0.1.3)",
+     "Faster start-up (0.1.3)",
+     "With no signal, missing map squares are skipped straight away instead of waiting (0.1.3)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
   "type": "announcement",
   "title": "New in Apps: Leonida Map",
   "message": "Something I built for my own GTA VI playthrough, now in the Apps section. It's an unofficial, fan-made companion map of Leonida: collectibles and side activities on one zoomable map, buildings coloured by whether you can go inside, and flash cards for random events, tips, cheats and wrestling moves. Download the map pack once and it works in airplane mode. Free, no ads, no sign-ups. Not affiliated with Rockstar Games.",
