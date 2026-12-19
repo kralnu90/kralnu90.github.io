@@ -2,6 +2,25 @@
  {
   "date": "2026-12-19",
   "type": "update",
+  "title": "Crystal Circuit 1.14: a new circuit every day",
+  "message": "A big one for Crystal Circuit. There's now a Daily Circuit: ten rounds, one boss, and the same board and rivals for everyone each day. Beaten the Tyrant at level 30? Circuit+ lets that hero go again against tougher enemies for better pay. When a hero has earned a rest, they retire to the Hall of Heroes and leave something behind for the next one. And your rivals finally have faces to go with all that talking.",
+  "changes": [
+   {
+    "game": "Crystal Circuit",
+    "items": [
+     "Daily Circuit: play it as often as you like, keep your best result and share the daily code to compare with friends (1.14.0)",
+     "Circuit+: five tougher tiers, each with bigger K-Buks rewards and a Champion title (1.14.0)",
+     "Hall of Heroes: a level 30 hero leaves a Hero Soul that gives another hero a second skill. Retire earlier and some of their EXP goes to your next new hero (1.14.0)",
+     "Portraits for all eight rivals, the Gauntlet Herald, the Proving Hall challengers and every class (1.14.1)",
+     "Full sound and music: dice, cards, spells, sword hits, boss fights and the Colosseum crowd, with volume sliders in Settings (1.13.2)",
+     "Fixed: menu tiles squashed into one column, and the Roll button sticking when you started a new circuit straight after finishing one (1.14.0)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "type": "update",
   "title": "Leonida Map 0.1.3: much faster offline",
   "message": "A speed fix after the first day of testing. The map was slow, especially offline, because every map square was hunted for the long way round in the downloaded packs. Now it finds them straight away, so the map draws several times faster and the app starts quicker. Your offline packs and progress are kept, so there's no need to download anything again.",
   "changes": [
