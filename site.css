@@ -223,6 +223,7 @@ section{padding-block:48px 8px}
 .post-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;font:800 12px/1 var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--mist)}
 .post-badge{padding:6px 10px;border-radius:999px;background:var(--flag);color:var(--flag-ink);letter-spacing:.08em}
 .post h3{font-size:clamp(22px,3.4vw,28px)}
+.post-img{display:block;width:100%;max-width:640px;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px}
 .post .msg{margin:0;color:var(--chalk);opacity:.9;max-width:64ch}
 .changes{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));margin-top:4px}
 .change{border-radius:14px;padding:14px 16px;border:1px solid rgba(238,243,228,.12);background:rgba(0,0,0,.22);color:#e2ece6}

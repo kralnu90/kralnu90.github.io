@@ -1,5 +1,6 @@
 /* News for every page: reads /news.json (newest post first). To post, edit news.json on GitHub.
    <section id="news" data-games="Tight Lines|Fairway Tales"> shows only posts about those games.
+   A post can have a 16:9 picture: "image":"/file.webp" and "imageAlt":"what it shows".
    Leave data-games off to show everything. Game cards with <div class="latest" data-game="..."> get a "Latest update" line. */
 (function(){
   var GAME_CLASS = {"Crystal Circuit":"cc","Fairway Tales":"ft","Solaris Gambit":"sg","Tight Lines":"tl","Metropolitan Misadventure":"mm","Python Kitchen":"pk","Garage Code":"gc","Python Quest":"pq","Terminal Apprentice":"ta","HTML Teacher":"ht","Peekaboo Meadow":"pm","30 × to Remember":"tr","Iron Dominion":"idm","Tabletop Racing":"tgp","What's For Dinner?":"wfd","Leonida Map":"lm"};
@@ -19,6 +20,7 @@
     var t=el("time",null,niceDate(p.date)); t.dateTime=p.date||""; meta.appendChild(t);
     art.appendChild(meta);
     if(p.title) art.appendChild(el("h3",null,p.title));
+    if(p.image){ var im=el("img","post-img"); im.loading="lazy"; im.decoding="async"; im.alt=p.imageAlt||""; im.src=p.image; art.appendChild(im); }
     if(p.message) art.appendChild(el("p","msg",p.message));
     var changes=(p.changes||[]).filter(function(c){ return !filter || filter.indexOf(c.game)>=0; });
     if(changes.length){

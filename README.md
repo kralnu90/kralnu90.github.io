@@ -26,4 +26,4 @@ Apps:
 - `kids/` — games for young children (Peekaboo Meadow)
 - `apps/` — handy non-game apps (What's For Dinner?, Leonida Map)
 - `site.css` — shared styles; each section sets its own theme with a body class (`play`, `learn`, `kids`, `apps`)
-- `news.js` + `news.json` — news on every page. A section's `<section id="news" data-games="...">` only shows posts about its games.
+- `news.js` + `news.json` — news on every page. A section's `<section id="news" data-games="...">` only shows posts about its games. A post can have an optional 16:9 picture (`image` and `imageAlt`).

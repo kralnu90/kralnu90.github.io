@@ -2,6 +2,24 @@
  {
   "date": "2026-12-19",
   "type": "update",
+  "title": "Crystal Circuit 1.14.3: meet the heroes",
+  "image": "/crystal-circuit-lineup.webp",
+  "imageAlt": "Pixel-art line-up of six Crystal Circuit heroes on a floating crystal board at sunset",
+  "message": "Crystal Circuit has a new coat of paint. The heroes now gather on the title screen, every class has its own painting when you pick who to play, and a floating crystal board sits behind the menus. It all works offline, same as before.",
+  "changes": [
+   {
+    "game": "Crystal Circuit",
+    "items": [
+     "New title screen art, and a painting for each class when you make a hero (1.14.2)",
+     "Class portraits redrawn to match their paintings, with a new look for the Lancer and the Ranger (1.14.3)",
+     "A crystal board behind the menus, and a proper preview picture when you share the game (1.14.2)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "type": "update",
   "title": "Crystal Circuit 1.14: a new circuit every day",
   "message": "A big one for Crystal Circuit. There's now a Daily Circuit: ten rounds, one boss, and the same board and rivals for everyone each day. Beaten the Tyrant at level 30? Circuit+ lets that hero go again against tougher enemies for better pay. When a hero has earned a rest, they retire to the Hall of Heroes and leave something behind for the next one. And your rivals finally have faces to go with all that talking.",
   "changes": [
