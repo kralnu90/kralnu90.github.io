@@ -12,6 +12,7 @@ The home page for Kralnu Games: free indie games you play in your browser.
 Apps:
 
 - [What's For Dinner?](https://kralnugames.com/whats-to-cook/): pick what's in the fridge, get recipe searches (idea by Deepercuts)
+- [Leonida Map](https://kralnugames.com/gtavi-map/): unofficial, offline GTA VI companion map with enterable buildings, collectibles and flash cards (repo: kralnu90/gtavi-map)
 
 ☕ [Support on Ko-fi](https://ko-fi.com/kralnu90)
 
@@ -23,6 +24,6 @@ Apps:
 - `play/` — fun games (Fairway Tales, Tight Lines, Solaris Gambit, Metropolitan Misadventure, The Grand Tabletop Compendium)
 - `learn/` — learn-to-code games (Python Kitchen, Garage Code, Python Quest, Terminal Apprentice)
 - `kids/` — games for young children (Peekaboo Meadow)
-- `apps/` — handy non-game apps (What's For Dinner?)
+- `apps/` — handy non-game apps (What's For Dinner?, Leonida Map)
 - `site.css` — shared styles; each section sets its own theme with a body class (`play`, `learn`, `kids`, `apps`)
 - `news.js` + `news.json` — news on every page. A section's `<section id="news" data-games="...">` only shows posts about its games.

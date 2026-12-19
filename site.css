@@ -16,6 +16,7 @@
   /* section colours, used by the nav and the doorways on every page */
   --play:#ffb347; --learn:#f0912e; --kids:#ffd23f; --apps:#7fb2ff; --wip:#9ad3cf;
   --wfd-a:#4a2a18; --wfd-b:#1a110b; --wfd-orange:#fb923c;
+  --lm-a:#3a1220; --lm-b:#0d1117; --lm-red:#ff5a66;
 }
 body.play{--ground:#110e19;--turf:#1b1727;--line:#33294a;--chalk:#f2edf8;--mist:#b4a9c8;--flag:#ffb347;--flag-ink:#24160a}
 body.learn{--ground:#0d1b29;--turf:#132637;--line:#284560;--chalk:#eaf1f7;--mist:#9db3c8;--flag:#f0912e;--flag-ink:#1f1206;--display:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif}
@@ -505,6 +506,16 @@ body.apps .parents h2{color:var(--chalk)} body.apps .parents p{color:var(--mist)
 .wfd .phone{background:#1c1b1a;box-shadow:0 18px 40px rgba(0,0,0,.5),0 0 60px rgba(251,146,60,.16),inset 0 0 0 1px rgba(255,255,255,.08)}
 .change.wfd{background:linear-gradient(150deg,rgba(74,42,24,.9),rgba(26,17,11,.9))} .change.wfd h4{color:var(--wfd-orange)}
 .qp.wfd{--qa:var(--wfd-a);--qb:var(--wfd-b);--qc:var(--wfd-orange)}
+.game.lm{background:radial-gradient(90% 120% at 100% 0%,rgba(59,111,216,.22),transparent 60%),linear-gradient(150deg,var(--lm-a),var(--lm-b) 70%);border-color:#4a2234}
+.lm .tagline{color:var(--lm-red)}
+.lm h3 span{color:var(--lm-red)}
+.lm .feat li::before{background:var(--lm-red)}
+.lm .btn.gold{background:var(--lm-red);border-color:var(--lm-red);color:#160a0e}
+.lm .latest{border-color:var(--lm-red)}
+.lm .phone{background:#0d1117;box-shadow:0 18px 40px rgba(0,0,0,.5),0 0 60px rgba(255,90,102,.16),inset 0 0 0 1px rgba(255,255,255,.08)}
+.lm-note{font-size:.85rem;opacity:.75;margin:.6rem 0 0}
+.change.lm{background:linear-gradient(150deg,rgba(58,18,32,.9),rgba(13,17,23,.9))} .change.lm h4{color:var(--lm-red)}
+.qp.lm{--qa:var(--lm-a);--qb:var(--lm-b);--qc:var(--lm-red)}
 
 /* Apps door on the home page */
 .doors.four{grid-template-columns:repeat(2,minmax(0,1fr))}
