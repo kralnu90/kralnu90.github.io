@@ -2,6 +2,27 @@
  {
   "date": "2026-12-20",
   "type": "update",
+  "title": "Crystal Circuit 1.16: menus worth looking at",
+  "image": "/crystal-circuit-lineup.webp",
+  "imageAlt": "Pixel-art line-up of six Crystal Circuit heroes on a floating crystal board at sunset",
+  "message": "Crystal Circuit's menus have had the full treatment. Every weapon, armour and accessory now has its own painting, and weapons change colour with their tier. Building your deck is a table now: spare cards along the top, your deck fanned out below, drag cards between them — decks can be 15 to 20 cards. Equip shows your hero with a slot for each piece. And Enhance turns your gems into stars in a night sky: pluck one out and drop it into a socket. Four new accessories join the shelf, too.",
+  "changes": [
+   {
+    "game": "Crystal Circuit",
+    "items": [
+     "Painted icons for every weapon, armour and accessory; weapons tint by tier (1.16.0)",
+     "New deck table: storage across the top, deck fanned below, drag or tap to move cards (1.16.0)",
+     "Decks can now be 15 to 20 cards (1.16.0)",
+     "Paper-doll Equip screen with stat-change preview (1.16.0)",
+     "Enhance sky: gems are stars you pluck into sockets (1.16.0)",
+     "Four new accessories: Heart Pendant, Lucky Coin, Limit Bell and Thief's Glove (1.16.0)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-20",
+  "type": "update",
   "title": "Crystal Circuit 1.15: retired heroes, rival duels",
   "image": "/crystal-circuit-lineup.webp",
   "imageAlt": "Pixel-art line-up of six Crystal Circuit heroes on a floating crystal board at sunset",
