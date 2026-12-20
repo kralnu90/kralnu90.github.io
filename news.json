@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-20",
+  "type": "update",
+  "title": "Crystal Circuit 1.15: retired heroes, rival duels",
+  "image": "/crystal-circuit-lineup.webp",
+  "imageAlt": "Pixel-art line-up of six Crystal Circuit heroes on a floating crystal board at sunset",
+  "message": "Your retired heroes are done resting. Retire four heroes to the Hall of Heroes and the Hall Tournament opens: an eight-hero knockout bracket — quarter-finals, semi-finals and a final — fought by your own legends, with the Hall Champion title for the winner. The Arena also sells duel contracts now: fight your own retired heroes and win to claim their keepsakes.",
+  "changes": [
+   {
+    "game": "Crystal Circuit",
+    "items": [
+     "Hall Tournament: retire four heroes to unlock an eight-hero knockout bracket in the Colosseum (1.15.0)",
+     "Quarter-finals, semi-finals and a final, fought by your retired heroes, with the Hall Champion title at stake (1.15.0)",
+     "Duel contracts in the Arena: fight your own retired heroes for keepsakes (1.15.0)"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-19",
   "type": "update",
   "title": "Crystal Circuit 1.14.3: meet the heroes",
