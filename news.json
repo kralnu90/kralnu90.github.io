@@ -2,6 +2,22 @@
  {
   "date": "2026-12-20",
   "type": "update",
+  "title": "Leonida Map 0.1.4: share a pin",
+  "message": "Found something good? Every marker, building, your own pins and any spot you long-press now has a Share button. Send the link to a mate and when they open it, the map flies straight there and shows the pin. The place travels inside the link itself, so there are no accounts and nothing is stored on a server, and for your own pins you choose whether your note goes along with it.",
+  "changes": [
+   {
+    "game": "Leonida Map",
+    "items": [
+     "Share button on markers, buildings, your pins and long-pressed spots (0.1.4)",
+     "Opening a shared link shows the pin with a 'Shared with you' card: save it, add it to a list or dismiss it (0.1.4)",
+     "Works without an account, and creating a link works offline (0.1.4)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-20",
+  "type": "update",
   "title": "Crystal Circuit 1.16: menus worth looking at",
   "image": "/crystal-circuit-lineup.webp",
   "imageAlt": "Pixel-art line-up of six Crystal Circuit heroes on a floating crystal board at sunset",
