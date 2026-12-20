@@ -2,6 +2,22 @@
  {
   "date": "2026-12-20",
   "type": "update",
+  "title": "Leonida Map 0.1.5: quests on the map",
+  "message": "Side jobs now have their own section. Side missions, vehicle requests, Bret's target decks and Wyman's car parts are on the map with a Quests button, a Mark done tick and their own progress bar on the 100% page. Quest details can name story chapters, so on the no-spoilers setting they stay folded until you tap. Only quests the community map has located are shown, so it isn't every quest in the game yet.",
+  "changes": [
+   {
+    "game": "Leonida Map",
+    "items": [
+     "New Quests & side jobs group with 67 pins, 16 of them new (0.1.5)",
+     "Mark done, a Quests button in Goodies and a Quests section on the 100% page (0.1.5)",
+     "Quest details fold away on the no-spoilers setting (0.1.5)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-20",
+  "type": "update",
   "title": "Leonida Map 0.1.4: share a pin",
   "message": "Found something good? Every marker, building, your own pins and any spot you long-press now has a Share button. Send the link to a mate and when they open it, the map flies straight there and shows the pin. The place travels inside the link itself, so there are no accounts and nothing is stored on a server, and for your own pins you choose whether your note goes along with it.",
   "changes": [
