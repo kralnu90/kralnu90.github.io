@@ -2,7 +2,6 @@
  {
   "date": "2026-12-21",
   "title": "Crystal Circuit 1.18: the monsters are painted",
-  "body": "Every creature and boss in Crystal Circuit now has a painted portrait that always faces you in a fight, from the Gloop to the Brute. Elemental glow shows their region, packs spread out instead of piling up, and hitboxes are unchanged — the shadow marks the real hit position. 1.17 brought Bucket 2: one way to equip and one way to socket gems everywhere including the Colosseum, a Crafting silhouette that fills as you gather ingredients, and portrait-led Cards, Rivals, Status and Heroes screens.",
   "changes": [
    {
     "game": "Crystal Circuit",
@@ -13,7 +12,9 @@
      "Portrait-led Cards, Rivals, Status and Heroes (1.17)"
     ]
    }
-  ]
+  ],
+  "type": "update",
+  "message": "Every creature and boss in Crystal Circuit now has a painted portrait that always faces you in a fight, from the Gloop to the Brute. Elemental glow shows their region, packs spread out instead of piling up, and hitboxes are unchanged — the shadow marks the real hit position. 1.17 brought Bucket 2: one way to equip and one way to socket gems everywhere including the Colosseum, a Crafting silhouette that fills as you gather ingredients, and portrait-led Cards, Rivals, Status and Heroes screens."
  },
  {
   "date": "2026-12-20",
