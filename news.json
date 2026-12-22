@@ -2,6 +2,21 @@
  {
   "date": "2026-12-22",
   "type": "update",
+  "title": "Crystal Circuit 1.24: build your sky",
+  "message": "Gems are collected, not sold. Duplicate gems now join your astral sky as star clusters — two Fire a binary pair, four Aero a small nebula. Socket one and a companion star winks out; take it back and it rejoins the cluster. Your sky grows with every run.",
+  "changes": [
+   {
+    "game": "Crystal Circuit",
+    "items": [
+     "Duplicate gems form star clusters in the astral sky (1.24)",
+     "Companion stars wink in and out as gems socket and return"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "type": "update",
   "title": "Crystal Circuit 1.23: your crystal, unmistakable",
   "message": "Board pieces are now faceted crystals with the class symbol glowing inside. Yours burns gold and brightest, rivals carry their own colours, and the active piece pulses on its turn — no more hunting for yourself mid-board. Installed apps will offer the update on next open.",
   "changes": [
