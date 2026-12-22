@@ -2,6 +2,22 @@
  {
   "date": "2026-12-22",
   "type": "update",
+  "title": "Crystal Circuit 1.22: the big screen treatment",
+  "message": "Desktop and the Linux app now use the full width: wider title, two-column menus, bigger board with standings and hand at the sides, roomier Equip, Enhance and deck screens. Arrow keys and Escape work, controls can be rebound in Settings, and heroes can finally be given names — the King's Board invitation will address them properly.",
+  "changes": [
+   {
+    "game": "Crystal Circuit",
+    "items": [
+     "Wide desktop/Linux layouts, two-column menus, bigger board (1.22)",
+     "Keyboard navigation and rebindable controls (1.22)",
+     "Name your heroes, rename anytime (1.22)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "type": "update",
   "title": "Crystal Circuit 1.21: the circuit has noticed you",
   "message": "Two quiet updates. In 1.20 the circuit started whispering — torn letters on the board, rival lines, and something that watches strong heroes. In 1.21 the final round answers heroes who arrive under-ready, level-30 heroes may receive an invitation, and retiring a level-30 hero is now their final journey. No spoilers here; the game will tell you itself.",
   "changes": [
