@@ -2,6 +2,22 @@
  {
   "date": "2026-12-22",
   "type": "update",
+  "title": "Crystal Circuit 1.21: the circuit has noticed you",
+  "message": "Two quiet updates. In 1.20 the circuit started whispering — torn letters on the board, rival lines, and something that watches strong heroes. In 1.21 the final round answers heroes who arrive under-ready, level-30 heroes may receive an invitation, and retiring a level-30 hero is now their final journey. No spoilers here; the game will tell you itself.",
+  "changes": [
+   {
+    "game": "Crystal Circuit",
+    "items": [
+     "Whispers, torn letters and survival lore (1.20)",
+     "A new answer for under-ready heroes in the final round (1.21)",
+     "An invitation for level-30 heroes; retiring at 30 is a final journey (1.21)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "type": "update",
   "title": "Crystal Circuit 1.19: now an app",
   "message": "Crystal Circuit is installable: an Android APK and Linux builds (.deb and AppImage), free with no ads and no account, offline from first launch and self-updating. The app keeps its own save, separate from your browser. Downloads, checksums and honest install guidance — including Google Play Protect — are on the download page.",
   "changes": [
