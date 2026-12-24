@@ -3,7 +3,7 @@
    A post can have a 16:9 picture: "image":"/file.webp" and "imageAlt":"what it shows".
    Leave data-games off to show everything. Game cards with <div class="latest" data-game="..."> get a "Latest update" line. */
 (function(){
-  var GAME_CLASS = {"Crystal Circuit":"cc","Fairway Tales":"ft","Solaris Gambit":"sg","Tight Lines":"tl","Metropolitan Misadventure":"mm","Python Kitchen":"pk","Garage Code":"gc","Python Quest":"pq","Terminal Apprentice":"ta","HTML Teacher":"ht","Peekaboo Meadow":"pm","30 × to Remember":"tr","Iron Dominion":"idm","Tabletop Racing":"tgp","What's For Dinner?":"wfd","Leonida Map":"lm"};
+  var GAME_CLASS = {"Crystal Circuit":"cc","Fairway Tales":"ft","Solaris Gambit":"sg","Tight Lines":"tl","Metropolitan Misadventure":"mm","Python Kitchen":"pk","Garage Code":"gc","Python Quest":"pq","Terminal Apprentice":"ta","HTML Teacher":"ht","Peekaboo Meadow":"pm","30 × to Remember":"tr","Iron Dominion":"idm","Tabletop Racing":"tgp","What's For Dinner?":"wfd","Leonida Map":"lm","Brick by Brick":"bb"};
   var section = document.getElementById("news");
   var filter = section && section.getAttribute("data-games") ? section.getAttribute("data-games").split("|") : null;
   var SHOW = section && section.getAttribute("data-show") ? +section.getAttribute("data-show") : 3;

@@ -544,3 +544,16 @@ body.apps .parents h2{color:var(--chalk)} body.apps .parents p{color:var(--mist)
 .ht .phone{background:#0c0f14;box-shadow:0 18px 40px rgba(0,0,0,.5),0 0 60px rgba(124,180,255,.18),inset 0 0 0 1px rgba(255,255,255,.08)}
 .change.ht{background:linear-gradient(150deg,rgba(31,42,61,.92),rgba(12,15,20,.92))} .change.ht h4{color:#7cb4ff}
 .qp.ht{--qa:#1f2a3d;--qb:#0c0f14;--qc:#7cb4ff}
+
+/* Brick by Brick */
+.game.bb{background:radial-gradient(90% 120% at 100% 0%,rgba(255,176,71,.18),transparent 60%),linear-gradient(150deg,#3a2438,#1d1220 70%);border-color:#6b4258;color:#fdf3e3}
+.bb .tagline{color:#ffb347}
+.bb h3 span{color:#ff7a59}
+.bb .feat li{color:#f6e8d8}
+.bb .feat li::before{background:#ffb347;border-radius:2px}
+.bb .fact{background:rgba(0,0,0,.3);border-color:#6b4258;color:#fdf3e3}
+.bb .btn.gold{background:#ffb347;border-color:#ffb347;color:#2a1600}
+.bb .phone{background:#1d1220;box-shadow:0 18px 40px rgba(0,0,0,.5),0 0 60px rgba(255,176,71,.2),inset 0 0 0 1px rgba(255,255,255,.08)}
+.bb .latest{border-left-color:#ffb347;color:#f6e8d8}
+.change.bb{background:linear-gradient(150deg,rgba(58,36,56,.92),rgba(29,18,32,.92))} .change.bb h4{color:#ffb347}
+.qp.bb{--qa:#3a2438;--qb:#1d1220;--qc:#ffb347}

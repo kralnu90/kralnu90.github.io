@@ -1,5 +1,22 @@
 [
  {
+  "date": "2026-12-24",
+  "type": "new",
+  "title": "Brick by Brick: tidy the mountain, rescue teddy",
+  "message": "A new cosy sorter joins the games room. The playroom floor is buried under toy bricks and teddy is somewhere underneath: sort bricks into their tubs by colour, then shape, then both together, and dig him out. Start with a cosy 60, or take on the big 300 and the ridiculous 1,000. No timer, no way to lose, just a tidy floor at the end of it.",
+  "changes": [
+   {
+    "game": "Brick by Brick",
+    "items": [
+     "New game: cosy brick-tidying sorter, free in your browser",
+     "Three piles: Cosy 60, Big 300 and Ridiculous 1,000 bricks",
+     "Sleepy buried bricks wake as you dig, with save and resume",
+     "Before and after slider, and a rocket waiting for teddy"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-22",
   "type": "update",
   "title": "Crystal Circuit 1.24: build your sky",
