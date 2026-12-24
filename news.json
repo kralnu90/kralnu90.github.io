@@ -1,6 +1,22 @@
 [
  {
   "date": "2026-12-24",
+  "type": "update",
+  "title": "Brick by Brick 0.1.2: safer updates",
+  "message": "A small tidy-up behind the scenes. New versions now download fully before they take over, so losing signal halfway can't break your game.",
+  "changes": [
+   {
+    "game": "Brick by Brick",
+    "items": [
+     "Safer updates, with a clear message if one can't finish (0.1.2)",
+     "Get Latest Version always fetches the newest files",
+     "Reset save data now works from the pause menu too"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-24",
   "type": "new",
   "title": "Brick by Brick: tidy the mountain, rescue teddy",
   "message": "A new cosy sorter joins the games room. The playroom floor is buried under toy bricks and teddy is somewhere underneath: sort bricks into their tubs by colour, then shape, then both together, and dig him out. Start with a cosy 60, or take on the big 300 and the ridiculous 1,000. No timer, no way to lose, just a tidy floor at the end of it.",
