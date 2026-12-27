@@ -1,5 +1,24 @@
 [
  {
+  "date": "2026-12-27",
+  "type": "update",
+  "title": "Crystal Circuit 1.25: a better first ten minutes",
+  "message": "Never played Crystal Circuit? Start now. Pick Story and Felix's journal teaches you as you go, or Jump in for one practice fight and a 10-round starter circuit. Either way you're fighting within a few taps, and you'll learn to guard before the circuit makes you. Already playing? Your heroes carry over, and your rivals have stopped dawdling.",
+  "changes": [
+   {
+    "game": "Crystal Circuit",
+    "items": [
+     "Choose Story or Jump in, with a new 10-round starter circuit (1.25)",
+     "Lessons you learn by doing, and losing one costs nothing",
+     "Shorter Prologue: six chapters, with your progress carried over",
+     "A gentler first circuit, and every class can cast Fire from level 1",
+     "Faster rival turns, with a SPEED UP button",
+     "Fixed: skipping the Prologue no longer unlocks its achievements"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-24",
   "type": "update",
   "title": "Brick by Brick 0.1.2: safer updates",
