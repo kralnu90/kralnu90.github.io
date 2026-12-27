@@ -2,6 +2,41 @@
  {
   "date": "2026-12-27",
   "type": "update",
+  "title": "Garage Code and Python Quest get the same treatment",
+  "message": "After fixing Python Kitchen, we went hunting for the same bugs in the other two Python games and found plenty. So the whole trilogy is now easier to pick up and harder to get stuck in: help shows up right where you're typing, endless loops have a Stop button, and the Next button is always there when you finish.",
+  "changes": [
+   {
+    "game": "Garage Code",
+    "items": [
+     "Opens on your next job, not the one you just finished",
+     "Les's hints and explanations sit by your code, and hints stay once you've paid for them",
+     "Finish a job and see the car on the ramp, with Next job right under it",
+     "The job maker keeps your unfinished job, and Reset code can be undone",
+     "See output as your code runs, with a Stop button",
+     "Your rank goes by what you've earned, so hints can't demote you"
+    ]
+   },
+   {
+    "game": "Python Quest",
+    "items": [
+     "Opens on your next quest, not the one you just finished",
+     "Bit's hints and explanations sit by your code, and hints stay once you've paid for them",
+     "See output as your code runs, with a Stop button",
+     "Reset code can be undone",
+     "Leave Ember Crown mid-dungeon and Carry on from the same spot"
+    ]
+   },
+   {
+    "game": "Python Kitchen",
+    "items": [
+     "Next ticket is right there when you clear one, on phones too (2.3.1)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-27",
+  "type": "update",
   "title": "Python Kitchen 2.3: you spoke, chef listened",
   "message": "A player wrote in with five things that tripped them up, and every one was a fair point. So they're all fixed. Carry on picks up where you really left off, hints turn up right where you're looking, and code that won't finish now has a Stop button. Got something that bugs you? Email hello@kralnugames.com. I read every one.",
   "changes": [
