@@ -557,3 +557,16 @@ body.apps .parents h2{color:var(--chalk)} body.apps .parents p{color:var(--mist)
 .bb .latest{border-left-color:#ffb347;color:#f6e8d8}
 .change.bb{background:linear-gradient(150deg,rgba(58,36,56,.92),rgba(29,18,32,.92))} .change.bb h4{color:#ffb347}
 .qp.bb{--qa:#3a2438;--qb:#1d1220;--qc:#ffb347}
+
+/* Anvil & Ember */
+.game.ae{background:radial-gradient(80% 90% at 100% 100%,rgba(255,138,43,.26),transparent 62%),linear-gradient(160deg,#2c2421,#120e0d 72%);border-color:#5a4030;color:#fbeed6}
+.ae .tagline{color:#4fc0ad}
+.ae h3 span{color:#ff8a2b}
+.ae .feat li{color:#efdfc6}
+.ae .feat li::before{background:#ff8a2b;border-radius:0}
+.ae .fact{background:rgba(0,0,0,.35);border-color:#5a4030;color:#fbeed6}
+.ae .btn.gold{background:#ff8a2b;border-color:#ff8a2b;color:#1f0f04}
+.ae .phone{background:#120e0d;box-shadow:0 18px 40px rgba(0,0,0,.5),0 0 60px rgba(255,138,43,.22),inset 0 0 0 1px rgba(255,255,255,.08)}
+.ae .latest{border-left-color:#ff8a2b;color:#efdfc6}
+.change.ae{background:linear-gradient(150deg,rgba(44,36,33,.92),rgba(18,14,13,.92))} .change.ae h4{color:#ff8a2b}
+.qp.ae{--qa:#3a2a22;--qb:#120e0d;--qc:#ff8a2b}

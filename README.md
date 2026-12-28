@@ -9,6 +9,7 @@ The home page for Kralnu Games: free indie games you play in your browser.
 - [Tight Lines](https://kralnugames.com/tight-lines/): a survival fishing adventure
 - [The Grand Tabletop Compendium](https://kralnugames.com/grand-compendium/): thirty-one parlour, family, pub and word games in one
 - [Brick by Brick](https://kralnugames.com/brick-by-brick/): a cosy toy-brick tidying sorter
+- [Anvil & Ember](https://kralnugames.com/anvil-ember/): a cosy forge game
 
 Apps:
 
@@ -22,7 +23,7 @@ Apps:
 ## Site layout
 
 - `index.html` — front page: three doorways, all news, about
-- `play/` — fun games (Fairway Tales, Tight Lines, Solaris Gambit, Metropolitan Misadventure, The Grand Tabletop Compendium, Brick by Brick)
+- `play/` — fun games (Fairway Tales, Tight Lines, Solaris Gambit, Metropolitan Misadventure, The Grand Tabletop Compendium, Brick by Brick, Anvil & Ember)
 - `learn/` — learn-to-code games (Python Kitchen, Garage Code, Python Quest, Terminal Apprentice)
 - `kids/` — games for young children (Peekaboo Meadow)
 - `apps/` — handy non-game apps (What's For Dinner?, Leonida Map)

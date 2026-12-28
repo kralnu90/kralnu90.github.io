@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-28",
+  "type": "announcement",
+  "title": "New game: Anvil & Ember",
+  "message": "The old smith has left you a hammer, a forge and a cat who is technically in charge. Anvil & Ember is a cosy little forge game: heroes turn up wanting weapons, you make them, and a few jobs later they come back to tell you what happened. You can't lose, and there's a proper ending to reach. It's brand new, so if anything looks or feels off on your phone, tap Review in the game and tell me.",
+  "changes": [
+   {
+    "game": "Anvil & Ember",
+    "items": [
+     "Version 1.0.0 is out, free in your browser",
+     "Five hands-on stages: design, heat, hammer, quench and polish",
+     "15 kinds of hero, six kinds of weapon and seven metals to work with",
+     "Steady Hands, Reduce Motion and Large Text in Settings",
+     "Install it to your home screen and it works offline"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-27",
   "type": "update",
   "title": "Garage Code and Python Quest get the same treatment",
