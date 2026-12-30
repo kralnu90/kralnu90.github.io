@@ -1,1 +1,2022 @@
-[{"date": "2026-12-30", "type": "update", "title": "Leonida Map 0.1.6: upgrades and missables", "message": "Never miss the good stuff again. There's a new Permanent Upgrades deck with stat boosts, unique guns, free cars and the big cash jobs, each with who gets it, step-by-step unlocks and its sources. Anything you can miss for good now has a red ring on the map, and if you tell the app where you are in the story, it warns you before you start a mission that would lock things out. Spoiler-light is on by default, so names stay hidden until you tap. It's all from public guides, cross-checked, and not tested in-game yet, so tell me if anything's off.", "changes": [{"game": "Leonida Map", "items": ["Permanent Upgrades deck: 44 cards in five sections, with Show on map and Done ticks (0.1.6)", "Traffic-light missables: red for gone for good, orange for missable for now, plus a Missables only switch (0.1.6)", "Where am I in the story? warns you before a point of no return (0.1.6)", "Missables checklist in story order with a secured count (0.1.6)"]}]}, {"date": "2026-12-28", "type": "announcement", "title": "New game: Anvil & Ember", "message": "The old smith has left you a hammer, a forge and a cat who is technically in charge. Anvil & Ember is a cosy little forge game: heroes turn up wanting weapons, you make them, and a few jobs later they come back to tell you what happened. You can't lose, and there's a proper ending to reach. It's brand new, so if anything looks or feels off on your phone, tap Review in the game and tell me.", "changes": [{"game": "Anvil & Ember", "items": ["Version 1.0.0 is out, free in your browser", "Five hands-on stages: design, heat, hammer, quench and polish", "15 kinds of hero, six kinds of weapon and seven metals to work with", "Steady Hands, Reduce Motion and Large Text in Settings", "Install it to your home screen and it works offline"]}]}, {"date": "2026-12-27", "type": "update", "title": "Garage Code and Python Quest get the same treatment", "message": "After fixing Python Kitchen, we went hunting for the same bugs in the other two Python games and found plenty. So the whole trilogy is now easier to pick up and harder to get stuck in: help shows up right where you're typing, endless loops have a Stop button, and the Next button is always there when you finish.", "changes": [{"game": "Garage Code", "items": ["Opens on your next job, not the one you just finished", "Les's hints and explanations sit by your code, and hints stay once you've paid for them", "Finish a job and see the car on the ramp, with Next job right under it", "The job maker keeps your unfinished job, and Reset code can be undone", "See output as your code runs, with a Stop button", "Your rank goes by what you've earned, so hints can't demote you"]}, {"game": "Python Quest", "items": ["Opens on your next quest, not the one you just finished", "Bit's hints and explanations sit by your code, and hints stay once you've paid for them", "See output as your code runs, with a Stop button", "Reset code can be undone", "Leave Ember Crown mid-dungeon and Carry on from the same spot"]}, {"game": "Python Kitchen", "items": ["Next ticket is right there when you clear one, on phones too (2.3.1)"]}]}, {"date": "2026-12-27", "type": "update", "title": "Python Kitchen 2.3: you spoke, chef listened", "message": "A player wrote in with five things that tripped them up, and every one was a fair point. So they're all fixed. Carry on picks up where you really left off, hints turn up right where you're looking, and code that won't finish now has a Stop button. Got something that bugs you? Email hello@kralnugames.com. I read every one.", "changes": [{"game": "Python Kitchen", "items": ["Carry on goes to the first ticket you haven't cleared (2.3)", "Hints show right under the hint button, so you can't miss them on a phone", "Close the menu with a button, Escape, a tap outside or your phone's Back button", "Loading a recipe card no longer loses your own practice code", "See output as your code runs, with a Stop button for endless loops", "Fixed: Chef's special links open even if the game is already open"]}]}, {"date": "2026-12-27", "type": "update", "title": "Crystal Circuit 1.25: a better first ten minutes", "message": "Never played Crystal Circuit? Start now. Pick Story and Felix's journal teaches you as you go, or Jump in for one practice fight and a 10-round starter circuit. Either way you're fighting within a few taps, and you'll learn to guard before the circuit makes you. Already playing? Your heroes carry over, and your rivals have stopped dawdling.", "changes": [{"game": "Crystal Circuit", "items": ["Choose Story or Jump in, with a new 10-round starter circuit (1.25)", "Lessons you learn by doing, and losing one costs nothing", "Shorter Prologue: six chapters, with your progress carried over", "A gentler first circuit, and every class can cast Fire from level 1", "Faster rival turns, with a SPEED UP button", "Fixed: skipping the Prologue no longer unlocks its achievements"]}]}, {"date": "2026-12-24", "type": "update", "title": "Brick by Brick 0.1.2: safer updates", "message": "A small tidy-up behind the scenes. New versions now download fully before they take over, so losing signal halfway can't break your game.", "changes": [{"game": "Brick by Brick", "items": ["Safer updates, with a clear message if one can't finish (0.1.2)", "Get Latest Version always fetches the newest files", "Reset save data now works from the pause menu too"]}]}, {"date": "2026-12-24", "type": "new", "title": "Brick by Brick: tidy the mountain, rescue teddy", "message": "A new cosy sorter joins the games room. The playroom floor is buried under toy bricks and teddy is somewhere underneath: sort bricks into their tubs by colour, then shape, then both together, and dig him out. Start with a cosy 60, or take on the big 300 and the ridiculous 1,000. No timer, no way to lose, just a tidy floor at the end of it.", "changes": [{"game": "Brick by Brick", "items": ["New game: cosy brick-tidying sorter, free in your browser", "Three piles: Cosy 60, Big 300 and Ridiculous 1,000 bricks", "Sleepy buried bricks wake as you dig, with save and resume", "Before and after slider, and a rocket waiting for teddy"]}]}, {"date": "2026-12-22", "type": "update", "title": "Crystal Circuit 1.24: build your sky", "message": "Gems are collected, not sold. Duplicate gems now join your astral sky as star clusters — two Fire a binary pair, four Aero a small nebula. Socket one and a companion star winks out; take it back and it rejoins the cluster. Your sky grows with every run.", "changes": [{"game": "Crystal Circuit", "items": ["Duplicate gems form star clusters in the astral sky (1.24)", "Companion stars wink in and out as gems socket and return"]}]}, {"date": "2026-12-22", "type": "update", "title": "Crystal Circuit 1.23: your crystal, unmistakable", "message": "Board pieces are now faceted crystals with the class symbol glowing inside. Yours burns gold and brightest, rivals carry their own colours, and the active piece pulses on its turn — no more hunting for yourself mid-board. Installed apps will offer the update on next open.", "changes": [{"game": "Crystal Circuit", "items": ["Crystal board pieces with glowing class symbols (1.23)", "Player piece gold and brightest, turn pulse, shared-tile clusters"]}]}, {"date": "2026-12-22", "type": "update", "title": "Crystal Circuit 1.22: the big screen treatment", "message": "Desktop and the Linux app now use the full width: wider title, two-column menus, bigger board with standings and hand at the sides, roomier Equip, Enhance and deck screens. Arrow keys and Escape work, controls can be rebound in Settings, and heroes can finally be given names — the King's Board invitation will address them properly.", "changes": [{"game": "Crystal Circuit", "items": ["Wide desktop/Linux layouts, two-column menus, bigger board (1.22)", "Keyboard navigation and rebindable controls (1.22)", "Name your heroes, rename anytime (1.22)"]}]}, {"date": "2026-12-22", "type": "update", "title": "Crystal Circuit 1.21: the circuit has noticed you", "message": "Two quiet updates. In 1.20 the circuit started whispering — torn letters on the board, rival lines, and something that watches strong heroes. In 1.21 the final round answers heroes who arrive under-ready, level-30 heroes may receive an invitation, and retiring a level-30 hero is now their final journey. No spoilers here; the game will tell you itself.", "changes": [{"game": "Crystal Circuit", "items": ["Whispers, torn letters and survival lore (1.20)", "A new answer for under-ready heroes in the final round (1.21)", "An invitation for level-30 heroes; retiring at 30 is a final journey (1.21)"]}]}, {"date": "2026-12-22", "type": "update", "title": "Crystal Circuit 1.19: now an app", "message": "Crystal Circuit is installable: an Android APK and Linux builds (.deb and AppImage), free with no ads and no account, offline from first launch and self-updating. The app keeps its own save, separate from your browser. Downloads, checksums and honest install guidance — including Google Play Protect — are on the download page.", "changes": [{"game": "Crystal Circuit", "items": ["Android APK and Linux .deb/AppImage downloads (1.19)", "Offline from first launch, self-updating, checksums published", "Android visitors offered the app with install guidance", "Proper soundtrack: title, board, fights, bosses, Gauntlet, Cup crowd (1.19.1)"]}]}, {"date": "2026-12-21", "title": "Crystal Circuit 1.18: the monsters are painted", "changes": [{"game": "Crystal Circuit", "items": ["Painted creatures and bosses in every fight (1.18)", "One equip system and astral gem socketing everywhere, Colosseum included (1.17)", "Crafting silhouette fills as ingredients gather (1.17)", "Portrait-led Cards, Rivals, Status and Heroes (1.17)", "The final boss looks the part; packs keep their distance (1.18.1–1.18.2)"]}], "type": "update", "message": "Every creature and boss in Crystal Circuit now has a painted portrait that always faces you in a fight, from the Gloop to the Brute. Elemental glow shows their region, packs spread out instead of piling up, and hitboxes are unchanged — the shadow marks the real hit position. 1.17 brought Bucket 2: one way to equip and one way to socket gems everywhere including the Colosseum, a Crafting silhouette that fills as you gather ingredients, and portrait-led Cards, Rivals, Status and Heroes screens."}, {"date": "2026-12-20", "type": "update", "title": "Leonida Map 0.1.5: quests on the map", "message": "Side jobs now have their own section. Side missions, vehicle requests, Bret's target decks and Wyman's car parts are on the map with a Quests button, a Mark done tick and their own progress bar on the 100% page. Quest details can name story chapters, so on the no-spoilers setting they stay folded until you tap. Only quests the community map has located are shown, so it isn't every quest in the game yet.", "changes": [{"game": "Leonida Map", "items": ["New Quests & side jobs group with 67 pins, 16 of them new (0.1.5)", "Mark done, a Quests button in Goodies and a Quests section on the 100% page (0.1.5)", "Quest details fold away on the no-spoilers setting (0.1.5)"]}]}, {"date": "2026-12-20", "type": "update", "title": "Leonida Map 0.1.4: share a pin", "message": "Found something good? Every marker, building, your own pins and any spot you long-press now has a Share button. Send the link to a mate and when they open it, the map flies straight there and shows the pin. The place travels inside the link itself, so there are no accounts and nothing is stored on a server, and for your own pins you choose whether your note goes along with it.", "changes": [{"game": "Leonida Map", "items": ["Share button on markers, buildings, your pins and long-pressed spots (0.1.4)", "Opening a shared link shows the pin with a 'Shared with you' card: save it, add it to a list or dismiss it (0.1.4)", "Works without an account, and creating a link works offline (0.1.4)"]}]}, {"date": "2026-12-20", "type": "update", "title": "Crystal Circuit 1.16: menus worth looking at", "image": "/crystal-circuit-lineup.webp", "imageAlt": "Pixel-art line-up of six Crystal Circuit heroes on a floating crystal board at sunset", "message": "Crystal Circuit's menus have had the full treatment. Every weapon, armour and accessory now has its own painting, and weapons change colour with their tier. Building your deck is a table now: spare cards along the top, your deck fanned out below, drag cards between them — decks can be 15 to 20 cards. Equip shows your hero with a slot for each piece. And Enhance turns your gems into stars in a night sky: pluck one out and drop it into a socket. Four new accessories join the shelf, too.", "changes": [{"game": "Crystal Circuit", "items": ["Painted icons for every weapon, armour and accessory; weapons tint by tier (1.16.0)", "New deck table: storage across the top, deck fanned below, drag or tap to move cards (1.16.0)", "Decks can now be 15 to 20 cards (1.16.0)", "Paper-doll Equip screen with stat-change preview (1.16.0)", "Enhance sky: gems are stars you pluck into sockets (1.16.0)", "Four new accessories: Heart Pendant, Lucky Coin, Limit Bell and Thief's Glove (1.16.0)", "Proper loading screen: menu and music now start together, odd jingle removed (1.16.1)", "Menu tidy-up: readable panels, empty screens show what goes there, locked things look locked (1.16.2)"]}]}, {"date": "2026-12-20", "type": "update", "title": "Crystal Circuit 1.15: retired heroes, rival duels", "image": "/crystal-circuit-lineup.webp", "imageAlt": "Pixel-art line-up of six Crystal Circuit heroes on a floating crystal board at sunset", "message": "Your retired heroes are done resting. Retire four heroes to the Hall of Heroes and the Hall Tournament opens: an eight-hero knockout bracket — quarter-finals, semi-finals and a final — fought by your own legends, with the Hall Champion title for the winner. The Arena also sells duel contracts now: fight your own retired heroes and win to claim their keepsakes.", "changes": [{"game": "Crystal Circuit", "items": ["Hall Tournament: retire four heroes to unlock an eight-hero knockout bracket in the Colosseum (1.15.0)", "Quarter-finals, semi-finals and a final, fought by your retired heroes, with the Hall Champion title at stake (1.15.0)", "Duel contracts in the Arena: fight your own retired heroes for keepsakes (1.15.0)"]}]}, {"date": "2026-12-19", "type": "update", "title": "Crystal Circuit 1.14.3: meet the heroes", "image": "/crystal-circuit-lineup.webp", "imageAlt": "Pixel-art line-up of six Crystal Circuit heroes on a floating crystal board at sunset", "message": "Crystal Circuit has a new coat of paint. The heroes now gather on the title screen, every class has its own painting when you pick who to play, and a floating crystal board sits behind the menus. It all works offline, same as before.", "changes": [{"game": "Crystal Circuit", "items": ["New title screen art, and a painting for each class when you make a hero (1.14.2)", "Class portraits redrawn to match their paintings, with a new look for the Lancer and the Ranger (1.14.3)", "A crystal board behind the menus, and a proper preview picture when you share the game (1.14.2)"]}]}, {"date": "2026-12-19", "type": "update", "title": "Crystal Circuit 1.14: a new circuit every day", "message": "A big one for Crystal Circuit. There's now a Daily Circuit: ten rounds, one boss, and the same board and rivals for everyone each day. Beaten the Tyrant at level 30? Circuit+ lets that hero go again against tougher enemies for better pay. When a hero has earned a rest, they retire to the Hall of Heroes and leave something behind for the next one. And your rivals finally have faces to go with all that talking.", "changes": [{"game": "Crystal Circuit", "items": ["Daily Circuit: play it as often as you like, keep your best result and share the daily code to compare with friends (1.14.0)", "Circuit+: five tougher tiers, each with bigger K-Buks rewards and a Champion title (1.14.0)", "Hall of Heroes: a level 30 hero leaves a Hero Soul that gives another hero a second skill. Retire earlier and some of their EXP goes to your next new hero (1.14.0)", "Portraits for all eight rivals, the Gauntlet Herald, the Proving Hall challengers and every class (1.14.1)", "Full sound and music: dice, cards, spells, sword hits, boss fights and the Colosseum crowd, with volume sliders in Settings (1.13.2)", "Fixed: menu tiles squashed into one column, and the Roll button sticking when you started a new circuit straight after finishing one (1.14.0)"]}]}, {"date": "2026-12-19", "type": "update", "title": "Leonida Map 0.1.3: much faster offline", "message": "A speed fix after the first day of testing. The map was slow, especially offline, because every map square was hunted for the long way round in the downloaded packs. Now it finds them straight away, so the map draws several times faster and the app starts quicker. Your offline packs and progress are kept, so there's no need to download anything again.", "changes": [{"game": "Leonida Map", "items": ["Map squares load from your offline packs in milliseconds instead of a third of a second each (0.1.3)", "Faster start-up (0.1.3)", "With no signal, missing map squares are skipped straight away instead of waiting (0.1.3)"]}]}, {"date": "2026-12-19", "type": "announcement", "title": "New in Apps: Leonida Map", "message": "Something I built for my own GTA VI playthrough, now in the Apps section. It's an unofficial, fan-made companion map of Leonida: collectibles and side activities on one zoomable map, buildings coloured by whether you can go inside, and flash cards for random events, tips, cheats and wrestling moves. Download the map pack once and it works in airplane mode. Free, no ads, no sign-ups. Not affiliated with Rockstar Games.", "changes": [{"game": "Leonida Map", "items": ["Over 10,000 community-reported markers in 65 categories, with a one-tap Goodies button (0.1.2)", "9,350 buildings: dark red = confirmed enterable, light red = one report, blue = closed, hatched = unknown (0.1.2)", "100% checklist, your own pins, notes, lists and routes (0.1.2)", "Four flash-card decks, including 62 cheat codes and 35 wrestling moves (0.1.2)", "Offline map packs from about 30 MB (0.1.2)"]}]}, {"date": "2026-12-17", "type": "update", "title": "HTML Teacher 0.1.2: friendlier for first-timers", "message": "A polish pass after the first round of testing. The lesson list now says what you'll learn in plain English, code never runs off the side of your phone, and if you get a quiz question wrong you can try that one again straight away.", "changes": [{"game": "HTML Teacher", "items": ["Plain-English lesson descriptions on the home screen (0.1.2)", "Long lines of code wrap instead of scrolling sideways (0.1.2)", "Spot it examples only use tags you've already learned (0.1.2)", "Get a quiz question wrong? See why, then try that question again (0.1.2)", "Easier-to-read text, clearer buttons, and Reset only works once you've changed something (0.1.2)"]}]}, {"date": "2026-12-16", "type": "announcement", "title": "New in Learn: HTML Teacher", "message": "A new one for the workshop, and a bit different: HTML, the stuff every browser game is built from. Eight short Beginner lessons, each with a live preview you can poke at as you type, tag buttons so you're not hunting for angle brackets on a phone keyboard, questions on real-looking game code, and a quick quiz. It finishes with a final boss: read a whole game's index.html and label every section. Free, no sign-ups, and you can install it on your phone or laptop. Intermediate and Advanced lessons are on the way.", "changes": [{"game": "HTML Teacher", "items": ["8 Beginner lessons, from your first tag to divs, classes and IDs (0.1.0)", "Live preview on every lesson, with tap-to-insert tag buttons and a Reset button (0.1.0)", "Spot it questions on menus, leaderboards and settings screens, and a 3-question quiz per lesson (0.1.0)", "Final boss: label every section of a full game index.html (0.1.0)", "Install on phone or laptop, works offline (0.1.1)"]}]}, {"date": "2026-12-12", "type": "update", "title": "Crystal Circuit 1.12: your rivals talk", "message": "The rivals have found their voices. Brann laughs it off, Sera looks down her nose, Ilko apologises while he robs you, and Orla barely speaks at all. They gloat when they take the lead, grumble when they fall behind, taunt each other with their cards, and tell you when you've become their top grudge. Don't fancy the chatter? Turn it off in Settings.", "changes": [{"game": "Crystal Circuit", "items": ["Eight rivals, eight personalities: lines for the lead, last place, doubles, wipes, traps, Pass the Buck, grudges and the podium (1.12.0)", "Rival decks have their say when cards land on you, and rivals taunt each other with them too (1.12.1)", "Class heroes shout as they fight in the Gauntlet, the Proving Hall and Colosseum duels, and the Gauntlet has opponent intros and a herald (1.12.0)", "Boss rounds get a word from the pack before the fight (1.12.0)", "New Rival chatter setting to switch it all off (1.12.0)", "Achievements: fifteen to unlock across circuits, Story, Cups and the Gauntlet, each with a title for your hero card (1.11.0)"]}]}, {"date": "2026-12-11", "type": "update", "title": "What's For Dinner? 0.4: snap your fridge", "message": "Take a photo of your fridge or cupboard and What's For Dinner? suggests the ingredients it can see. Tap the right ones to add them, then find recipes. It all happens on your phone, so your photo is never uploaded. The food spotter is a one-off download of about 26 MB, then it works offline.", "changes": [{"game": "What's For Dinner?", "items": ["Snap your fridge: photo in, tap-to-add ingredient suggestions out (0.4.0)", "Works on your phone with no uploads, and offline after a one-off download (0.4.0)", "Remove the food spotter in Settings to free up space (0.4.0)"]}]}, {"date": "2026-12-11", "type": "announcement", "title": "New: an Apps section, and our first app, What's For Dinner?", "message": "Kralnu Games isn't only games any more. The new Apps section is for handy little tools, and the first one is What's For Dinner?, a mate's idea (cheers, Deepercuts). Pick what's in your fridge, tap one button, and it searches proper recipe sites with your ingredients already filled in. Free, no ads, no sign-ups, and it works offline.", "changes": [{"game": "What's For Dinner?", "items": ["Pick a main, a carb and a veg, or type your own if it's not on the list (0.3.0)", "Add up to 3 more ingredients of your own (0.3.0)", "One tap searches BBC Good Food, Allrecipes, Jamie Oliver and Tesco Real Food (0.1.0)", "Short of something? Find your nearest supermarket on the map (0.1.0)", "Light and dark themes, bigger text option, remembers your picks, installs and works offline (0.2.0)"]}]}, {"date": "2026-12-09", "type": "update", "title": "Crystal Circuit 1.10.2: fights reworked", "message": "Crystal Circuit's fights have been reworked from the ground up. Magic is a tool, not a main weapon, healing is capped, and every class fights differently — then check the new battle report to see exactly how you did.", "changes": [{"game": "Crystal Circuit", "items": ["Fights reworked: spells cost more, each has its own cooldown, and nothing refills MP in a fight except Ethers (1.10.0)", "Monk Chi Prayer replaces Chi Dash, Ranger arrows are faster and harder, and Guardian Bulwark replaces Bash (1.10.0)", "Enemies are quicker, with flankers, hunters and Brutes that dash in to close the gap (1.10.0)", "Battle report after every fight: damage by source, damage taken, guards and dodges, healing, MP and a health graph (1.10.1)", "Button size and a drag-to-move button layout editor in Settings (1.10.0)", "Guard Charm now strengthens Bulwark for Guardians, Cure costs full MP on Mage, and the battle report button stays reachable on the board (1.10.2)"]}]}, {"date": "2026-12-05", "type": "update", "title": "Tabletop Racing 2.6: build your own track", "message": "Draw a loop with your finger and it becomes a real circuit. Pick the desk, the workbench, the felt, or snap a photo of your own table and race on it. Decorate it, name it, set records on it and share it with a friend by code.", "changes": [{"game": "Tabletop Racing", "items": ["My Tracks: up to 8 hand-drawn circuits (2.6.0)", "Photo tracks: race on a picture of your real table (2.6.0)", "Decorate with props, a rubber duck or toy bricks, and pick a track colour (2.6.0)", "Share and import tracks with a code (2.6.0)", "Quick race, time trial and drift on your own tracks (2.6.0)"]}]}, {"date": "2026-12-05", "type": "update", "title": "Tabletop Racing 2.5: toy motors", "message": "Every car now runs on a real toy motor, each with its own trick. Battery cars top up on blue charger pads, pull-backs wind up when you hold the brake, wind-ups store your drifts for the straights and flywheels reward clean driving. Swap motors and fit gadgets in the Garage's new Mods tab.", "changes": [{"game": "Tabletop Racing", "items": ["Four motor types: Battery, Pull-back, Wind-up and Flywheel (2.5.0)", "Charger pads on every track for battery cars (2.5.0)", "Garage Mods: motor kits and gadgets (Magnet, Lolly-stick spoiler, Big cell, Eraser bumper) (2.5.0)", "Upgrades are now toy parts: rubber-band tyres, a bigger motor and a gear set (2.5.0)"]}]}, {"date": "2026-12-05", "type": "update", "title": "Tabletop Racing 2.4: the table fights back", "message": "The living table is here. Mid-race, a giant hand might plonk a mug on the track, the cat might take a swipe at you, a phone can buzz the cars sideways, coffee gets knocked over and the lights can go out. Every event is flagged first, and you can turn it up or off in Settings.", "changes": [{"game": "Tabletop Racing", "items": ["A hand puts mugs down on the track and later comes back for them (2.4.0)", "Cat paw swipes, phone buzzes, coffee knocked over and lights-out moments (2.4.0)", "Living table setting (Off / Some / Lots) and a new Busy table daily twist (2.4.0)"]}]}, {"date": "2026-12-05", "type": "update", "title": "Tabletop Racing 2.3: Race Modes", "message": "Four new ways to race. Sprint across three new point-to-point courses, go head to head in a Drag duel on a ruler, chain drifts for points, or survive a 10-lap Endurance race with tyre wear and pit stops.", "changes": [{"game": "Tabletop Racing", "items": ["Sprint: three new courses, Desk Dash, Bench Run and Felt Rally (2.3.0)", "Drag: launch on green and nail your gear changes (2.3.0)", "Drift: build a multiplier with long drift chains, and a bump breaks it (2.3.0)", "Endurance: 10 laps with tyre wear, battery drain and a pit box (2.3.0)"]}]}, {"date": "2026-12-05", "type": "update", "title": "Tabletop Racing 2.2: Daily Races and things to spend your K-Buks on", "message": "Three new Daily Races land every day, on Easy, Normal and Hard, each with its own twist. Win medals, build a streak, and spend your K-Buks in the Garage on upgrades and liveries, or unlock Reverse and Night versions of the tracks.", "changes": [{"game": "Tabletop Racing", "items": ["Daily Races: three a day, each with a twist like lights out, no drifting or a borrowed car, with medals and a streak bonus (2.2.0)", "Garage upgrades: tyres, motor and gearing, three levels each (2.2.0)", "Five liveries and five boost-flame colours (2.2.0)", "Unlock Reverse and Night versions of every track; Night races run on headlights (2.2.0)"]}]}, {"date": "2026-12-05", "type": "update", "title": "Grand Tabletop Compendium: now on Android too", "message": "The Compendium's Android app is out. Download the APK from the releases page on your phone and open it: every game and all the music are inside, so it plays offline from the first launch.", "changes": [{"game": "Grand Tabletop Compendium", "items": ["Android app (APK) added to the 1.16.0 release, alongside the Linux .deb and AppImage"]}]}, {"date": "2026-12-05", "type": "update", "title": "Grand Tabletop Compendium 1.16.0: now an app for Linux", "message": "The Compendium is now a proper Linux app (.deb for Pop!_OS, Ubuntu, Debian and Mint, plus an AppImage), with every game and all the music inside so it plays offline from the first launch. The Android app is on the way.", "changes": [{"game": "Grand Tabletop Compendium", "items": ["Linux app: .deb and AppImage on the GitHub releases page (1.16.0)", "In the app, Get latest version opens the newest release, and a notice shows when one comes out (1.16.0)"]}]}, {"date": "2026-12-05", "type": "update", "title": "Grand Tabletop Compendium 1.15.0: parlour music", "message": "The parlour has real music now. Nine tracks of lounge, jazz, piano, acoustic and waltzes play in a shuffled loop while you play, and they work offline once they've played.", "changes": [{"game": "Grand Tabletop Compendium", "items": ["Nine music tracks in a shuffled loop (1.15.0)", "Settings: choose Parlour tracks or the old music box, see what's playing, and Skip (1.15.0)"]}]}, {"date": "2026-12-04", "type": "update", "title": "Tabletop Racing 2.1.2: full screen", "message": "Tabletop Racing now goes full screen and hides your phone's time, signal and battery bar, in portrait and landscape. It's on by default and you can switch it off in Settings.", "changes": [{"game": "Tabletop Racing", "items": ["Full screen mode, on by default (Settings › Full screen) (2.1.2)"]}]}, {"date": "2026-12-04", "type": "update", "title": "Tabletop Racing 2.1.1: install fix", "message": "A quick fix: the Install button no longer hangs around once you've installed the game.", "changes": [{"game": "Tabletop Racing", "items": ["The Install button now hides once the game is installed, and when you play from your home screen (2.1.1)"]}]}, {"date": "2026-12-04", "type": "update", "title": "Tabletop Racing 2.1: clutter and landscape", "message": "The tracks got messier. Fallen pencils, rulers, screwdrivers and dominoes now block part of the road, loose bits can be shoved out of the way, and there's a new landscape mode with touch buttons you can move and resize.", "changes": [{"game": "Tabletop Racing", "items": ["Cars no longer roll backwards on the grid before the start (2.1.0)", "Fallen pencils and a ruler on the desk, screwdrivers and a spanner on the bench, dominoes on the games table (2.1.0)", "Erasers, paperclips, drawing pins, bolts, nuts, washers, dice, chips and meeples you can knock around (2.1.0)", "Slow patches of pencil shavings, sawdust and popcorn (2.1.0)", "Landscape mode, and touch buttons you can move and resize, with separate layouts for portrait and landscape (2.1.0)", "Rivals now steer around everything in their way (2.1.0)"]}]}, {"date": "2026-12-04", "type": "update", "title": "New on the workbench: Tabletop Racing", "message": "A top-down toy car racer is now on the WIP page. Race across a study desk, a workshop bench and a game-night table, drift for boosts and win a Grand Prix. It's an early build, so expect changes, and the review button is in the More menu.", "changes": [{"game": "Tabletop Racing", "items": ["Three tracks: Study Desk, Workshop Bench and Game Night (2.0.0)", "Drift boosts, boost pads, coffee spills and rails that bounce you off (2.0.0)", "Grand Prix, Quick Race and Time Trial with a ghost car (2.0.0)", "Garage with six cars and eight paints, bought with K-Buks (2.0.0)", "Touch, tilt, keyboard and gamepad controls; install it to play offline (2.0.0)"]}]}, {"date": "2026-12-03", "type": "update", "title": "Tight Lines 0.45: music and real sounds", "message": "Tight Lines now has a soundtrack and recorded sound effects. Gentle acoustic music plays on the river and lake, there's a country tune at the inn, quieter music in the evening, moodier tracks in bad weather, and a tense score when you hook something legendary.", "changes": [{"game": "Tight Lines", "items": ["Music that changes with where you are, the weather and big fights, fading smoothly between tracks (0.45)", "Recorded splashes, bubbles, flapping fish, coins and a thump into the keep net, plus level-up and new-species jingles (0.45)", "Lapping lake water, waves at the coast, birdsong, woodland rain and a creaking boat (0.45)", "New Music volume in Settings. At 0% no music is downloaded (0.45)"]}]}, {"date": "2026-11-26", "type": "update", "title": "Meet K-Buks: one currency for every Kralnu game", "message": "Every game with money now uses K-Buks (Kb), the Kralnu Games currency, with a new hand-drawn gold coin icon. Your savings carry over exactly as they were.", "changes": [{"game": "Tight Lines", "items": ["Fish Bucks are now K-Buks (0.40.0)"]}, {"game": "Fairway Tales", "items": ["Coins are now K-Buks (1.4.1)"]}, {"game": "Solaris Gambit", "items": ["Coins are now K-Buks (1.0.1)"]}, {"game": "The Grand Tabletop Compendium", "items": ["The casino bank, Landlords of Larkford money and Torchlight Delve gold are now K-Buks (1.14.3)"]}, {"game": "Crystal Circuit", "items": ["Gil is now K-Buks (1.7.1)"]}, {"game": "30× to Remember", "items": ["Gold is now K-Buks (0.12.1)"]}, {"game": "Last Light", "items": ["Coins are now K-Buks"]}, {"game": "Metropolitan Misadventure", "items": ["Cash is now K-Buks"]}, {"game": "Garage Code", "items": ["Your takings are now paid in K-Buks"]}, {"game": "Python Quest", "items": ["Gil is now K-Buks"]}]}, {"date": "2026-11-25", "type": "update", "title": "Terminal Apprentice 1.3.0: the Sandbox", "message": "Free play has arrived: a pretend terminal where you can try anything you've learned.", "changes": [{"game": "Terminal Apprentice", "items": ["A pretend shell and a pretend Claude: try claude and its flags, slash commands, @ mentions and ! commands", "Permission prompts that follow your mode, plan approval, rewind, tests and commits", "Twelve optional missions, plus tap-to-fill suggestions and key buttons for playing on a phone"]}]}, {"date": "2026-11-25", "type": "update", "title": "Terminal Apprentice 1.2.0: Craftsman, Master and a pixel makeover", "message": "Two new stages take you from intermediate to advanced, and the whole game gets a fun pixel-art look.", "changes": [{"game": "Terminal Apprentice", "items": ["🛠️ Craftsman (intermediate): effort levels, permission modes, rules files, your editor and the web, power shortcuts, debugging and Claude in Chrome", "🧙 Master (advanced): plugins, Claude on GitHub, scripting, advanced hooks, agent teams, MCP, security and the Agent SDK", "A pixel-art lesson map for every stage, a pixel Lumen who cheers you on, answer streaks and confetti", "Every Apprentice and Journeyman lesson rechecked against the latest Claude Code docs"]}]}, {"date": "2026-11-22", "type": "update", "title": "Terminal Apprentice 1.1.0: the Journeyman lessons", "message": "Finished your Apprentice certificate? Eight new lessons and an exam take you further with Claude Code.", "changes": [{"game": "Terminal Apprentice", "items": ["Memory and context, prompting like a pro, and permission rules", "Your own skills, subagents, hooks and MCP servers", "Git workflows: reviews, worktrees and claude -p for scripts", "New put-in-order and spot-the-risky-line steps, plus a Journeyman certificate"]}]}, {"date": "2026-11-22", "type": "announcement", "title": "New in the workshop: Terminal Apprentice", "message": "A free, friendly beginner's guide to Claude Code, the AI coding helper that works in your terminal. Learn in a pretend terminal where nothing can break.", "changes": [{"game": "Terminal Apprentice", "items": ["Eight short lessons, from starting Claude Code to planning, reviewing changes and committing", "Help the Paws & Whiskers pet shelter fix its website, and learn to say no to changes you didn't ask for", "Stars for every lesson, a cheat sheet and a certificate when you finish", "Works offline and installs to your home screen"]}]}, {"date": "2026-11-21", "type": "update", "title": "Grand Tabletop Compendium 1.14.0: Snooker", "message": "Snooker comes to the Flick & Skill shelf, bringing the Compendium to 69 games.", "changes": [{"game": "Grand Tabletop Compendium", "items": ["Reds and colours, the clearance from yellow to black, foul points and running breaks", "Short, medium or full frames against The Whirlwind or a friend", "A solo high-break challenge with your best breaks saved"]}]}, {"date": "2026-11-21", "type": "update", "title": "Grand Tabletop Compendium 1.13.0: stocking the shelf", "message": "Ten new skill games arrive, bringing the Compendium to 68.", "changes": [{"game": "Grand Tabletop Compendium", "items": ["Pool, Curling, Table Shuffleboard, Pétanque and Penny Football on the Flick & Skill shelf", "A new Pub & Fairground shelf: Darts, Shove Ha'penny, Table Skittles, Bagatelle and the Steady Hand buzz wire", "Real physics throughout, and AI opponents that rehearse every shot", "Hold the ice to sweep in Curling; steady your swaying arm in Darts"]}]}, {"date": "2026-11-20", "type": "update", "title": "Grand Tabletop Compendium 1.12.1: a touch of class", "message": "A graphics pass across the whole parlour, and the Casino gets its own black-and-gold room.", "changes": [{"game": "Grand Tabletop Compendium", "items": ["Real walnut grain, polished brass buttons, gilt titles and linen-finish cards", "The Casino: black lacquer, art deco gold, and emerald tables with padded leather rails", "Clay casino chips, a brass-rimmed roulette wheel and a slot machine with marquee lights"]}]}, {"date": "2026-11-20", "type": "update", "title": "Grand Tabletop Compendium 1.12.0: Crokinole and Carrom", "message": "Two flicking classics arrive with real disc physics, bringing the Compendium to 58 games. Crokinole is the new featured table.", "changes": [{"game": "Grand Tabletop Compendium", "items": ["Crokinole: flick discs across a round maple board, knock your rival into the ditch and sink the 20", "Carrom: strike and pocket your nine pieces, and cover the red queen", "Real ricochets, peg bounces and wooden clacks, against the AI or pass and play", "A new Flick & Skill shelf, with Spring Mikado moving in too"]}]}, {"date": "2026-11-20", "type": "update", "title": "Iron Dominion v0.3.3: Strike Force", "message": "Stage 3, The full war, is complete.", "changes": [{"game": "Iron Dominion", "items": ["1,000-point Strike Force battles on a longer battlefield", "A Doubled starter force for quick big games", "A balance pass across all four armies"]}]}, {"date": "2026-11-20", "type": "update", "title": "Iron Dominion v0.3.2: the Chitin Brood", "message": "The fourth army crawls out of the dark.", "changes": [{"game": "Iron Dominion", "items": ["New army: the Chitin Brood, a fast alien swarm that can charge even after advancing", "Seven datasheets including the Brood Matriarch, Razorfiends and the Chitin Behemoth", "The Tunnel Wyrm bursts up in no-man's land after both armies deploy", "Three sub-factions and the Adrenal Surge Gambit"]}]}, {"date": "2026-11-20", "type": "update", "title": "Iron Dominion v0.3.1: the Auric Concord", "message": "A third army joins the war.", "changes": [{"game": "Iron Dominion", "items": ["New army: the Auric Concord, with battlesuits, drones, marksmen and the Railspire Strider", "Army rule Measured Fire, three sub-factions and the Overcharge Gambit", "Pick your enemy when you start a battle, or let the game surprise you"]}]}, {"date": "2026-11-20", "type": "update", "title": "Iron Dominion v0.3.0: Tactics", "message": "Stage 3 begins: new ways to outfox your opponent.", "changes": [{"game": "Iron Dominion", "items": ["Gambits: spend command points on special orders like Focused Fire, Go to Ground and Rapid Assault", "Secondary missions: hold two mission cards and score them for bonus VP", "Three battlefields, including the Pincer where armies arrive from opposite corners", "Balance: the Rustborn Mob is back to Toughness 5"]}]}, {"date": "2026-11-20", "type": "update", "title": "Iron Dominion v0.2.0: Muster", "message": "Stage 2 is in: build your own armies and take them to war.", "changes": [{"game": "Iron Dominion", "items": ["Muster: build and save army lists with points, squad sizes and free wargear swaps", "Leaders can join a squad, take wounds last and give it a bonus", "Two new leaders, the Oathkeeper and the Wrenchwright", "Three sub-factions per army, each with its own army rule", "500-point Skirmish or 750-point Clash battles"]}]}, {"date": "2026-11-20", "type": "announcement", "title": "New work in progress: Iron Dominion", "message": "A grimdark tabletop wargame for your phone, close to Kris's heart. Stage 1, First blood, is playable now.", "changes": [{"game": "Iron Dominion", "items": ["Two original armies at 500 points: the Ironclad Covenant and the Rust Tide", "Squads of models on a gridded battlefield with ruins, cover and line of sight", "Hands-on dice: roll to hit, sweep away the misses, tap to re-roll, and roll your own saves", "Hold five objectives over five rounds, against the AI or a friend"]}]}, {"date": "2026-11-20", "type": "update", "title": "Grand Tabletop Compendium 1.11.0: Landlords of Larkford", "message": "An original property-trading board game moves into town, bringing the Compendium to 56 games.", "changes": [{"game": "Grand Tabletop Compendium", "items": ["Buy the streets of Larkford, build houses and hotels, and charge rent", "Auctions, trading, mortgages, Fortune and Town Hall cards, and the Lock-up", "2 to 6 players, people or AI", "Timed games (richest after 20 rounds) or Classic (last one standing)"]}]}, {"date": "2026-11-19", "type": "update", "title": "Grand Tabletop Compendium 1.10.1: swap the dog", "message": "A house rule for Dog Rummy.", "changes": [{"game": "Grand Tabletop Compendium", "items": ["Hold the real card a dog is standing in for? Swap it into that hand on the table and take the dog", "Dogs in runs now show in the gap they fill", "The AI swaps for dogs too"]}]}, {"date": "2026-11-19", "type": "update", "title": "Grand Tabletop Compendium 1.10.0: Dog Rummy", "message": "A family favourite joins the Cards shelf, bringing the Compendium to 55 games.", "changes": [{"game": "Grand Tabletop Compendium", "items": ["Dog Rummy: a wild-card rummy where the dog rank climbs from Aces to Kings, one round at a time", "Draw from the deck or risk taking the whole discard pile", "Lay sets and runs, add to anyone's hands, and chip out to score zero", "2 to 4 players against the AI or with Pass & Play"]}]}, {"date": "2026-11-19", "type": "update", "title": "Grand Tabletop Compendium 1.9.1: Spring Mikado gets tougher", "message": "Slow and steady is no longer a guaranteed win.", "changes": [{"game": "Grand Tabletop Compendium", "items": ["Creep too slowly, or stop mid-pull, and the disc sticks and judders", "Scraping past neighbouring discs now strains the tray, so steer through a gap", "The steadiness bar tells you what's going wrong"]}]}, {"date": "2026-11-19", "type": "update", "title": "Grand Tabletop Compendium 1.9.0: the patience pack", "message": "Nine new solitaire games and a Patience shelf, bringing the Compendium to 54 games on the road to 101.", "changes": [{"game": "Grand Tabletop Compendium", "items": ["Spider (1, 2 or 4 suits), Yukon, Scorpion, Forty Thieves and Canfield", "Pyramid, Golf, TriPeaks and Aces Up", "A new Patience shelf, with Klondike and FreeCell moved there too"]}]}, {"date": "2026-11-19", "type": "update", "title": "Grand Tabletop Compendium 1.8.2: Three Card Poker", "message": "A new table in the Casino, bringing the Compendium to 45 games.", "changes": [{"game": "Grand Tabletop Compendium", "items": ["Three Card Poker: Ante, Play and Pair Plus against a dealer who needs Queen high", "Ante bonus for straights and better, plus a play-or-fold strategy hint", "Your bets stay on the table between hands"]}]}, {"date": "2026-11-19", "type": "update", "title": "Grand Tabletop Compendium 1.8.1: Blackjack fix", "message": "A quick fix for the casino.", "changes": [{"game": "Grand Tabletop Compendium", "items": ["Fixed: in Blackjack, the Deal button and bet chips stopped working after a hand finished"]}]}, {"date": "2026-11-19", "type": "update", "title": "Grand Tabletop Compendium 1.8.0: the Casino", "message": "A whole new Casino shelf with seven tables, bringing the Compendium to 44 games. Everything is played with free pretend chips.", "changes": [{"game": "Grand Tabletop Compendium", "items": ["Blackjack with basic strategy hints, and Texas Hold'em against five AI players", "Single-zero Roulette, Video Poker (Jacks or Better), Baccarat and Craps", "The Lucky Lantern slot machine", "One shared chip bank, topped up by the house whenever you run dry. Chips can never be bought"]}]}, {"date": "2026-11-19", "type": "update", "title": "Grand Tabletop Compendium 1.7.1: Knucklebones", "message": "The bone-dice duel joins the Dice & Tiles shelf, bringing the Compendium to 37 games.", "changes": [{"game": "Grand Tabletop Compendium", "items": ["Knucklebones: roll, pick a column, and knock out your rival's matching dice", "Matching dice in a column multiply, so three of a kind scores big", "Play the AI or pass the phone to a friend"]}]}, {"date": "2026-11-19", "type": "update", "title": "Grand Tabletop Compendium 1.7.0: Conjurers' Duel", "message": "A full collectible-style card duel joins the Cards shelf, bringing the Compendium to 36 games.", "changes": [{"game": "Grand Tabletop Compendium", "items": ["Conjurers' Duel: 100 original cards across five colours of magic", "Duel the AI, play a friend with Pass & Play, or beat five opponents in the Gauntlet, the Archmage included", "Draft mode: pick from three packs, build a deck, then play three duels", "Deckbuilder: make and save up to 8 decks of your own"]}]}, {"date": "2026-11-19", "type": "update", "title": "Grand Tabletop Compendium 1.6.1: Fill-Ins", "message": "One more for the puzzle page, bringing the Compendium to 35 games.", "changes": [{"game": "Grand Tabletop Compendium", "items": ["Fill-Ins: no clues, just a list of numbers sorted by length. Work out where each one fits in the grid", "A Words version too, with a daily puzzle for both", "Every puzzle is checked to have exactly one answer"]}]}, {"date": "2026-11-19", "type": "update", "title": "Grand Tabletop Compendium 1.6.0: the puzzle page", "message": "Three puzzle-page favourites join the Words & Puzzles shelf, bringing the Compendium to 34 games.", "changes": [{"game": "Grand Tabletop Compendium", "items": ["Arrow Words: clues inside the grid, with arrows showing which way each answer runs", "Codeword: a crossword where every letter is a number. Crack the code from two starter letters", "Word Search: nineteen themes on three levels, swipe to circle", "Each has a daily puzzle, plus as many new ones as you like"]}]}, {"date": "2026-11-19", "type": "update", "title": "Grand Tabletop Compendium 1.5.1: a tidier parlour", "message": "With 31 games on the shelves, the main menu has had a tidy-up.", "changes": [{"game": "Grand Tabletop Compendium", "items": ["Five shelves: Board Games, Cards, Dice & Tiles, Family & Party, and Words & Puzzles", "Each shelf opens its own page, with rules one tap away on every game", "A Recently played row and \"In progress\" badges"]}]}, {"date": "2026-11-19", "type": "update", "title": "Grand Tabletop Compendium 1.5.0: stones and springs", "message": "Two more tables: the ancient game of Go, and a steady-hand tray game inspired by a classic wooden toy.", "changes": [{"game": "Grand Tabletop Compendium", "items": ["Go on 9×9, 13×13 or 19×19, against the AI or pass and play", "Spring Mikado: draw discs out of a spring-loaded tray without making the others jump"]}]}, {"date": "2026-11-19", "type": "update", "title": "Grand Tabletop Compendium 1.4.0: a fuller parlour", "message": "Nine more classics take the parlour to twenty-nine tables.", "changes": [{"game": "Grand Tabletop Compendium", "items": ["Pub card classics: Cribbage to 121 and Gin Rummy, against the AI or pass and play", "Dice: Yacht and Liar's Dice", "Quick strategy: Reversi, Four in a Row and Nine Men's Morris", "Battleships and Sudoku (daily puzzle, four levels, notes)"]}]}, {"date": "2026-11-19", "type": "update", "title": "Grand Tabletop Compendium 1.3.0: words and wild cards", "message": "Four word games and a fast card game join the parlour, bringing it to twenty tables.", "changes": [{"game": "Grand Tabletop Compendium", "items": ["Tilecraft: a crossword tile game for 2 to 4 players, with AI opponents that know over 110,000 words", "Word Lock: a daily five-letter word puzzle, plus practice and set-a-word-for-a-friend", "Word Wheel and Word Grid: find words in a wheel of nine letters, or race the clock on a 4×4 grid", "Colour Clash: Skips, Reverses, +2s, Wilds and a \"Last card!\" call, for 2 to 6 players"]}]}, {"date": "2026-11-19", "type": "update", "title": "Grand Tabletop Compendium 1.2.0: family game night", "message": "Five new tables in the parlour, with room for up to six players in any mix of people and AI.", "changes": [{"game": "Grand Tabletop Compendium", "items": ["Snakes & Ladders, Ludo and Dominoes", "Murder at Marrowgate Manor: an original whodunit with a detective notebook", "Torchlight Delve: an original dungeon crawl for a party of 1 to 4 heroes", "A pass-the-phone screen keeps cards and tiles secret between players"]}]}, {"date": "2026-11-19", "type": "update", "title": "Grand Tabletop Compendium 1.1.0: pass and play", "message": "Every board game in the Compendium can now be played by two people on one phone, and your games save as you go.", "changes": [{"game": "Grand Tabletop Compendium", "items": ["Pass and play for Shogi, Checkers and Backgammon (Chess and Mancala already had it)", "Your game saves automatically: pick it back up with Continue", "Sound effects and a soft music-box tune, with volume sliders", "A tidier main menu, and Settings one tap away in every game"]}]}, {"date": "2026-11-19", "type": "announcement", "title": "New game: The Grand Tabletop Compendium", "message": "A candlelit parlour with ten games at one table: royal strategy, tumbling dice, quiet patience and two dungeon-crawling card games. Free, no ads, and it works offline once installed.", "changes": [{"game": "Grand Tabletop Compendium", "items": ["Chess, Shogi, Checkers and Mancala against an AI, with pass and play for Chess and Mancala", "Backgammon, Mahjong Solitaire, Klondike and FreeCell", "Scoundrel and Regicide, two roguelike card games played with a standard deck", "Easy, Normal and Hard opponents, and a trophy cabinet for your wins"]}]}, {"date": "2026-11-18", "type": "update", "title": "Crystal Circuit 1.7.0: Story mode", "message": "Crystal Circuit has a story. Enter Varek Voss's Emberglass Circuit in place of your sick older brother, guided by the pages of his battered journal.", "changes": [{"game": "Crystal Circuit", "items": ["The Prologue, Felix's Journal: eight short chapters that teach the game one system at a time", "Meet Garrick Vale the smith, and Sable Rook, your first rival", "New story foes: the Lock Warden and Mire Shells", "Replay any chapter, reread the journal, or skip ahead and keep the starter rewards"]}]}, {"date": "2026-11-17", "type": "update", "title": "Crystal Circuit 1.6.0: pixel-art heroes", "message": "All six classes now have hand-picked pixel-art sprites in battle, so your hero and your Gauntlet opponents finally look the part.", "changes": [{"game": "Crystal Circuit", "items": ["New pixel-art sprites for the Warrior, Monk, Mage, Ranger, Lancer and Guardian", "Front, back and side views with walking, attack, hurt and skill animations", "Gauntlet opponents use the new sprites, so every class is easy to spot"]}]}, {"date": "2026-11-17", "type": "update", "title": "Crystal Circuit 1.5.1: Ranger rebalance", "message": "Playtesting showed the Ranger was a little too strong, so it's been toned down. Keep your distance: arrows now lose power at point-blank range.", "changes": [{"game": "Crystal Circuit", "items": ["Ranger arrows hit a little softer", "Arrows fired at point-blank range lose power, so keep your distance", "Volley is now a crowd skill rather than a single-target nuke"]}]}, {"date": "2026-11-17", "type": "update", "title": "Crystal Circuit 1.5.0: choose how fierce your rivals are", "message": "New to Crystal Circuit? Set your rivals to Calm and learn the ropes. Want a real fight? Go Ruthless. Top-tier gear is now something to work towards, too.", "changes": [{"game": "Crystal Circuit", "items": ["Calm, Normal and Ruthless rival settings for every circuit", "Merchants only sell gear up to your level, with higher tiers shown so you know what's coming", "Top-tier weapons and armour cost a lot more, so they're a goal across several circuits", "Fixed the update notice repeating after updating"]}]}, {"date": "2026-11-17", "type": "update", "title": "Crystal Circuit 1.4.0: the Gauntlet and crafting", "message": "Take on the Gauntlet: ten duels against heroes of every other class, each with an objective to complete. Bank class essences, then craft your class's signature item.", "changes": [{"game": "Crystal Circuit", "items": ["Ten duels against AI heroes that guard, dodge and use their class skills", "A random objective in every fight, from 'land the first strike' to 'don't take any damage'", "Cash out to keep your essences, or fall and lose the run", "A new Crafting menu, reachable from every mode", "Six signature items that change your class skill, one for each class"]}]}, {"date": "2026-11-17", "type": "update", "title": "Crystal Circuit 1.3.0: Colosseum Cups", "message": "The Colosseum now has cup tournaments for your real hero. Win round after round, then cash out or push on for the cup, with cards, gems and gil to take into your next circuit.", "changes": [{"game": "Crystal Circuit", "items": ["Bronze, Silver and Crystal Cups, each ending with a boss", "After every win: take the purse and leave, or risk it for the next round", "Earn tickets by finishing circuits and topping podiums", "HP carries between rounds and used potions are gone for good", "Cup prizes include new cards for your deck, gems and rare finds"]}]}, {"date": "2026-11-17", "type": "update", "title": "Crystal Circuit 1.2.0: the Colosseum", "message": "Crystal Circuit has a Colosseum for practice fights. Build any hero you like, pick a foe and fight. No rewards and no risk to your saved heroes, just a best time to beat.", "changes": [{"game": "Crystal Circuit", "items": ["Pick any class, level, weapon, armour and gems for a practice fight", "Fight any group, boss or single enemy, at any enemy level you choose", "Choose the arena region and the difficulty", "Nothing touches your saved heroes, and your best clear time against each foe is kept", "A results card after every fight, and a Leave button to quit early"]}]}, {"date": "2026-11-17", "type": "update", "title": "Crystal Circuit 1.1.0: a proper main menu", "message": "Crystal Circuit now opens on a main menu of glowing gem buttons, and the same gem pads run the menu during a match, so everything looks and works the same wherever you are.", "changes": [{"game": "Crystal Circuit", "items": ["A main menu of gem-icon buttons, each opening its own page", "Board picker with a mini map of every board's shape", "A Heroes page for switching between heroes or making a new one", "The in-game menu is now a hub of the same gem pads, with a back arrow on every page", "Shop and Forge sit at the top of the hub at merchants, so you can change gear there too"]}]}, {"date": "2026-11-17", "type": "update", "title": "Crystal Circuit 1.0.0: the Fantasy Crystals overhaul", "message": "Crystal Circuit has a brand new look: a board of cut gems floating in a cosmic void, glass crystal pieces, a frosted glass top bar and a hand of full-art tarot cards. Playing cards feels new too: tap a hostile card, then tap the rival you want to hit.", "changes": [{"game": "Crystal Circuit", "items": ["A cosmic void board with a nebula, a crystal grid and a round sigil that pulses on boss rounds", "Gem tiles in ruby, sapphire, citrine and emerald, linked by a glowing circuit", "Glass crystal pieces with light trails, a warp beam and status effects you can see at a glance", "A frosted glass top bar with a class portrait, a Limit ring and gil that rolls up", "Full-art tarot cards: tap to read, tap a rival on the board to target, watch it fly and shatter"]}]}, {"date": "2026-11-17", "type": "update", "title": "Crystal Circuit 0.9.0: the graphical overhaul", "message": "Crystal Circuit has had a full makeover. The board, the arenas, your hero and every enemy have been redrawn, with weather, glowing effects and proper game pieces.", "changes": [{"game": "Crystal Circuit", "items": ["Raised stone board tiles, a glowing circuit path and game pieces for you and your rivals", "Flagstone arenas for each region with live weather: embers, snow, rain and lightning, drifting leaves", "Your hero now carries their class weapon: sword, fists, staff, bow, lance, or mace and shield", "New enemy designs, from slimes and flame wisps to horned brutes and glowing bosses", "Glowing slash and spell trails, and cards in your hand that look like cards"]}]}, {"date": "2026-11-17", "type": "announcement", "title": "New on the workbench: Crystal Circuit", "message": "A board game and an action RPG in one. Race three AI rivals round the board for 30 rounds, fight in real time whenever the Fate Die calls for it, and play cards to get ahead. Early build, free, and playable on your phone.", "changes": [{"game": "Crystal Circuit", "items": ["Roll 2d6 to move; a 12-sided Fate Die decides what each tile holds", "Real-time fights with guard, dodge, perfect guards, class skills and spells", "Six classes and a roster of heroes, each with their own gear and deck", "27 cards: hostile cards, hidden traps, Ward and Mirror, Pass the Buck", "Rivals with their own decks who hold grudges", "Bosses on rounds 10, 20 and 30, and podium prizes for distance and damage", "Merchants with a fresh stock every visit, and weapons and armour with gem sockets"]}]}, {"date": "2026-11-15", "type": "update", "title": "Tight Lines 0.26: an Android app, motion controls, four towns and a campervan", "message": "Tight Lines has grown a lot since the leaderboard went live. There's now a free Android app to download, motion controls on phones that support them, a full trading region with four towns, and a campervan to save up for.", "changes": [{"game": "Tight Lines", "items": ["Android app (test build): download the APK from the games room. It always loads the latest version", "Motion controls on phones that support them: tilt to steer the rod in a fight, and flick the phone to cast", "Four towns: Willowmere, Thornmere and Saltwick, which each pay best for a different kind of fish, and the city of Kingsbridge", "Request boards, town reputation, newspapers, gossip, festivals and seasonal prices", "Hunting, foraging, deeper cooking with 19 recipes, and dice-roll events on the road", "Injuries, four difficulty levels and tougher fish fights", "Keep net slots, tavern lockers, and a van or campervan from Kingsbridge Motors", "A little drive scene every time you travel"]}]}, {"date": "2026-11-14", "type": "update", "title": "30 × to Remember 0.12.0: the weekly bounty", "message": "A new weekly bounty goes up on the Notice Board every Monday. It's a big one, counted across every run you play that week, and it pays a guaranteed soulbound Rare or Epic.", "changes": [{"game": "30 × to Remember", "items": ["A weekly bounty that resets every Monday", "Progress counts across all your runs that week", "Guaranteed soulbound Rare or Epic reward"]}]}, {"date": "2026-11-14", "type": "update", "title": "30 × to Remember 0.11.0: bounties", "message": "The Notice Board now posts three bounties every loop. Hunt certain creatures, take down elites, find caches or survive the whole run, and collect gold, crystals and sometimes gear when you get back.", "changes": [{"game": "30 × to Remember", "items": ["Three fresh bounties on the Notice Board every loop", "Rewards of gold, crystals and sometimes gear, paid when the loop resets"]}]}, {"date": "2026-11-14", "type": "update", "title": "30 × to Remember 0.10.0: rebuild Bleakthorpe", "message": "Bleakthorpe can grow now. Spend crystals and gold at the new Notice Board on buildings the loop can't undo, starting with the old forge. Once it's rebuilt, the smith can temper your soulbound gear up to your level, reroll its affixes and raise its rarity.", "changes": [{"game": "30 × to Remember", "items": ["New Notice Board: five village projects that survive every reset", "The Smithy: temper, reroll and upgrade your gear", "A bigger tavern, a training yard, an apothecary and a watchtower"]}]}, {"date": "2026-11-13", "type": "update", "title": "30 × to Remember 0.9.0: the end of the loop", "message": "30 × to Remember now has an ending. After the four milestone bosses, fate sends two reflections after you: the Hollow Champion, the you that died that day, and then the Last Rememberer, who knows every loop you've lived. Beat him to free Bleakthorpe, then take on New Game+.", "changes": [{"game": "30 × to Remember", "items": ["The Hollow Champion copies your build and your moves, and counters anything you repeat", "The Last Rememberer turns your whole history against you", "An ending, credits, and New Game+ with tougher enemies", "Two new Legendaries: the Champion's Soul and the Final Memory"]}]}, {"date": "2026-11-13", "type": "update", "title": "30 × to Remember 0.8.0: the milestone bosses", "message": "From loop 5, a door that shouldn't be there appears once you've survived 20 minutes. Behind it waits the Forgotten King. Beat him to go deeper, and the Clockwork Sovereign, the Maw Beneath and the Paradox Regent follow. Each one fights differently, and each drops Legendary gear that binds to your hero for good.", "changes": [{"game": "30 × to Remember", "items": ["Four milestone bosses at loops 5, 10, 15 and 20, each with its own tricks", "Beat each boss to go deeper: until it falls, newer creatures stay away", "New Legendary gear: the King's Signet, Sovereign Gear, Abyssal Heart and Paradox Crown"]}]}, {"date": "2026-11-13", "type": "update", "title": "30 × to Remember 0.7.9: one street, three times", "message": "Battles now play out on hand-painted scenes of the same Bleakthorpe street, as it was, as it is, and as it will be. Look closely at the past and present: the differences are small, but they're there. The future isn't subtle at all.", "changes": [{"game": "30 × to Remember", "items": ["New painted battle scenes for the past, present and future", "Glowing lamps and windows, and fireflies over the ruins of the future", "Distant Echo rooms and the Chapel take you back to the past"]}]}, {"date": "2026-11-13", "type": "update", "title": "30 × to Remember 0.7.8: welcome to Bleakthorpe", "message": "The village finally wears its name: the hamlet screen is now Bleakthorpe. The full painting is back too, with the forest and the road south lit by fireflies.", "changes": [{"game": "30 × to Remember", "items": ["The hamlet is now called Bleakthorpe on screen", "The full village painting is back, with the southern forest and road"]}]}, {"date": "2026-11-13", "type": "update", "title": "30 × to Remember 0.7.7: a guided tour of the hamlet", "message": "New to Bleakthorpe? A quick tour now shows you around the hamlet the first time you arrive, pointing out every building and button. The hamlet screen is now just the map. You can replay the tour from Settings.", "changes": [{"game": "30 × to Remember", "items": ["First-visit tour of the hamlet, highlighting each place and button", "Replay the tour any time from Settings", "Cleaner hamlet screen: credits moved into Settings"]}]}, {"date": "2026-11-13", "type": "update", "title": "30 × to Remember 0.7.6: a cleaner hamlet", "message": "The hamlet screen is all map now. Menu, Party, Skills and the Dungeon are round buttons along the edges, and small gold sparkles mark each place. Press and hold the map to see every place name. Tap Party to see your team's levels and stats.", "changes": [{"game": "30 × to Remember", "items": ["Round buttons on the map edges for Menu, Party, Skills and the Dungeon", "Gold sparkles replace the place name tags. Press and hold the map to see the names", "New Party panel shows each member's portrait, level, stats and XP"]}]}, {"date": "2026-11-13", "type": "update", "title": "30 × to Remember 0.7.5: a new hamlet", "message": "The hamlet has a whole new look, hand-painted, and it's alive now: the rift swirls, embers drift up from the campfire, smoke curls from the chimneys and fireflies wander the trees. Keep an eye on it. Every so often, time stutters. If you're still on an old version, tap \"Get the latest version\" on the main menu.", "changes": [{"game": "30 × to Remember", "items": ["0.7.3: difficulty and class balance pass", "0.7.4: new rare gear suffix \"of Renewal\" heals a little each turn", "0.7.5: new painted hamlet map with animated effects", "0.7.5: every so often the hamlet freezes for a moment as the loop hiccups"]}]}, {"date": "2026-11-12", "type": "update", "title": "30 × to Remember 0.7.2: the Nemesis, new portraits and a new-look hero", "message": "The creature that kills a companion now keeps their true name. Bring them back as a stranger, help them remember, and a red Nemesis door will appear. Beat what's behind it to give them their name back. Lose three times and it gives the name back cursed. If you're still on an old version, tap \"Get the latest version\" on the main menu.", "changes": [{"game": "30 × to Remember", "items": ["0.7: Nemesis doors: the creature that killed a companion waits where they fell, and holds their true name", "0.7: win to restore every stranger it holds; lose three times and they come back Unworthy, weakened forever", "0.7: a full party wipe leaves one creature holding every lost name", "0.7.1: new detailed portraits for every character who speaks", "0.7.2: the hero fights with new painted sprites, and the wizard now waits outside his tower on the hamlet map"]}]}, {"date": "2026-11-12", "type": "update", "title": "30 × to Remember 0.6.6: a new look, inside and out", "message": "The whole game has been redrawn in detailed, lamplit pixel art: the hamlet, the dungeon rooms, the battle backdrops, and now every class and creature, with twice the detail they had before. The wizard, the tavern keeper, the shopkeeper and every companion you hire also talk from their own portrait. If you're still on an old version, tap \"Get the latest version\" on the main menu.", "changes": [{"game": "30 × to Remember", "items": ["0.6.6: every class and creature redrawn with twice the detail, shading and outlines", "0.6.5: new lit battle backdrops for every room: moonlit streets in the present, overgrown ruins in the future, ghostly blue in Distant Echoes", "0.6.4: dungeon rooms redrawn as torch-lit pixel-art chambers with real doors, era floors and a centrepiece for each place", "0.6.3: the hamlet map redrawn at night in detailed pixel art, with frozen chimney smoke, fountain spray and a floating apple", "0.6.2: the shopkeeper gets a talking portrait too", "0.6.1: talking pixel-art portraits for the wizard, the tavern keeper and all eight companion classes", "0.6.1: portraits for the hero, speaking enemies and the final bosses are ready for the story"]}]}, {"date": "2026-11-12", "type": "update", "title": "30 × to Remember 0.6: the bestiary arrives", "message": "Six updates since 30 × to Remember landed on the workbench, and the latest fills the dungeon with new creatures. Every one of them has its own trick, and the tougher ones only turn up as the loops go on. If you're still on an old version, tap \"Get the latest version\" on the main menu.", "changes": [{"game": "30 × to Remember", "items": ["0.6: 16 new creatures across six families, each with its own trick: charging boars, poisonous spiders, mites that steal seconds off your clock, and more", "0.6: Elite rooms now roll Elite, Champion or Dread enemies with modifiers like Brutal, Volatile and Chrono-Locked", "0.5: the hero's skill tree, a spider's web of six disciplines with 60 nodes and 6 hybrid keystones", "0.4: gold that carries between loops, a General Store, selling, binding gear and the Wizard's Sanctum", "0.3: the Cleric reworked with a Lily gauge, and healing that grows with your gear", "0.2: dice rolls replaced with Diablo-style stats: armour, crits and dodge"]}]}, {"date": "2026-11-10", "type": "announcement", "title": "New on the workbench: 30 × to Remember", "message": "There's a new page on the hub for games that are still being built, and the first one is 30 × to Remember. A wizard's spell went wrong and left Aetherfall stuck in time. You remember every loop. Nobody else does. It's an early build, so things will change, but it's fully playable and every review goes straight to me.", "changes": [{"game": "30 × to Remember", "items": ["Every action costs time, and beating enemies wins it back", "The loop always resets: your levels stay, and only soulbound gear survives", "Pixel-art battles with one sprite per class, coloured for each companion", "Lose a companion and they might come back as a stranger who doesn't remember you"]}]}, {"date": "2026-11-10", "type": "announcement", "title": "New game: Python Quest!", "message": "Part three of the Python trilogy is here. Python Kitchen teaches you to write code, Garage Code teaches you to fix it, and Python Quest teaches you to build something real with it. A half-finished JRPG is stuck in an old cartridge, and every quest builds one piece of it. Finish all 20 and the game you built becomes Ember Crown, a mini JRPG you can play, running on your own code.", "changes": [{"game": "Python Quest", "items": ["20 quests in four acts: the party, the battle system, loot and saves, and the dungeon", "Classes, inheritance, custom exceptions, testing, json saves and recursion", "Retro pixel art, and Bit the cartridge fairy explaining every error", "Bonus: Ember Crown, a mini JRPG powered by the code you wrote"]}]}, {"date": "2026-11-10", "type": "update", "title": "Garage Code 2.0: the sequel to Python Kitchen", "message": "Garage Code has been rebuilt as the next step after Python Kitchen. In the kitchen you learn to write Python. In the garage you learn to fix it. Every car rolls in with a broken program, and Les wants it signed off. It now runs real Python 3, so you learn to read the same error messages real programmers see.", "changes": [{"game": "Garage Code", "items": ["20 brand-new jobs across four bays, all about finding and fixing bugs", "Bugs that crash and bugs that don't: off-by-one, runaway loops, the 'or' trap and more", "New ideas Kitchen doesn't cover: sorting, sets, list comprehensions, classes and files", "A three-fault boss job on MOT day"]}]}, {"date": "2026-11-10", "type": "update", "title": "Peekaboo Meadow: the big update", "message": "Peekaboo Meadow has grown. There's a softer new look, two new places to visit with ten new animals, a colouring room, and a gentle bedtime wind-down: the sun sets, the moon comes out and every animal says goodnight before falling asleep. Lovely for the last game before bed.", "changes": [{"game": "Peekaboo Meadow", "items": ["New places: the farm and the beach, each with five animals to find", "Colouring: eight pictures and twelve colours", "Bedtime wind-down: tap the moon, or set a timer in the grown-ups menu", "A softer, gentler look with the same bold colours"]}]}, {"date": "2026-11-10", "type": "update", "title": "Solaris Gambit Update 5: Earth & Wind", "message": "The last two elements are here. Gorran Deepdelve has lived inside the same mountain for forty years, and sky-pirate Kestrel Vane has spent most of them raiding it. Beat the Hexbound Stranger to meet them, then collect all 15 cards to raise the Skyroot Colossus. We've also made saves safer and moved the Gauntlet to unlock after all eight rivals.", "changes": [{"game": "Solaris Gambit", "items": ["Two new rivals: Gorran Deepdelve and Kestrel Vane", "15 new Earth & Wind cards and their own pack in the shop", "Skyroot Colossus legend and Stone and Sky achievement", "Safer saves: a backup copy restores your progress if it goes missing", "Chapter legends stay a mystery until you beat both rivals"]}]}, {"date": "2026-11-09", "type": "update", "title": "Solaris Gambit Update 4: Water & Thunder", "message": "The third chapter rolls in off the coast. Vael Stormcrow whips up the storms and Mother Nerissa has spent thirty years calming the seas he churns. Beat Lady Corvina to meet them, then collect all 15 cards to raise the Maelstrom Leviathan.", "changes": [{"game": "Solaris Gambit", "items": ["Two new rivals: Vael Stormcrow and Mother Nerissa", "15 new Water & Thunder cards and their own pack in the shop", "Maelstrom Leviathan legend for completing the set", "Calm and Storm achievement"]}]}, {"date": "2026-11-09", "type": "update", "title": "Solaris Gambit Update 3: Shadow & Holy", "message": "A new chapter about two old allies turned enemies. Sir Caedric the Fallen broke his oath to the cathedral, and Oracle Seraphine has never forgiven him. Beat Sel & Nara to unlock it, and collect all 15 cards to earn the Eclipse Seraph.", "changes": [{"game": "Solaris Gambit", "items": ["Two new rivals: Sir Caedric the Fallen and Oracle Seraphine", "15 new Shadow & Holy cards and their own pack in the shop", "Eclipse Seraph legend for completing the set", "Light and Shade achievement, and chapter cards in Gauntlet drafts"]}]}, {"date": "2026-11-05", "type": "update", "title": "Python Kitchen 2.2: your pass, your specials", "message": "The pass now fills up as you learn: every ticket you clear adds a piece of kit, from a chopping board to pots, pans and a service bell, until it's a proper busy working pass. There's a recipe binder with a short page on every new idea, and graduates can write their own tickets and send them to friends as Chef's specials.", "changes": [{"game": "Python Kitchen", "items": ["The pass fills up with kit as you clear tickets", "Recipe binder: a page on every new idea", "Chef's specials: write and share your own tickets"]}]}, {"date": "2026-11-05", "type": "update", "title": "Python Kitchen 2.1: graduation day", "message": "Python Kitchen has a proper main menu, a one-minute guided tour of your first ticket, a quick recap quiz after each service, and a brand-new graduation project: build a working till that takes orders, catches bad input and prints a receipt. Clear it to become Chef Patron.", "changes": [{"game": "Python Kitchen", "items": ["Main menu with settings, reviews, Ko-fi and install", "Guided first ticket for brand-new coders", "Recap quizzes after every service", "Graduation project: ticket 25, The Pass Is Yours", "Chef's voice is now off by default"]}]}, {"date": "2026-11-05", "type": "announcement", "title": "Fairway Tales: play with friends online", "message": "You can now play Fairway Tales with your friends, each on your own phone, wherever you are. Make a room, send the code, and up to four of you play the same nine holes with the same pins and the same wind. Scores update live between holes, and a little pop-up tells you when a friend makes a birdie.", "changes": [{"game": "Fairway Tales", "items": ["Play with friends online: rooms for up to 4 players with live scores", "Fixed a rare freeze that could lock the game after a short backspin shot", "Skyreach best rounds now appear on the online leaderboard"]}]}, {"date": "2026-11-05", "type": "announcement", "title": "Fairway Tales 1.0: the story is complete!", "message": "Fairway Tales has reached version 1.0. Chapter 5 takes you to Skyreach for the Tour Championship: a clifftop course above the clouds, with chasms to carry and the world number one waiting in the final. Win it and the story gets a proper ending.", "changes": [{"game": "Fairway Tales", "items": ["Chapter 5: Skyreach, with 9 new holes, 4 new rivals and 4 new epic clubs", "Club rework: every club starts at 10, and rarity and level boost your fitted parts", "Pick your ball: Distance, Tour, Soft or Heavy", "Friendlier first few minutes, with tips on your first shots and a quick-start guide"]}]}, {"date": "2026-11-05", "type": "announcement", "title": "New for kids: Peekaboo Meadow!", "message": "Our first game for little ones is here. A sunny meadow where everything does something when you tap it: animals pop out of the bushes, the sun giggles and clouds rain flowers. A friendly voice asks your little one to find each animal, so no reading is needed and nobody ever loses.", "changes": [{"game": "Peekaboo Meadow", "items": ["Find the bunny, hedgehog, fox, frog and bird to fill the star jar", "Balloon party every five stars", "Press-and-hold grown-ups settings for sounds, voice and the find-it game"]}]}, {"date": "2026-11-05", "type": "announcement", "title": "New game: Garage Code!", "message": "Game number six is the second learn-to-code game, this time set in a car garage. Les the foreman hands you jobs, you write Python to sign them off, and the car on the ramp reacts to every line you write. No experience needed.", "changes": [{"game": "Garage Code", "items": ["10 jobs from print() to functions, with a short manual page for each new idea", "Tyre checks, fault codes and a boss-level MOT day tested on hidden cars", "Make your own jobs and share them with a mate"]}]}, {"date": "2026-11-04", "type": "announcement", "title": "New game: Python Kitchen!", "message": "Game number five is a bit different: it teaches you to code. Chef Dorran calls the orders from the pass, you write real Python to clear each ticket, and you work your way up from Kitchen Porter to Head Chef. No experience needed.", "changes": [{"game": "Python Kitchen", "items": ["24 tickets across breakfast, lunch, dinner and late service", "Practice station and a full Python cookbook with runnable examples", "Installs to your home screen and plays offline"]}]}, {"date": "2026-11-03", "type": "announcement", "title": "New game: Metropolitan Misadventure!", "message": "Game number four is here. A slapstick open-world crime caper where you nick cars, run dodgy jobs for five district contacts and build a criminal empire. Free to play and installable like the others.", "changes": [{"game": "Metropolitan Misadventure", "items": ["Five districts, each with its own contact and story chain", "Jobs, safe houses, businesses and a casino", "Installs to your home screen and plays offline"]}]}, {"date": "2026-11-01", "type": "announcement", "title": "Introducing the public leaderboards!", "message": "Both games now have online leaderboards, so you can see how you stack up against everyone else.", "changes": [{"game": "Tight Lines", "items": ["New public leaderboard: who caught what", "Catches show fish size and star rating"]}, {"game": "Fairway Tales", "items": ["New daily challenge leaderboard", "Best round on each course", "Holes-in-one hall of fame"]}]}]
+[
+ {
+  "date": "2026-12-30",
+  "type": "update",
+  "title": "Leonida Map 0.1.6: upgrades and missables",
+  "message": "Never miss the good stuff again. There's a new Permanent Upgrades deck with stat boosts, unique guns, free cars and the big cash jobs, each with who gets it, step-by-step unlocks and its sources. Anything you can miss for good now has a red ring on the map, and if you tell the app where you are in the story, it warns you before you start a mission that would lock things out. Spoiler-light is on by default, so names stay hidden until you tap. It's all from public guides, cross-checked, and not tested in-game yet, so tell me if anything's off.",
+  "changes": [
+   {
+    "game": "Leonida Map",
+    "items": [
+     "Permanent Upgrades deck: 44 cards in five sections, with Show on map and Done ticks (0.1.6)",
+     "Traffic-light missables: red for gone for good, orange for missable for now, plus a Missables only switch (0.1.6)",
+     "Where am I in the story? warns you before a point of no return (0.1.6)",
+     "Missables checklist in story order with a secured count (0.1.6)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "type": "announcement",
+  "title": "New game: Anvil & Ember",
+  "message": "The old smith has left you a hammer, a forge and a cat who is technically in charge. Anvil & Ember is a cosy little forge game: heroes turn up wanting weapons, you make them, and a few jobs later they come back to tell you what happened. You can't lose, and there's a proper ending to reach. It's brand new, so if anything looks or feels off on your phone, tap Review in the game and tell me.",
+  "changes": [
+   {
+    "game": "Anvil & Ember",
+    "items": [
+     "Version 1.0.0 is out, free in your browser",
+     "Five hands-on stages: design, heat, hammer, quench and polish",
+     "15 kinds of hero, six kinds of weapon and seven metals to work with",
+     "Steady Hands, Reduce Motion and Large Text in Settings",
+     "Install it to your home screen and it works offline"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-27",
+  "type": "update",
+  "title": "Garage Code and Python Quest get the same treatment",
+  "message": "After fixing Python Kitchen, we went hunting for the same bugs in the other two Python games and found plenty. So the whole trilogy is now easier to pick up and harder to get stuck in: help shows up right where you're typing, endless loops have a Stop button, and the Next button is always there when you finish.",
+  "changes": [
+   {
+    "game": "Garage Code",
+    "items": [
+     "Opens on your next job, not the one you just finished",
+     "Les's hints and explanations sit by your code, and hints stay once you've paid for them",
+     "Finish a job and see the car on the ramp, with Next job right under it",
+     "The job maker keeps your unfinished job, and Reset code can be undone",
+     "See output as your code runs, with a Stop button",
+     "Your rank goes by what you've earned, so hints can't demote you"
+    ]
+   },
+   {
+    "game": "Python Quest",
+    "items": [
+     "Opens on your next quest, not the one you just finished",
+     "Bit's hints and explanations sit by your code, and hints stay once you've paid for them",
+     "See output as your code runs, with a Stop button",
+     "Reset code can be undone",
+     "Leave Ember Crown mid-dungeon and Carry on from the same spot"
+    ]
+   },
+   {
+    "game": "Python Kitchen",
+    "items": [
+     "Next ticket is right there when you clear one, on phones too (2.3.1)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-27",
+  "type": "update",
+  "title": "Python Kitchen 2.3: you spoke, chef listened",
+  "message": "A player wrote in with five things that tripped them up, and every one was a fair point. So they're all fixed. Carry on picks up where you really left off, hints turn up right where you're looking, and code that won't finish now has a Stop button. Got something that bugs you? Email hello@kralnugames.com. I read every one.",
+  "changes": [
+   {
+    "game": "Python Kitchen",
+    "items": [
+     "Carry on goes to the first ticket you haven't cleared (2.3)",
+     "Hints show right under the hint button, so you can't miss them on a phone",
+     "Close the menu with a button, Escape, a tap outside or your phone's Back button",
+     "Loading a recipe card no longer loses your own practice code",
+     "See output as your code runs, with a Stop button for endless loops",
+     "Fixed: Chef's special links open even if the game is already open"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-27",
+  "type": "update",
+  "title": "Crystal Circuit 1.25: a better first ten minutes",
+  "message": "Never played Crystal Circuit? Start now. Pick Story and Felix's journal teaches you as you go, or Jump in for one practice fight and a 10-round starter circuit. Either way you're fighting within a few taps, and you'll learn to guard before the circuit makes you. Already playing? Your heroes carry over, and your rivals have stopped dawdling.",
+  "changes": [
+   {
+    "game": "Crystal Circuit",
+    "items": [
+     "Choose Story or Jump in, with a new 10-round starter circuit (1.25)",
+     "Lessons you learn by doing, and losing one costs nothing",
+     "Shorter Prologue: six chapters, with your progress carried over",
+     "A gentler first circuit, and every class can cast Fire from level 1",
+     "Faster rival turns, with a SPEED UP button",
+     "Fixed: skipping the Prologue no longer unlocks its achievements"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-24",
+  "type": "update",
+  "title": "Brick by Brick 0.1.2: safer updates",
+  "message": "A small tidy-up behind the scenes. New versions now download fully before they take over, so losing signal halfway can't break your game.",
+  "changes": [
+   {
+    "game": "Brick by Brick",
+    "items": [
+     "Safer updates, with a clear message if one can't finish (0.1.2)",
+     "Get Latest Version always fetches the newest files",
+     "Reset save data now works from the pause menu too"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-24",
+  "type": "new",
+  "title": "Brick by Brick: tidy the mountain, rescue teddy",
+  "message": "A new cosy sorter joins the games room. The playroom floor is buried under toy bricks and teddy is somewhere underneath: sort bricks into their tubs by colour, then shape, then both together, and dig him out. Start with a cosy 60, or take on the big 300 and the ridiculous 1,000. No timer, no way to lose, just a tidy floor at the end of it.",
+  "changes": [
+   {
+    "game": "Brick by Brick",
+    "items": [
+     "New game: cosy brick-tidying sorter, free in your browser",
+     "Three piles: Cosy 60, Big 300 and Ridiculous 1,000 bricks",
+     "Sleepy buried bricks wake as you dig, with save and resume",
+     "Before and after slider, and a rocket waiting for teddy"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "type": "update",
+  "title": "Crystal Circuit 1.24: build your sky",
+  "message": "Gems are collected, not sold. Duplicate gems now join your astral sky as star clusters — two Fire a binary pair, four Aero a small nebula. Socket one and a companion star winks out; take it back and it rejoins the cluster. Your sky grows with every run.",
+  "changes": [
+   {
+    "game": "Crystal Circuit",
+    "items": [
+     "Duplicate gems form star clusters in the astral sky (1.24)",
+     "Companion stars wink in and out as gems socket and return"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "type": "update",
+  "title": "Crystal Circuit 1.23: your crystal, unmistakable",
+  "message": "Board pieces are now faceted crystals with the class symbol glowing inside. Yours burns gold and brightest, rivals carry their own colours, and the active piece pulses on its turn — no more hunting for yourself mid-board. Installed apps will offer the update on next open.",
+  "changes": [
+   {
+    "game": "Crystal Circuit",
+    "items": [
+     "Crystal board pieces with glowing class symbols (1.23)",
+     "Player piece gold and brightest, turn pulse, shared-tile clusters"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "type": "update",
+  "title": "Crystal Circuit 1.22: the big screen treatment",
+  "message": "Desktop and the Linux app now use the full width: wider title, two-column menus, bigger board with standings and hand at the sides, roomier Equip, Enhance and deck screens. Arrow keys and Escape work, controls can be rebound in Settings, and heroes can finally be given names — the King's Board invitation will address them properly.",
+  "changes": [
+   {
+    "game": "Crystal Circuit",
+    "items": [
+     "Wide desktop/Linux layouts, two-column menus, bigger board (1.22)",
+     "Keyboard navigation and rebindable controls (1.22)",
+     "Name your heroes, rename anytime (1.22)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "type": "update",
+  "title": "Crystal Circuit 1.21: the circuit has noticed you",
+  "message": "Two quiet updates. In 1.20 the circuit started whispering — torn letters on the board, rival lines, and something that watches strong heroes. In 1.21 the final round answers heroes who arrive under-ready, level-30 heroes may receive an invitation, and retiring a level-30 hero is now their final journey. No spoilers here; the game will tell you itself.",
+  "changes": [
+   {
+    "game": "Crystal Circuit",
+    "items": [
+     "Whispers, torn letters and survival lore (1.20)",
+     "A new answer for under-ready heroes in the final round (1.21)",
+     "An invitation for level-30 heroes; retiring at 30 is a final journey (1.21)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "type": "update",
+  "title": "Crystal Circuit 1.19: now an app",
+  "message": "Crystal Circuit is installable: an Android APK and Linux builds (.deb and AppImage), free with no ads and no account, offline from first launch and self-updating. The app keeps its own save, separate from your browser. Downloads, checksums and honest install guidance — including Google Play Protect — are on the download page.",
+  "changes": [
+   {
+    "game": "Crystal Circuit",
+    "items": [
+     "Android APK and Linux .deb/AppImage downloads (1.19)",
+     "Offline from first launch, self-updating, checksums published",
+     "Android visitors offered the app with install guidance",
+     "Proper soundtrack: title, board, fights, bosses, Gauntlet, Cup crowd (1.19.1)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "title": "Crystal Circuit 1.18: the monsters are painted",
+  "changes": [
+   {
+    "game": "Crystal Circuit",
+    "items": [
+     "Painted creatures and bosses in every fight (1.18)",
+     "One equip system and astral gem socketing everywhere, Colosseum included (1.17)",
+     "Crafting silhouette fills as ingredients gather (1.17)",
+     "Portrait-led Cards, Rivals, Status and Heroes (1.17)",
+     "The final boss looks the part; packs keep their distance (1.18.1–1.18.2)"
+    ]
+   }
+  ],
+  "type": "update",
+  "message": "Every creature and boss in Crystal Circuit now has a painted portrait that always faces you in a fight, from the Gloop to the Brute. Elemental glow shows their region, packs spread out instead of piling up, and hitboxes are unchanged — the shadow marks the real hit position. 1.17 brought Bucket 2: one way to equip and one way to socket gems everywhere including the Colosseum, a Crafting silhouette that fills as you gather ingredients, and portrait-led Cards, Rivals, Status and Heroes screens."
+ },
+ {
+  "date": "2026-12-20",
+  "type": "update",
+  "title": "Leonida Map 0.1.5: quests on the map",
+  "message": "Side jobs now have their own section. Side missions, vehicle requests, Bret's target decks and Wyman's car parts are on the map with a Quests button, a Mark done tick and their own progress bar on the 100% page. Quest details can name story chapters, so on the no-spoilers setting they stay folded until you tap. Only quests the community map has located are shown, so it isn't every quest in the game yet.",
+  "changes": [
+   {
+    "game": "Leonida Map",
+    "items": [
+     "New Quests & side jobs group with 67 pins, 16 of them new (0.1.5)",
+     "Mark done, a Quests button in Goodies and a Quests section on the 100% page (0.1.5)",
+     "Quest details fold away on the no-spoilers setting (0.1.5)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-20",
+  "type": "update",
+  "title": "Leonida Map 0.1.4: share a pin",
+  "message": "Found something good? Every marker, building, your own pins and any spot you long-press now has a Share button. Send the link to a mate and when they open it, the map flies straight there and shows the pin. The place travels inside the link itself, so there are no accounts and nothing is stored on a server, and for your own pins you choose whether your note goes along with it.",
+  "changes": [
+   {
+    "game": "Leonida Map",
+    "items": [
+     "Share button on markers, buildings, your pins and long-pressed spots (0.1.4)",
+     "Opening a shared link shows the pin with a 'Shared with you' card: save it, add it to a list or dismiss it (0.1.4)",
+     "Works without an account, and creating a link works offline (0.1.4)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-20",
+  "type": "update",
+  "title": "Crystal Circuit 1.16: menus worth looking at",
+  "image": "/crystal-circuit-lineup.webp",
+  "imageAlt": "Pixel-art line-up of six Crystal Circuit heroes on a floating crystal board at sunset",
+  "message": "Crystal Circuit's menus have had the full treatment. Every weapon, armour and accessory now has its own painting, and weapons change colour with their tier. Building your deck is a table now: spare cards along the top, your deck fanned out below, drag cards between them — decks can be 15 to 20 cards. Equip shows your hero with a slot for each piece. And Enhance turns your gems into stars in a night sky: pluck one out and drop it into a socket. Four new accessories join the shelf, too.",
+  "changes": [
+   {
+    "game": "Crystal Circuit",
+    "items": [
+     "Painted icons for every weapon, armour and accessory; weapons tint by tier (1.16.0)",
+     "New deck table: storage across the top, deck fanned below, drag or tap to move cards (1.16.0)",
+     "Decks can now be 15 to 20 cards (1.16.0)",
+     "Paper-doll Equip screen with stat-change preview (1.16.0)",
+     "Enhance sky: gems are stars you pluck into sockets (1.16.0)",
+     "Four new accessories: Heart Pendant, Lucky Coin, Limit Bell and Thief's Glove (1.16.0)",
+     "Proper loading screen: menu and music now start together, odd jingle removed (1.16.1)",
+     "Menu tidy-up: readable panels, empty screens show what goes there, locked things look locked (1.16.2)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-20",
+  "type": "update",
+  "title": "Crystal Circuit 1.15: retired heroes, rival duels",
+  "image": "/crystal-circuit-lineup.webp",
+  "imageAlt": "Pixel-art line-up of six Crystal Circuit heroes on a floating crystal board at sunset",
+  "message": "Your retired heroes are done resting. Retire four heroes to the Hall of Heroes and the Hall Tournament opens: an eight-hero knockout bracket — quarter-finals, semi-finals and a final — fought by your own legends, with the Hall Champion title for the winner. The Arena also sells duel contracts now: fight your own retired heroes and win to claim their keepsakes.",
+  "changes": [
+   {
+    "game": "Crystal Circuit",
+    "items": [
+     "Hall Tournament: retire four heroes to unlock an eight-hero knockout bracket in the Colosseum (1.15.0)",
+     "Quarter-finals, semi-finals and a final, fought by your retired heroes, with the Hall Champion title at stake (1.15.0)",
+     "Duel contracts in the Arena: fight your own retired heroes for keepsakes (1.15.0)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "type": "update",
+  "title": "Crystal Circuit 1.14.3: meet the heroes",
+  "image": "/crystal-circuit-lineup.webp",
+  "imageAlt": "Pixel-art line-up of six Crystal Circuit heroes on a floating crystal board at sunset",
+  "message": "Crystal Circuit has a new coat of paint. The heroes now gather on the title screen, every class has its own painting when you pick who to play, and a floating crystal board sits behind the menus. It all works offline, same as before.",
+  "changes": [
+   {
+    "game": "Crystal Circuit",
+    "items": [
+     "New title screen art, and a painting for each class when you make a hero (1.14.2)",
+     "Class portraits redrawn to match their paintings, with a new look for the Lancer and the Ranger (1.14.3)",
+     "A crystal board behind the menus, and a proper preview picture when you share the game (1.14.2)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "type": "update",
+  "title": "Crystal Circuit 1.14: a new circuit every day",
+  "message": "A big one for Crystal Circuit. There's now a Daily Circuit: ten rounds, one boss, and the same board and rivals for everyone each day. Beaten the Tyrant at level 30? Circuit+ lets that hero go again against tougher enemies for better pay. When a hero has earned a rest, they retire to the Hall of Heroes and leave something behind for the next one. And your rivals finally have faces to go with all that talking.",
+  "changes": [
+   {
+    "game": "Crystal Circuit",
+    "items": [
+     "Daily Circuit: play it as often as you like, keep your best result and share the daily code to compare with friends (1.14.0)",
+     "Circuit+: five tougher tiers, each with bigger K-Buks rewards and a Champion title (1.14.0)",
+     "Hall of Heroes: a level 30 hero leaves a Hero Soul that gives another hero a second skill. Retire earlier and some of their EXP goes to your next new hero (1.14.0)",
+     "Portraits for all eight rivals, the Gauntlet Herald, the Proving Hall challengers and every class (1.14.1)",
+     "Full sound and music: dice, cards, spells, sword hits, boss fights and the Colosseum crowd, with volume sliders in Settings (1.13.2)",
+     "Fixed: menu tiles squashed into one column, and the Roll button sticking when you started a new circuit straight after finishing one (1.14.0)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "type": "update",
+  "title": "Leonida Map 0.1.3: much faster offline",
+  "message": "A speed fix after the first day of testing. The map was slow, especially offline, because every map square was hunted for the long way round in the downloaded packs. Now it finds them straight away, so the map draws several times faster and the app starts quicker. Your offline packs and progress are kept, so there's no need to download anything again.",
+  "changes": [
+   {
+    "game": "Leonida Map",
+    "items": [
+     "Map squares load from your offline packs in milliseconds instead of a third of a second each (0.1.3)",
+     "Faster start-up (0.1.3)",
+     "With no signal, missing map squares are skipped straight away instead of waiting (0.1.3)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "type": "announcement",
+  "title": "New in Apps: Leonida Map",
+  "message": "Something I built for my own GTA VI playthrough, now in the Apps section. It's an unofficial, fan-made companion map of Leonida: collectibles and side activities on one zoomable map, buildings coloured by whether you can go inside, and flash cards for random events, tips, cheats and wrestling moves. Download the map pack once and it works in airplane mode. Free, no ads, no sign-ups. Not affiliated with Rockstar Games.",
+  "changes": [
+   {
+    "game": "Leonida Map",
+    "items": [
+     "Over 10,000 community-reported markers in 65 categories, with a one-tap Goodies button (0.1.2)",
+     "9,350 buildings: dark red = confirmed enterable, light red = one report, blue = closed, hatched = unknown (0.1.2)",
+     "100% checklist, your own pins, notes, lists and routes (0.1.2)",
+     "Four flash-card decks, including 62 cheat codes and 35 wrestling moves (0.1.2)",
+     "Offline map packs from about 30 MB (0.1.2)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "type": "update",
+  "title": "HTML Teacher 0.1.2: friendlier for first-timers",
+  "message": "A polish pass after the first round of testing. The lesson list now says what you'll learn in plain English, code never runs off the side of your phone, and if you get a quiz question wrong you can try that one again straight away.",
+  "changes": [
+   {
+    "game": "HTML Teacher",
+    "items": [
+     "Plain-English lesson descriptions on the home screen (0.1.2)",
+     "Long lines of code wrap instead of scrolling sideways (0.1.2)",
+     "Spot it examples only use tags you've already learned (0.1.2)",
+     "Get a quiz question wrong? See why, then try that question again (0.1.2)",
+     "Easier-to-read text, clearer buttons, and Reset only works once you've changed something (0.1.2)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "type": "announcement",
+  "title": "New in Learn: HTML Teacher",
+  "message": "A new one for the workshop, and a bit different: HTML, the stuff every browser game is built from. Eight short Beginner lessons, each with a live preview you can poke at as you type, tag buttons so you're not hunting for angle brackets on a phone keyboard, questions on real-looking game code, and a quick quiz. It finishes with a final boss: read a whole game's index.html and label every section. Free, no sign-ups, and you can install it on your phone or laptop. Intermediate and Advanced lessons are on the way.",
+  "changes": [
+   {
+    "game": "HTML Teacher",
+    "items": [
+     "8 Beginner lessons, from your first tag to divs, classes and IDs (0.1.0)",
+     "Live preview on every lesson, with tap-to-insert tag buttons and a Reset button (0.1.0)",
+     "Spot it questions on menus, leaderboards and settings screens, and a 3-question quiz per lesson (0.1.0)",
+     "Final boss: label every section of a full game index.html (0.1.0)",
+     "Install on phone or laptop, works offline (0.1.1)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "type": "update",
+  "title": "Crystal Circuit 1.12: your rivals talk",
+  "message": "The rivals have found their voices. Brann laughs it off, Sera looks down her nose, Ilko apologises while he robs you, and Orla barely speaks at all. They gloat when they take the lead, grumble when they fall behind, taunt each other with their cards, and tell you when you've become their top grudge. Don't fancy the chatter? Turn it off in Settings.",
+  "changes": [
+   {
+    "game": "Crystal Circuit",
+    "items": [
+     "Eight rivals, eight personalities: lines for the lead, last place, doubles, wipes, traps, Pass the Buck, grudges and the podium (1.12.0)",
+     "Rival decks have their say when cards land on you, and rivals taunt each other with them too (1.12.1)",
+     "Class heroes shout as they fight in the Gauntlet, the Proving Hall and Colosseum duels, and the Gauntlet has opponent intros and a herald (1.12.0)",
+     "Boss rounds get a word from the pack before the fight (1.12.0)",
+     "New Rival chatter setting to switch it all off (1.12.0)",
+     "Achievements: fifteen to unlock across circuits, Story, Cups and the Gauntlet, each with a title for your hero card (1.11.0)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "type": "update",
+  "title": "What's For Dinner? 0.4: snap your fridge",
+  "message": "Take a photo of your fridge or cupboard and What's For Dinner? suggests the ingredients it can see. Tap the right ones to add them, then find recipes. It all happens on your phone, so your photo is never uploaded. The food spotter is a one-off download of about 26 MB, then it works offline.",
+  "changes": [
+   {
+    "game": "What's For Dinner?",
+    "items": [
+     "Snap your fridge: photo in, tap-to-add ingredient suggestions out (0.4.0)",
+     "Works on your phone with no uploads, and offline after a one-off download (0.4.0)",
+     "Remove the food spotter in Settings to free up space (0.4.0)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "type": "announcement",
+  "title": "New: an Apps section, and our first app, What's For Dinner?",
+  "message": "Kralnu Games isn't only games any more. The new Apps section is for handy little tools, and the first one is What's For Dinner?, a mate's idea (cheers, Deepercuts). Pick what's in your fridge, tap one button, and it searches proper recipe sites with your ingredients already filled in. Free, no ads, no sign-ups, and it works offline.",
+  "changes": [
+   {
+    "game": "What's For Dinner?",
+    "items": [
+     "Pick a main, a carb and a veg, or type your own if it's not on the list (0.3.0)",
+     "Add up to 3 more ingredients of your own (0.3.0)",
+     "One tap searches BBC Good Food, Allrecipes, Jamie Oliver and Tesco Real Food (0.1.0)",
+     "Short of something? Find your nearest supermarket on the map (0.1.0)",
+     "Light and dark themes, bigger text option, remembers your picks, installs and works offline (0.2.0)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "type": "update",
+  "title": "Crystal Circuit 1.10.2: fights reworked",
+  "message": "Crystal Circuit's fights have been reworked from the ground up. Magic is a tool, not a main weapon, healing is capped, and every class fights differently — then check the new battle report to see exactly how you did.",
+  "changes": [
+   {
+    "game": "Crystal Circuit",
+    "items": [
+     "Fights reworked: spells cost more, each has its own cooldown, and nothing refills MP in a fight except Ethers (1.10.0)",
+     "Monk Chi Prayer replaces Chi Dash, Ranger arrows are faster and harder, and Guardian Bulwark replaces Bash (1.10.0)",
+     "Enemies are quicker, with flankers, hunters and Brutes that dash in to close the gap (1.10.0)",
+     "Battle report after every fight: damage by source, damage taken, guards and dodges, healing, MP and a health graph (1.10.1)",
+     "Button size and a drag-to-move button layout editor in Settings (1.10.0)",
+     "Guard Charm now strengthens Bulwark for Guardians, Cure costs full MP on Mage, and the battle report button stays reachable on the board (1.10.2)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "type": "update",
+  "title": "Tabletop Racing 2.6: build your own track",
+  "message": "Draw a loop with your finger and it becomes a real circuit. Pick the desk, the workbench, the felt, or snap a photo of your own table and race on it. Decorate it, name it, set records on it and share it with a friend by code.",
+  "changes": [
+   {
+    "game": "Tabletop Racing",
+    "items": [
+     "My Tracks: up to 8 hand-drawn circuits (2.6.0)",
+     "Photo tracks: race on a picture of your real table (2.6.0)",
+     "Decorate with props, a rubber duck or toy bricks, and pick a track colour (2.6.0)",
+     "Share and import tracks with a code (2.6.0)",
+     "Quick race, time trial and drift on your own tracks (2.6.0)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "type": "update",
+  "title": "Tabletop Racing 2.5: toy motors",
+  "message": "Every car now runs on a real toy motor, each with its own trick. Battery cars top up on blue charger pads, pull-backs wind up when you hold the brake, wind-ups store your drifts for the straights and flywheels reward clean driving. Swap motors and fit gadgets in the Garage's new Mods tab.",
+  "changes": [
+   {
+    "game": "Tabletop Racing",
+    "items": [
+     "Four motor types: Battery, Pull-back, Wind-up and Flywheel (2.5.0)",
+     "Charger pads on every track for battery cars (2.5.0)",
+     "Garage Mods: motor kits and gadgets (Magnet, Lolly-stick spoiler, Big cell, Eraser bumper) (2.5.0)",
+     "Upgrades are now toy parts: rubber-band tyres, a bigger motor and a gear set (2.5.0)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "type": "update",
+  "title": "Tabletop Racing 2.4: the table fights back",
+  "message": "The living table is here. Mid-race, a giant hand might plonk a mug on the track, the cat might take a swipe at you, a phone can buzz the cars sideways, coffee gets knocked over and the lights can go out. Every event is flagged first, and you can turn it up or off in Settings.",
+  "changes": [
+   {
+    "game": "Tabletop Racing",
+    "items": [
+     "A hand puts mugs down on the track and later comes back for them (2.4.0)",
+     "Cat paw swipes, phone buzzes, coffee knocked over and lights-out moments (2.4.0)",
+     "Living table setting (Off / Some / Lots) and a new Busy table daily twist (2.4.0)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "type": "update",
+  "title": "Tabletop Racing 2.3: Race Modes",
+  "message": "Four new ways to race. Sprint across three new point-to-point courses, go head to head in a Drag duel on a ruler, chain drifts for points, or survive a 10-lap Endurance race with tyre wear and pit stops.",
+  "changes": [
+   {
+    "game": "Tabletop Racing",
+    "items": [
+     "Sprint: three new courses, Desk Dash, Bench Run and Felt Rally (2.3.0)",
+     "Drag: launch on green and nail your gear changes (2.3.0)",
+     "Drift: build a multiplier with long drift chains, and a bump breaks it (2.3.0)",
+     "Endurance: 10 laps with tyre wear, battery drain and a pit box (2.3.0)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "type": "update",
+  "title": "Tabletop Racing 2.2: Daily Races and things to spend your K-Buks on",
+  "message": "Three new Daily Races land every day, on Easy, Normal and Hard, each with its own twist. Win medals, build a streak, and spend your K-Buks in the Garage on upgrades and liveries, or unlock Reverse and Night versions of the tracks.",
+  "changes": [
+   {
+    "game": "Tabletop Racing",
+    "items": [
+     "Daily Races: three a day, each with a twist like lights out, no drifting or a borrowed car, with medals and a streak bonus (2.2.0)",
+     "Garage upgrades: tyres, motor and gearing, three levels each (2.2.0)",
+     "Five liveries and five boost-flame colours (2.2.0)",
+     "Unlock Reverse and Night versions of every track; Night races run on headlights (2.2.0)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "type": "update",
+  "title": "Grand Tabletop Compendium: now on Android too",
+  "message": "The Compendium's Android app is out. Download the APK from the releases page on your phone and open it: every game and all the music are inside, so it plays offline from the first launch.",
+  "changes": [
+   {
+    "game": "Grand Tabletop Compendium",
+    "items": [
+     "Android app (APK) added to the 1.16.0 release, alongside the Linux .deb and AppImage"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "type": "update",
+  "title": "Grand Tabletop Compendium 1.16.0: now an app for Linux",
+  "message": "The Compendium is now a proper Linux app (.deb for Pop!_OS, Ubuntu, Debian and Mint, plus an AppImage), with every game and all the music inside so it plays offline from the first launch. The Android app is on the way.",
+  "changes": [
+   {
+    "game": "Grand Tabletop Compendium",
+    "items": [
+     "Linux app: .deb and AppImage on the GitHub releases page (1.16.0)",
+     "In the app, Get latest version opens the newest release, and a notice shows when one comes out (1.16.0)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "type": "update",
+  "title": "Grand Tabletop Compendium 1.15.0: parlour music",
+  "message": "The parlour has real music now. Nine tracks of lounge, jazz, piano, acoustic and waltzes play in a shuffled loop while you play, and they work offline once they've played.",
+  "changes": [
+   {
+    "game": "Grand Tabletop Compendium",
+    "items": [
+     "Nine music tracks in a shuffled loop (1.15.0)",
+     "Settings: choose Parlour tracks or the old music box, see what's playing, and Skip (1.15.0)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "type": "update",
+  "title": "Tabletop Racing 2.1.2: full screen",
+  "message": "Tabletop Racing now goes full screen and hides your phone's time, signal and battery bar, in portrait and landscape. It's on by default and you can switch it off in Settings.",
+  "changes": [
+   {
+    "game": "Tabletop Racing",
+    "items": [
+     "Full screen mode, on by default (Settings › Full screen) (2.1.2)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "type": "update",
+  "title": "Tabletop Racing 2.1.1: install fix",
+  "message": "A quick fix: the Install button no longer hangs around once you've installed the game.",
+  "changes": [
+   {
+    "game": "Tabletop Racing",
+    "items": [
+     "The Install button now hides once the game is installed, and when you play from your home screen (2.1.1)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "type": "update",
+  "title": "Tabletop Racing 2.1: clutter and landscape",
+  "message": "The tracks got messier. Fallen pencils, rulers, screwdrivers and dominoes now block part of the road, loose bits can be shoved out of the way, and there's a new landscape mode with touch buttons you can move and resize.",
+  "changes": [
+   {
+    "game": "Tabletop Racing",
+    "items": [
+     "Cars no longer roll backwards on the grid before the start (2.1.0)",
+     "Fallen pencils and a ruler on the desk, screwdrivers and a spanner on the bench, dominoes on the games table (2.1.0)",
+     "Erasers, paperclips, drawing pins, bolts, nuts, washers, dice, chips and meeples you can knock around (2.1.0)",
+     "Slow patches of pencil shavings, sawdust and popcorn (2.1.0)",
+     "Landscape mode, and touch buttons you can move and resize, with separate layouts for portrait and landscape (2.1.0)",
+     "Rivals now steer around everything in their way (2.1.0)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "type": "update",
+  "title": "New on the workbench: Tabletop Racing",
+  "message": "A top-down toy car racer is now on the WIP page. Race across a study desk, a workshop bench and a game-night table, drift for boosts and win a Grand Prix. It's an early build, so expect changes, and the review button is in the More menu.",
+  "changes": [
+   {
+    "game": "Tabletop Racing",
+    "items": [
+     "Three tracks: Study Desk, Workshop Bench and Game Night (2.0.0)",
+     "Drift boosts, boost pads, coffee spills and rails that bounce you off (2.0.0)",
+     "Grand Prix, Quick Race and Time Trial with a ghost car (2.0.0)",
+     "Garage with six cars and eight paints, bought with K-Buks (2.0.0)",
+     "Touch, tilt, keyboard and gamepad controls; install it to play offline (2.0.0)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-03",
+  "type": "update",
+  "title": "Tight Lines 0.45: music and real sounds",
+  "message": "Tight Lines now has a soundtrack and recorded sound effects. Gentle acoustic music plays on the river and lake, there's a country tune at the inn, quieter music in the evening, moodier tracks in bad weather, and a tense score when you hook something legendary.",
+  "changes": [
+   {
+    "game": "Tight Lines",
+    "items": [
+     "Music that changes with where you are, the weather and big fights, fading smoothly between tracks (0.45)",
+     "Recorded splashes, bubbles, flapping fish, coins and a thump into the keep net, plus level-up and new-species jingles (0.45)",
+     "Lapping lake water, waves at the coast, birdsong, woodland rain and a creaking boat (0.45)",
+     "New Music volume in Settings. At 0% no music is downloaded (0.45)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-26",
+  "type": "update",
+  "title": "Meet K-Buks: one currency for every Kralnu game",
+  "message": "Every game with money now uses K-Buks (Kb), the Kralnu Games currency, with a new hand-drawn gold coin icon. Your savings carry over exactly as they were.",
+  "changes": [
+   {
+    "game": "Tight Lines",
+    "items": [
+     "Fish Bucks are now K-Buks (0.40.0)"
+    ]
+   },
+   {
+    "game": "Fairway Tales",
+    "items": [
+     "Coins are now K-Buks (1.4.1)"
+    ]
+   },
+   {
+    "game": "Solaris Gambit",
+    "items": [
+     "Coins are now K-Buks (1.0.1)"
+    ]
+   },
+   {
+    "game": "The Grand Tabletop Compendium",
+    "items": [
+     "The casino bank, Landlords of Larkford money and Torchlight Delve gold are now K-Buks (1.14.3)"
+    ]
+   },
+   {
+    "game": "Crystal Circuit",
+    "items": [
+     "Gil is now K-Buks (1.7.1)"
+    ]
+   },
+   {
+    "game": "30× to Remember",
+    "items": [
+     "Gold is now K-Buks (0.12.1)"
+    ]
+   },
+   {
+    "game": "Last Light",
+    "items": [
+     "Coins are now K-Buks"
+    ]
+   },
+   {
+    "game": "Metropolitan Misadventure",
+    "items": [
+     "Cash is now K-Buks"
+    ]
+   },
+   {
+    "game": "Garage Code",
+    "items": [
+     "Your takings are now paid in K-Buks"
+    ]
+   },
+   {
+    "game": "Python Quest",
+    "items": [
+     "Gil is now K-Buks"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-25",
+  "type": "update",
+  "title": "Terminal Apprentice 1.3.0: the Sandbox",
+  "message": "Free play has arrived: a pretend terminal where you can try anything you've learned.",
+  "changes": [
+   {
+    "game": "Terminal Apprentice",
+    "items": [
+     "A pretend shell and a pretend Claude: try claude and its flags, slash commands, @ mentions and ! commands",
+     "Permission prompts that follow your mode, plan approval, rewind, tests and commits",
+     "Twelve optional missions, plus tap-to-fill suggestions and key buttons for playing on a phone"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-25",
+  "type": "update",
+  "title": "Terminal Apprentice 1.2.0: Craftsman, Master and a pixel makeover",
+  "message": "Two new stages take you from intermediate to advanced, and the whole game gets a fun pixel-art look.",
+  "changes": [
+   {
+    "game": "Terminal Apprentice",
+    "items": [
+     "🛠️ Craftsman (intermediate): effort levels, permission modes, rules files, your editor and the web, power shortcuts, debugging and Claude in Chrome",
+     "🧙 Master (advanced): plugins, Claude on GitHub, scripting, advanced hooks, agent teams, MCP, security and the Agent SDK",
+     "A pixel-art lesson map for every stage, a pixel Lumen who cheers you on, answer streaks and confetti",
+     "Every Apprentice and Journeyman lesson rechecked against the latest Claude Code docs"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-22",
+  "type": "update",
+  "title": "Terminal Apprentice 1.1.0: the Journeyman lessons",
+  "message": "Finished your Apprentice certificate? Eight new lessons and an exam take you further with Claude Code.",
+  "changes": [
+   {
+    "game": "Terminal Apprentice",
+    "items": [
+     "Memory and context, prompting like a pro, and permission rules",
+     "Your own skills, subagents, hooks and MCP servers",
+     "Git workflows: reviews, worktrees and claude -p for scripts",
+     "New put-in-order and spot-the-risky-line steps, plus a Journeyman certificate"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-22",
+  "type": "announcement",
+  "title": "New in the workshop: Terminal Apprentice",
+  "message": "A free, friendly beginner's guide to Claude Code, the AI coding helper that works in your terminal. Learn in a pretend terminal where nothing can break.",
+  "changes": [
+   {
+    "game": "Terminal Apprentice",
+    "items": [
+     "Eight short lessons, from starting Claude Code to planning, reviewing changes and committing",
+     "Help the Paws & Whiskers pet shelter fix its website, and learn to say no to changes you didn't ask for",
+     "Stars for every lesson, a cheat sheet and a certificate when you finish",
+     "Works offline and installs to your home screen"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-21",
+  "type": "update",
+  "title": "Grand Tabletop Compendium 1.14.0: Snooker",
+  "message": "Snooker comes to the Flick & Skill shelf, bringing the Compendium to 69 games.",
+  "changes": [
+   {
+    "game": "Grand Tabletop Compendium",
+    "items": [
+     "Reds and colours, the clearance from yellow to black, foul points and running breaks",
+     "Short, medium or full frames against The Whirlwind or a friend",
+     "A solo high-break challenge with your best breaks saved"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-21",
+  "type": "update",
+  "title": "Grand Tabletop Compendium 1.13.0: stocking the shelf",
+  "message": "Ten new skill games arrive, bringing the Compendium to 68.",
+  "changes": [
+   {
+    "game": "Grand Tabletop Compendium",
+    "items": [
+     "Pool, Curling, Table Shuffleboard, Pétanque and Penny Football on the Flick & Skill shelf",
+     "A new Pub & Fairground shelf: Darts, Shove Ha'penny, Table Skittles, Bagatelle and the Steady Hand buzz wire",
+     "Real physics throughout, and AI opponents that rehearse every shot",
+     "Hold the ice to sweep in Curling; steady your swaying arm in Darts"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-20",
+  "type": "update",
+  "title": "Grand Tabletop Compendium 1.12.1: a touch of class",
+  "message": "A graphics pass across the whole parlour, and the Casino gets its own black-and-gold room.",
+  "changes": [
+   {
+    "game": "Grand Tabletop Compendium",
+    "items": [
+     "Real walnut grain, polished brass buttons, gilt titles and linen-finish cards",
+     "The Casino: black lacquer, art deco gold, and emerald tables with padded leather rails",
+     "Clay casino chips, a brass-rimmed roulette wheel and a slot machine with marquee lights"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-20",
+  "type": "update",
+  "title": "Grand Tabletop Compendium 1.12.0: Crokinole and Carrom",
+  "message": "Two flicking classics arrive with real disc physics, bringing the Compendium to 58 games. Crokinole is the new featured table.",
+  "changes": [
+   {
+    "game": "Grand Tabletop Compendium",
+    "items": [
+     "Crokinole: flick discs across a round maple board, knock your rival into the ditch and sink the 20",
+     "Carrom: strike and pocket your nine pieces, and cover the red queen",
+     "Real ricochets, peg bounces and wooden clacks, against the AI or pass and play",
+     "A new Flick & Skill shelf, with Spring Mikado moving in too"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-20",
+  "type": "update",
+  "title": "Iron Dominion v0.3.3: Strike Force",
+  "message": "Stage 3, The full war, is complete.",
+  "changes": [
+   {
+    "game": "Iron Dominion",
+    "items": [
+     "1,000-point Strike Force battles on a longer battlefield",
+     "A Doubled starter force for quick big games",
+     "A balance pass across all four armies"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-20",
+  "type": "update",
+  "title": "Iron Dominion v0.3.2: the Chitin Brood",
+  "message": "The fourth army crawls out of the dark.",
+  "changes": [
+   {
+    "game": "Iron Dominion",
+    "items": [
+     "New army: the Chitin Brood, a fast alien swarm that can charge even after advancing",
+     "Seven datasheets including the Brood Matriarch, Razorfiends and the Chitin Behemoth",
+     "The Tunnel Wyrm bursts up in no-man's land after both armies deploy",
+     "Three sub-factions and the Adrenal Surge Gambit"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-20",
+  "type": "update",
+  "title": "Iron Dominion v0.3.1: the Auric Concord",
+  "message": "A third army joins the war.",
+  "changes": [
+   {
+    "game": "Iron Dominion",
+    "items": [
+     "New army: the Auric Concord, with battlesuits, drones, marksmen and the Railspire Strider",
+     "Army rule Measured Fire, three sub-factions and the Overcharge Gambit",
+     "Pick your enemy when you start a battle, or let the game surprise you"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-20",
+  "type": "update",
+  "title": "Iron Dominion v0.3.0: Tactics",
+  "message": "Stage 3 begins: new ways to outfox your opponent.",
+  "changes": [
+   {
+    "game": "Iron Dominion",
+    "items": [
+     "Gambits: spend command points on special orders like Focused Fire, Go to Ground and Rapid Assault",
+     "Secondary missions: hold two mission cards and score them for bonus VP",
+     "Three battlefields, including the Pincer where armies arrive from opposite corners",
+     "Balance: the Rustborn Mob is back to Toughness 5"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-20",
+  "type": "update",
+  "title": "Iron Dominion v0.2.0: Muster",
+  "message": "Stage 2 is in: build your own armies and take them to war.",
+  "changes": [
+   {
+    "game": "Iron Dominion",
+    "items": [
+     "Muster: build and save army lists with points, squad sizes and free wargear swaps",
+     "Leaders can join a squad, take wounds last and give it a bonus",
+     "Two new leaders, the Oathkeeper and the Wrenchwright",
+     "Three sub-factions per army, each with its own army rule",
+     "500-point Skirmish or 750-point Clash battles"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-20",
+  "type": "announcement",
+  "title": "New work in progress: Iron Dominion",
+  "message": "A grimdark tabletop wargame for your phone, close to Kris's heart. Stage 1, First blood, is playable now.",
+  "changes": [
+   {
+    "game": "Iron Dominion",
+    "items": [
+     "Two original armies at 500 points: the Ironclad Covenant and the Rust Tide",
+     "Squads of models on a gridded battlefield with ruins, cover and line of sight",
+     "Hands-on dice: roll to hit, sweep away the misses, tap to re-roll, and roll your own saves",
+     "Hold five objectives over five rounds, against the AI or a friend"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-20",
+  "type": "update",
+  "title": "Grand Tabletop Compendium 1.11.0: Landlords of Larkford",
+  "message": "An original property-trading board game moves into town, bringing the Compendium to 56 games.",
+  "changes": [
+   {
+    "game": "Grand Tabletop Compendium",
+    "items": [
+     "Buy the streets of Larkford, build houses and hotels, and charge rent",
+     "Auctions, trading, mortgages, Fortune and Town Hall cards, and the Lock-up",
+     "2 to 6 players, people or AI",
+     "Timed games (richest after 20 rounds) or Classic (last one standing)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-19",
+  "type": "update",
+  "title": "Grand Tabletop Compendium 1.10.1: swap the dog",
+  "message": "A house rule for Dog Rummy.",
+  "changes": [
+   {
+    "game": "Grand Tabletop Compendium",
+    "items": [
+     "Hold the real card a dog is standing in for? Swap it into that hand on the table and take the dog",
+     "Dogs in runs now show in the gap they fill",
+     "The AI swaps for dogs too"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-19",
+  "type": "update",
+  "title": "Grand Tabletop Compendium 1.10.0: Dog Rummy",
+  "message": "A family favourite joins the Cards shelf, bringing the Compendium to 55 games.",
+  "changes": [
+   {
+    "game": "Grand Tabletop Compendium",
+    "items": [
+     "Dog Rummy: a wild-card rummy where the dog rank climbs from Aces to Kings, one round at a time",
+     "Draw from the deck or risk taking the whole discard pile",
+     "Lay sets and runs, add to anyone's hands, and chip out to score zero",
+     "2 to 4 players against the AI or with Pass & Play"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-19",
+  "type": "update",
+  "title": "Grand Tabletop Compendium 1.9.1: Spring Mikado gets tougher",
+  "message": "Slow and steady is no longer a guaranteed win.",
+  "changes": [
+   {
+    "game": "Grand Tabletop Compendium",
+    "items": [
+     "Creep too slowly, or stop mid-pull, and the disc sticks and judders",
+     "Scraping past neighbouring discs now strains the tray, so steer through a gap",
+     "The steadiness bar tells you what's going wrong"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-19",
+  "type": "update",
+  "title": "Grand Tabletop Compendium 1.9.0: the patience pack",
+  "message": "Nine new solitaire games and a Patience shelf, bringing the Compendium to 54 games on the road to 101.",
+  "changes": [
+   {
+    "game": "Grand Tabletop Compendium",
+    "items": [
+     "Spider (1, 2 or 4 suits), Yukon, Scorpion, Forty Thieves and Canfield",
+     "Pyramid, Golf, TriPeaks and Aces Up",
+     "A new Patience shelf, with Klondike and FreeCell moved there too"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-19",
+  "type": "update",
+  "title": "Grand Tabletop Compendium 1.8.2: Three Card Poker",
+  "message": "A new table in the Casino, bringing the Compendium to 45 games.",
+  "changes": [
+   {
+    "game": "Grand Tabletop Compendium",
+    "items": [
+     "Three Card Poker: Ante, Play and Pair Plus against a dealer who needs Queen high",
+     "Ante bonus for straights and better, plus a play-or-fold strategy hint",
+     "Your bets stay on the table between hands"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-19",
+  "type": "update",
+  "title": "Grand Tabletop Compendium 1.8.1: Blackjack fix",
+  "message": "A quick fix for the casino.",
+  "changes": [
+   {
+    "game": "Grand Tabletop Compendium",
+    "items": [
+     "Fixed: in Blackjack, the Deal button and bet chips stopped working after a hand finished"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-19",
+  "type": "update",
+  "title": "Grand Tabletop Compendium 1.8.0: the Casino",
+  "message": "A whole new Casino shelf with seven tables, bringing the Compendium to 44 games. Everything is played with free pretend chips.",
+  "changes": [
+   {
+    "game": "Grand Tabletop Compendium",
+    "items": [
+     "Blackjack with basic strategy hints, and Texas Hold'em against five AI players",
+     "Single-zero Roulette, Video Poker (Jacks or Better), Baccarat and Craps",
+     "The Lucky Lantern slot machine",
+     "One shared chip bank, topped up by the house whenever you run dry. Chips can never be bought"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-19",
+  "type": "update",
+  "title": "Grand Tabletop Compendium 1.7.1: Knucklebones",
+  "message": "The bone-dice duel joins the Dice & Tiles shelf, bringing the Compendium to 37 games.",
+  "changes": [
+   {
+    "game": "Grand Tabletop Compendium",
+    "items": [
+     "Knucklebones: roll, pick a column, and knock out your rival's matching dice",
+     "Matching dice in a column multiply, so three of a kind scores big",
+     "Play the AI or pass the phone to a friend"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-19",
+  "type": "update",
+  "title": "Grand Tabletop Compendium 1.7.0: Conjurers' Duel",
+  "message": "A full collectible-style card duel joins the Cards shelf, bringing the Compendium to 36 games.",
+  "changes": [
+   {
+    "game": "Grand Tabletop Compendium",
+    "items": [
+     "Conjurers' Duel: 100 original cards across five colours of magic",
+     "Duel the AI, play a friend with Pass & Play, or beat five opponents in the Gauntlet, the Archmage included",
+     "Draft mode: pick from three packs, build a deck, then play three duels",
+     "Deckbuilder: make and save up to 8 decks of your own"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-19",
+  "type": "update",
+  "title": "Grand Tabletop Compendium 1.6.1: Fill-Ins",
+  "message": "One more for the puzzle page, bringing the Compendium to 35 games.",
+  "changes": [
+   {
+    "game": "Grand Tabletop Compendium",
+    "items": [
+     "Fill-Ins: no clues, just a list of numbers sorted by length. Work out where each one fits in the grid",
+     "A Words version too, with a daily puzzle for both",
+     "Every puzzle is checked to have exactly one answer"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-19",
+  "type": "update",
+  "title": "Grand Tabletop Compendium 1.6.0: the puzzle page",
+  "message": "Three puzzle-page favourites join the Words & Puzzles shelf, bringing the Compendium to 34 games.",
+  "changes": [
+   {
+    "game": "Grand Tabletop Compendium",
+    "items": [
+     "Arrow Words: clues inside the grid, with arrows showing which way each answer runs",
+     "Codeword: a crossword where every letter is a number. Crack the code from two starter letters",
+     "Word Search: nineteen themes on three levels, swipe to circle",
+     "Each has a daily puzzle, plus as many new ones as you like"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-19",
+  "type": "update",
+  "title": "Grand Tabletop Compendium 1.5.1: a tidier parlour",
+  "message": "With 31 games on the shelves, the main menu has had a tidy-up.",
+  "changes": [
+   {
+    "game": "Grand Tabletop Compendium",
+    "items": [
+     "Five shelves: Board Games, Cards, Dice & Tiles, Family & Party, and Words & Puzzles",
+     "Each shelf opens its own page, with rules one tap away on every game",
+     "A Recently played row and \"In progress\" badges"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-19",
+  "type": "update",
+  "title": "Grand Tabletop Compendium 1.5.0: stones and springs",
+  "message": "Two more tables: the ancient game of Go, and a steady-hand tray game inspired by a classic wooden toy.",
+  "changes": [
+   {
+    "game": "Grand Tabletop Compendium",
+    "items": [
+     "Go on 9×9, 13×13 or 19×19, against the AI or pass and play",
+     "Spring Mikado: draw discs out of a spring-loaded tray without making the others jump"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-19",
+  "type": "update",
+  "title": "Grand Tabletop Compendium 1.4.0: a fuller parlour",
+  "message": "Nine more classics take the parlour to twenty-nine tables.",
+  "changes": [
+   {
+    "game": "Grand Tabletop Compendium",
+    "items": [
+     "Pub card classics: Cribbage to 121 and Gin Rummy, against the AI or pass and play",
+     "Dice: Yacht and Liar's Dice",
+     "Quick strategy: Reversi, Four in a Row and Nine Men's Morris",
+     "Battleships and Sudoku (daily puzzle, four levels, notes)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-19",
+  "type": "update",
+  "title": "Grand Tabletop Compendium 1.3.0: words and wild cards",
+  "message": "Four word games and a fast card game join the parlour, bringing it to twenty tables.",
+  "changes": [
+   {
+    "game": "Grand Tabletop Compendium",
+    "items": [
+     "Tilecraft: a crossword tile game for 2 to 4 players, with AI opponents that know over 110,000 words",
+     "Word Lock: a daily five-letter word puzzle, plus practice and set-a-word-for-a-friend",
+     "Word Wheel and Word Grid: find words in a wheel of nine letters, or race the clock on a 4×4 grid",
+     "Colour Clash: Skips, Reverses, +2s, Wilds and a \"Last card!\" call, for 2 to 6 players"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-19",
+  "type": "update",
+  "title": "Grand Tabletop Compendium 1.2.0: family game night",
+  "message": "Five new tables in the parlour, with room for up to six players in any mix of people and AI.",
+  "changes": [
+   {
+    "game": "Grand Tabletop Compendium",
+    "items": [
+     "Snakes & Ladders, Ludo and Dominoes",
+     "Murder at Marrowgate Manor: an original whodunit with a detective notebook",
+     "Torchlight Delve: an original dungeon crawl for a party of 1 to 4 heroes",
+     "A pass-the-phone screen keeps cards and tiles secret between players"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-19",
+  "type": "update",
+  "title": "Grand Tabletop Compendium 1.1.0: pass and play",
+  "message": "Every board game in the Compendium can now be played by two people on one phone, and your games save as you go.",
+  "changes": [
+   {
+    "game": "Grand Tabletop Compendium",
+    "items": [
+     "Pass and play for Shogi, Checkers and Backgammon (Chess and Mancala already had it)",
+     "Your game saves automatically: pick it back up with Continue",
+     "Sound effects and a soft music-box tune, with volume sliders",
+     "A tidier main menu, and Settings one tap away in every game"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-19",
+  "type": "announcement",
+  "title": "New game: The Grand Tabletop Compendium",
+  "message": "A candlelit parlour with ten games at one table: royal strategy, tumbling dice, quiet patience and two dungeon-crawling card games. Free, no ads, and it works offline once installed.",
+  "changes": [
+   {
+    "game": "Grand Tabletop Compendium",
+    "items": [
+     "Chess, Shogi, Checkers and Mancala against an AI, with pass and play for Chess and Mancala",
+     "Backgammon, Mahjong Solitaire, Klondike and FreeCell",
+     "Scoundrel and Regicide, two roguelike card games played with a standard deck",
+     "Easy, Normal and Hard opponents, and a trophy cabinet for your wins"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-18",
+  "type": "update",
+  "title": "Crystal Circuit 1.7.0: Story mode",
+  "message": "Crystal Circuit has a story. Enter Varek Voss's Emberglass Circuit in place of your sick older brother, guided by the pages of his battered journal.",
+  "changes": [
+   {
+    "game": "Crystal Circuit",
+    "items": [
+     "The Prologue, Felix's Journal: eight short chapters that teach the game one system at a time",
+     "Meet Garrick Vale the smith, and Sable Rook, your first rival",
+     "New story foes: the Lock Warden and Mire Shells",
+     "Replay any chapter, reread the journal, or skip ahead and keep the starter rewards"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-17",
+  "type": "update",
+  "title": "Crystal Circuit 1.6.0: pixel-art heroes",
+  "message": "All six classes now have hand-picked pixel-art sprites in battle, so your hero and your Gauntlet opponents finally look the part.",
+  "changes": [
+   {
+    "game": "Crystal Circuit",
+    "items": [
+     "New pixel-art sprites for the Warrior, Monk, Mage, Ranger, Lancer and Guardian",
+     "Front, back and side views with walking, attack, hurt and skill animations",
+     "Gauntlet opponents use the new sprites, so every class is easy to spot"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-17",
+  "type": "update",
+  "title": "Crystal Circuit 1.5.1: Ranger rebalance",
+  "message": "Playtesting showed the Ranger was a little too strong, so it's been toned down. Keep your distance: arrows now lose power at point-blank range.",
+  "changes": [
+   {
+    "game": "Crystal Circuit",
+    "items": [
+     "Ranger arrows hit a little softer",
+     "Arrows fired at point-blank range lose power, so keep your distance",
+     "Volley is now a crowd skill rather than a single-target nuke"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-17",
+  "type": "update",
+  "title": "Crystal Circuit 1.5.0: choose how fierce your rivals are",
+  "message": "New to Crystal Circuit? Set your rivals to Calm and learn the ropes. Want a real fight? Go Ruthless. Top-tier gear is now something to work towards, too.",
+  "changes": [
+   {
+    "game": "Crystal Circuit",
+    "items": [
+     "Calm, Normal and Ruthless rival settings for every circuit",
+     "Merchants only sell gear up to your level, with higher tiers shown so you know what's coming",
+     "Top-tier weapons and armour cost a lot more, so they're a goal across several circuits",
+     "Fixed the update notice repeating after updating"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-17",
+  "type": "update",
+  "title": "Crystal Circuit 1.4.0: the Gauntlet and crafting",
+  "message": "Take on the Gauntlet: ten duels against heroes of every other class, each with an objective to complete. Bank class essences, then craft your class's signature item.",
+  "changes": [
+   {
+    "game": "Crystal Circuit",
+    "items": [
+     "Ten duels against AI heroes that guard, dodge and use their class skills",
+     "A random objective in every fight, from 'land the first strike' to 'don't take any damage'",
+     "Cash out to keep your essences, or fall and lose the run",
+     "A new Crafting menu, reachable from every mode",
+     "Six signature items that change your class skill, one for each class"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-17",
+  "type": "update",
+  "title": "Crystal Circuit 1.3.0: Colosseum Cups",
+  "message": "The Colosseum now has cup tournaments for your real hero. Win round after round, then cash out or push on for the cup, with cards, gems and gil to take into your next circuit.",
+  "changes": [
+   {
+    "game": "Crystal Circuit",
+    "items": [
+     "Bronze, Silver and Crystal Cups, each ending with a boss",
+     "After every win: take the purse and leave, or risk it for the next round",
+     "Earn tickets by finishing circuits and topping podiums",
+     "HP carries between rounds and used potions are gone for good",
+     "Cup prizes include new cards for your deck, gems and rare finds"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-17",
+  "type": "update",
+  "title": "Crystal Circuit 1.2.0: the Colosseum",
+  "message": "Crystal Circuit has a Colosseum for practice fights. Build any hero you like, pick a foe and fight. No rewards and no risk to your saved heroes, just a best time to beat.",
+  "changes": [
+   {
+    "game": "Crystal Circuit",
+    "items": [
+     "Pick any class, level, weapon, armour and gems for a practice fight",
+     "Fight any group, boss or single enemy, at any enemy level you choose",
+     "Choose the arena region and the difficulty",
+     "Nothing touches your saved heroes, and your best clear time against each foe is kept",
+     "A results card after every fight, and a Leave button to quit early"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-17",
+  "type": "update",
+  "title": "Crystal Circuit 1.1.0: a proper main menu",
+  "message": "Crystal Circuit now opens on a main menu of glowing gem buttons, and the same gem pads run the menu during a match, so everything looks and works the same wherever you are.",
+  "changes": [
+   {
+    "game": "Crystal Circuit",
+    "items": [
+     "A main menu of gem-icon buttons, each opening its own page",
+     "Board picker with a mini map of every board's shape",
+     "A Heroes page for switching between heroes or making a new one",
+     "The in-game menu is now a hub of the same gem pads, with a back arrow on every page",
+     "Shop and Forge sit at the top of the hub at merchants, so you can change gear there too"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-17",
+  "type": "update",
+  "title": "Crystal Circuit 1.0.0: the Fantasy Crystals overhaul",
+  "message": "Crystal Circuit has a brand new look: a board of cut gems floating in a cosmic void, glass crystal pieces, a frosted glass top bar and a hand of full-art tarot cards. Playing cards feels new too: tap a hostile card, then tap the rival you want to hit.",
+  "changes": [
+   {
+    "game": "Crystal Circuit",
+    "items": [
+     "A cosmic void board with a nebula, a crystal grid and a round sigil that pulses on boss rounds",
+     "Gem tiles in ruby, sapphire, citrine and emerald, linked by a glowing circuit",
+     "Glass crystal pieces with light trails, a warp beam and status effects you can see at a glance",
+     "A frosted glass top bar with a class portrait, a Limit ring and gil that rolls up",
+     "Full-art tarot cards: tap to read, tap a rival on the board to target, watch it fly and shatter"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-17",
+  "type": "update",
+  "title": "Crystal Circuit 0.9.0: the graphical overhaul",
+  "message": "Crystal Circuit has had a full makeover. The board, the arenas, your hero and every enemy have been redrawn, with weather, glowing effects and proper game pieces.",
+  "changes": [
+   {
+    "game": "Crystal Circuit",
+    "items": [
+     "Raised stone board tiles, a glowing circuit path and game pieces for you and your rivals",
+     "Flagstone arenas for each region with live weather: embers, snow, rain and lightning, drifting leaves",
+     "Your hero now carries their class weapon: sword, fists, staff, bow, lance, or mace and shield",
+     "New enemy designs, from slimes and flame wisps to horned brutes and glowing bosses",
+     "Glowing slash and spell trails, and cards in your hand that look like cards"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-17",
+  "type": "announcement",
+  "title": "New on the workbench: Crystal Circuit",
+  "message": "A board game and an action RPG in one. Race three AI rivals round the board for 30 rounds, fight in real time whenever the Fate Die calls for it, and play cards to get ahead. Early build, free, and playable on your phone.",
+  "changes": [
+   {
+    "game": "Crystal Circuit",
+    "items": [
+     "Roll 2d6 to move; a 12-sided Fate Die decides what each tile holds",
+     "Real-time fights with guard, dodge, perfect guards, class skills and spells",
+     "Six classes and a roster of heroes, each with their own gear and deck",
+     "27 cards: hostile cards, hidden traps, Ward and Mirror, Pass the Buck",
+     "Rivals with their own decks who hold grudges",
+     "Bosses on rounds 10, 20 and 30, and podium prizes for distance and damage",
+     "Merchants with a fresh stock every visit, and weapons and armour with gem sockets"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-15",
+  "type": "update",
+  "title": "Tight Lines 0.26: an Android app, motion controls, four towns and a campervan",
+  "message": "Tight Lines has grown a lot since the leaderboard went live. There's now a free Android app to download, motion controls on phones that support them, a full trading region with four towns, and a campervan to save up for.",
+  "changes": [
+   {
+    "game": "Tight Lines",
+    "items": [
+     "Android app (test build): download the APK from the games room. It always loads the latest version",
+     "Motion controls on phones that support them: tilt to steer the rod in a fight, and flick the phone to cast",
+     "Four towns: Willowmere, Thornmere and Saltwick, which each pay best for a different kind of fish, and the city of Kingsbridge",
+     "Request boards, town reputation, newspapers, gossip, festivals and seasonal prices",
+     "Hunting, foraging, deeper cooking with 19 recipes, and dice-roll events on the road",
+     "Injuries, four difficulty levels and tougher fish fights",
+     "Keep net slots, tavern lockers, and a van or campervan from Kingsbridge Motors",
+     "A little drive scene every time you travel"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-14",
+  "type": "update",
+  "title": "30 × to Remember 0.12.0: the weekly bounty",
+  "message": "A new weekly bounty goes up on the Notice Board every Monday. It's a big one, counted across every run you play that week, and it pays a guaranteed soulbound Rare or Epic.",
+  "changes": [
+   {
+    "game": "30 × to Remember",
+    "items": [
+     "A weekly bounty that resets every Monday",
+     "Progress counts across all your runs that week",
+     "Guaranteed soulbound Rare or Epic reward"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-14",
+  "type": "update",
+  "title": "30 × to Remember 0.11.0: bounties",
+  "message": "The Notice Board now posts three bounties every loop. Hunt certain creatures, take down elites, find caches or survive the whole run, and collect gold, crystals and sometimes gear when you get back.",
+  "changes": [
+   {
+    "game": "30 × to Remember",
+    "items": [
+     "Three fresh bounties on the Notice Board every loop",
+     "Rewards of gold, crystals and sometimes gear, paid when the loop resets"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-14",
+  "type": "update",
+  "title": "30 × to Remember 0.10.0: rebuild Bleakthorpe",
+  "message": "Bleakthorpe can grow now. Spend crystals and gold at the new Notice Board on buildings the loop can't undo, starting with the old forge. Once it's rebuilt, the smith can temper your soulbound gear up to your level, reroll its affixes and raise its rarity.",
+  "changes": [
+   {
+    "game": "30 × to Remember",
+    "items": [
+     "New Notice Board: five village projects that survive every reset",
+     "The Smithy: temper, reroll and upgrade your gear",
+     "A bigger tavern, a training yard, an apothecary and a watchtower"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-13",
+  "type": "update",
+  "title": "30 × to Remember 0.9.0: the end of the loop",
+  "message": "30 × to Remember now has an ending. After the four milestone bosses, fate sends two reflections after you: the Hollow Champion, the you that died that day, and then the Last Rememberer, who knows every loop you've lived. Beat him to free Bleakthorpe, then take on New Game+.",
+  "changes": [
+   {
+    "game": "30 × to Remember",
+    "items": [
+     "The Hollow Champion copies your build and your moves, and counters anything you repeat",
+     "The Last Rememberer turns your whole history against you",
+     "An ending, credits, and New Game+ with tougher enemies",
+     "Two new Legendaries: the Champion's Soul and the Final Memory"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-13",
+  "type": "update",
+  "title": "30 × to Remember 0.8.0: the milestone bosses",
+  "message": "From loop 5, a door that shouldn't be there appears once you've survived 20 minutes. Behind it waits the Forgotten King. Beat him to go deeper, and the Clockwork Sovereign, the Maw Beneath and the Paradox Regent follow. Each one fights differently, and each drops Legendary gear that binds to your hero for good.",
+  "changes": [
+   {
+    "game": "30 × to Remember",
+    "items": [
+     "Four milestone bosses at loops 5, 10, 15 and 20, each with its own tricks",
+     "Beat each boss to go deeper: until it falls, newer creatures stay away",
+     "New Legendary gear: the King's Signet, Sovereign Gear, Abyssal Heart and Paradox Crown"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-13",
+  "type": "update",
+  "title": "30 × to Remember 0.7.9: one street, three times",
+  "message": "Battles now play out on hand-painted scenes of the same Bleakthorpe street, as it was, as it is, and as it will be. Look closely at the past and present: the differences are small, but they're there. The future isn't subtle at all.",
+  "changes": [
+   {
+    "game": "30 × to Remember",
+    "items": [
+     "New painted battle scenes for the past, present and future",
+     "Glowing lamps and windows, and fireflies over the ruins of the future",
+     "Distant Echo rooms and the Chapel take you back to the past"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-13",
+  "type": "update",
+  "title": "30 × to Remember 0.7.8: welcome to Bleakthorpe",
+  "message": "The village finally wears its name: the hamlet screen is now Bleakthorpe. The full painting is back too, with the forest and the road south lit by fireflies.",
+  "changes": [
+   {
+    "game": "30 × to Remember",
+    "items": [
+     "The hamlet is now called Bleakthorpe on screen",
+     "The full village painting is back, with the southern forest and road"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-13",
+  "type": "update",
+  "title": "30 × to Remember 0.7.7: a guided tour of the hamlet",
+  "message": "New to Bleakthorpe? A quick tour now shows you around the hamlet the first time you arrive, pointing out every building and button. The hamlet screen is now just the map. You can replay the tour from Settings.",
+  "changes": [
+   {
+    "game": "30 × to Remember",
+    "items": [
+     "First-visit tour of the hamlet, highlighting each place and button",
+     "Replay the tour any time from Settings",
+     "Cleaner hamlet screen: credits moved into Settings"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-13",
+  "type": "update",
+  "title": "30 × to Remember 0.7.6: a cleaner hamlet",
+  "message": "The hamlet screen is all map now. Menu, Party, Skills and the Dungeon are round buttons along the edges, and small gold sparkles mark each place. Press and hold the map to see every place name. Tap Party to see your team's levels and stats.",
+  "changes": [
+   {
+    "game": "30 × to Remember",
+    "items": [
+     "Round buttons on the map edges for Menu, Party, Skills and the Dungeon",
+     "Gold sparkles replace the place name tags. Press and hold the map to see the names",
+     "New Party panel shows each member's portrait, level, stats and XP"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-13",
+  "type": "update",
+  "title": "30 × to Remember 0.7.5: a new hamlet",
+  "message": "The hamlet has a whole new look, hand-painted, and it's alive now: the rift swirls, embers drift up from the campfire, smoke curls from the chimneys and fireflies wander the trees. Keep an eye on it. Every so often, time stutters. If you're still on an old version, tap \"Get the latest version\" on the main menu.",
+  "changes": [
+   {
+    "game": "30 × to Remember",
+    "items": [
+     "0.7.3: difficulty and class balance pass",
+     "0.7.4: new rare gear suffix \"of Renewal\" heals a little each turn",
+     "0.7.5: new painted hamlet map with animated effects",
+     "0.7.5: every so often the hamlet freezes for a moment as the loop hiccups"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-12",
+  "type": "update",
+  "title": "30 × to Remember 0.7.2: the Nemesis, new portraits and a new-look hero",
+  "message": "The creature that kills a companion now keeps their true name. Bring them back as a stranger, help them remember, and a red Nemesis door will appear. Beat what's behind it to give them their name back. Lose three times and it gives the name back cursed. If you're still on an old version, tap \"Get the latest version\" on the main menu.",
+  "changes": [
+   {
+    "game": "30 × to Remember",
+    "items": [
+     "0.7: Nemesis doors: the creature that killed a companion waits where they fell, and holds their true name",
+     "0.7: win to restore every stranger it holds; lose three times and they come back Unworthy, weakened forever",
+     "0.7: a full party wipe leaves one creature holding every lost name",
+     "0.7.1: new detailed portraits for every character who speaks",
+     "0.7.2: the hero fights with new painted sprites, and the wizard now waits outside his tower on the hamlet map"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-12",
+  "type": "update",
+  "title": "30 × to Remember 0.6.6: a new look, inside and out",
+  "message": "The whole game has been redrawn in detailed, lamplit pixel art: the hamlet, the dungeon rooms, the battle backdrops, and now every class and creature, with twice the detail they had before. The wizard, the tavern keeper, the shopkeeper and every companion you hire also talk from their own portrait. If you're still on an old version, tap \"Get the latest version\" on the main menu.",
+  "changes": [
+   {
+    "game": "30 × to Remember",
+    "items": [
+     "0.6.6: every class and creature redrawn with twice the detail, shading and outlines",
+     "0.6.5: new lit battle backdrops for every room: moonlit streets in the present, overgrown ruins in the future, ghostly blue in Distant Echoes",
+     "0.6.4: dungeon rooms redrawn as torch-lit pixel-art chambers with real doors, era floors and a centrepiece for each place",
+     "0.6.3: the hamlet map redrawn at night in detailed pixel art, with frozen chimney smoke, fountain spray and a floating apple",
+     "0.6.2: the shopkeeper gets a talking portrait too",
+     "0.6.1: talking pixel-art portraits for the wizard, the tavern keeper and all eight companion classes",
+     "0.6.1: portraits for the hero, speaking enemies and the final bosses are ready for the story"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-12",
+  "type": "update",
+  "title": "30 × to Remember 0.6: the bestiary arrives",
+  "message": "Six updates since 30 × to Remember landed on the workbench, and the latest fills the dungeon with new creatures. Every one of them has its own trick, and the tougher ones only turn up as the loops go on. If you're still on an old version, tap \"Get the latest version\" on the main menu.",
+  "changes": [
+   {
+    "game": "30 × to Remember",
+    "items": [
+     "0.6: 16 new creatures across six families, each with its own trick: charging boars, poisonous spiders, mites that steal seconds off your clock, and more",
+     "0.6: Elite rooms now roll Elite, Champion or Dread enemies with modifiers like Brutal, Volatile and Chrono-Locked",
+     "0.5: the hero's skill tree, a spider's web of six disciplines with 60 nodes and 6 hybrid keystones",
+     "0.4: gold that carries between loops, a General Store, selling, binding gear and the Wizard's Sanctum",
+     "0.3: the Cleric reworked with a Lily gauge, and healing that grows with your gear",
+     "0.2: dice rolls replaced with Diablo-style stats: armour, crits and dodge"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-10",
+  "type": "announcement",
+  "title": "New on the workbench: 30 × to Remember",
+  "message": "There's a new page on the hub for games that are still being built, and the first one is 30 × to Remember. A wizard's spell went wrong and left Aetherfall stuck in time. You remember every loop. Nobody else does. It's an early build, so things will change, but it's fully playable and every review goes straight to me.",
+  "changes": [
+   {
+    "game": "30 × to Remember",
+    "items": [
+     "Every action costs time, and beating enemies wins it back",
+     "The loop always resets: your levels stay, and only soulbound gear survives",
+     "Pixel-art battles with one sprite per class, coloured for each companion",
+     "Lose a companion and they might come back as a stranger who doesn't remember you"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-10",
+  "type": "announcement",
+  "title": "New game: Python Quest!",
+  "message": "Part three of the Python trilogy is here. Python Kitchen teaches you to write code, Garage Code teaches you to fix it, and Python Quest teaches you to build something real with it. A half-finished JRPG is stuck in an old cartridge, and every quest builds one piece of it. Finish all 20 and the game you built becomes Ember Crown, a mini JRPG you can play, running on your own code.",
+  "changes": [
+   {
+    "game": "Python Quest",
+    "items": [
+     "20 quests in four acts: the party, the battle system, loot and saves, and the dungeon",
+     "Classes, inheritance, custom exceptions, testing, json saves and recursion",
+     "Retro pixel art, and Bit the cartridge fairy explaining every error",
+     "Bonus: Ember Crown, a mini JRPG powered by the code you wrote"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-10",
+  "type": "update",
+  "title": "Garage Code 2.0: the sequel to Python Kitchen",
+  "message": "Garage Code has been rebuilt as the next step after Python Kitchen. In the kitchen you learn to write Python. In the garage you learn to fix it. Every car rolls in with a broken program, and Les wants it signed off. It now runs real Python 3, so you learn to read the same error messages real programmers see.",
+  "changes": [
+   {
+    "game": "Garage Code",
+    "items": [
+     "20 brand-new jobs across four bays, all about finding and fixing bugs",
+     "Bugs that crash and bugs that don't: off-by-one, runaway loops, the 'or' trap and more",
+     "New ideas Kitchen doesn't cover: sorting, sets, list comprehensions, classes and files",
+     "A three-fault boss job on MOT day"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-10",
+  "type": "update",
+  "title": "Peekaboo Meadow: the big update",
+  "message": "Peekaboo Meadow has grown. There's a softer new look, two new places to visit with ten new animals, a colouring room, and a gentle bedtime wind-down: the sun sets, the moon comes out and every animal says goodnight before falling asleep. Lovely for the last game before bed.",
+  "changes": [
+   {
+    "game": "Peekaboo Meadow",
+    "items": [
+     "New places: the farm and the beach, each with five animals to find",
+     "Colouring: eight pictures and twelve colours",
+     "Bedtime wind-down: tap the moon, or set a timer in the grown-ups menu",
+     "A softer, gentler look with the same bold colours"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-10",
+  "type": "update",
+  "title": "Solaris Gambit Update 5: Earth & Wind",
+  "message": "The last two elements are here. Gorran Deepdelve has lived inside the same mountain for forty years, and sky-pirate Kestrel Vane has spent most of them raiding it. Beat the Hexbound Stranger to meet them, then collect all 15 cards to raise the Skyroot Colossus. We've also made saves safer and moved the Gauntlet to unlock after all eight rivals.",
+  "changes": [
+   {
+    "game": "Solaris Gambit",
+    "items": [
+     "Two new rivals: Gorran Deepdelve and Kestrel Vane",
+     "15 new Earth & Wind cards and their own pack in the shop",
+     "Skyroot Colossus legend and Stone and Sky achievement",
+     "Safer saves: a backup copy restores your progress if it goes missing",
+     "Chapter legends stay a mystery until you beat both rivals"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-09",
+  "type": "update",
+  "title": "Solaris Gambit Update 4: Water & Thunder",
+  "message": "The third chapter rolls in off the coast. Vael Stormcrow whips up the storms and Mother Nerissa has spent thirty years calming the seas he churns. Beat Lady Corvina to meet them, then collect all 15 cards to raise the Maelstrom Leviathan.",
+  "changes": [
+   {
+    "game": "Solaris Gambit",
+    "items": [
+     "Two new rivals: Vael Stormcrow and Mother Nerissa",
+     "15 new Water & Thunder cards and their own pack in the shop",
+     "Maelstrom Leviathan legend for completing the set",
+     "Calm and Storm achievement"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-09",
+  "type": "update",
+  "title": "Solaris Gambit Update 3: Shadow & Holy",
+  "message": "A new chapter about two old allies turned enemies. Sir Caedric the Fallen broke his oath to the cathedral, and Oracle Seraphine has never forgiven him. Beat Sel & Nara to unlock it, and collect all 15 cards to earn the Eclipse Seraph.",
+  "changes": [
+   {
+    "game": "Solaris Gambit",
+    "items": [
+     "Two new rivals: Sir Caedric the Fallen and Oracle Seraphine",
+     "15 new Shadow & Holy cards and their own pack in the shop",
+     "Eclipse Seraph legend for completing the set",
+     "Light and Shade achievement, and chapter cards in Gauntlet drafts"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-05",
+  "type": "update",
+  "title": "Python Kitchen 2.2: your pass, your specials",
+  "message": "The pass now fills up as you learn: every ticket you clear adds a piece of kit, from a chopping board to pots, pans and a service bell, until it's a proper busy working pass. There's a recipe binder with a short page on every new idea, and graduates can write their own tickets and send them to friends as Chef's specials.",
+  "changes": [
+   {
+    "game": "Python Kitchen",
+    "items": [
+     "The pass fills up with kit as you clear tickets",
+     "Recipe binder: a page on every new idea",
+     "Chef's specials: write and share your own tickets"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-05",
+  "type": "update",
+  "title": "Python Kitchen 2.1: graduation day",
+  "message": "Python Kitchen has a proper main menu, a one-minute guided tour of your first ticket, a quick recap quiz after each service, and a brand-new graduation project: build a working till that takes orders, catches bad input and prints a receipt. Clear it to become Chef Patron.",
+  "changes": [
+   {
+    "game": "Python Kitchen",
+    "items": [
+     "Main menu with settings, reviews, Ko-fi and install",
+     "Guided first ticket for brand-new coders",
+     "Recap quizzes after every service",
+     "Graduation project: ticket 25, The Pass Is Yours",
+     "Chef's voice is now off by default"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-05",
+  "type": "announcement",
+  "title": "Fairway Tales: play with friends online",
+  "message": "You can now play Fairway Tales with your friends, each on your own phone, wherever you are. Make a room, send the code, and up to four of you play the same nine holes with the same pins and the same wind. Scores update live between holes, and a little pop-up tells you when a friend makes a birdie.",
+  "changes": [
+   {
+    "game": "Fairway Tales",
+    "items": [
+     "Play with friends online: rooms for up to 4 players with live scores",
+     "Fixed a rare freeze that could lock the game after a short backspin shot",
+     "Skyreach best rounds now appear on the online leaderboard"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-05",
+  "type": "announcement",
+  "title": "Fairway Tales 1.0: the story is complete!",
+  "message": "Fairway Tales has reached version 1.0. Chapter 5 takes you to Skyreach for the Tour Championship: a clifftop course above the clouds, with chasms to carry and the world number one waiting in the final. Win it and the story gets a proper ending.",
+  "changes": [
+   {
+    "game": "Fairway Tales",
+    "items": [
+     "Chapter 5: Skyreach, with 9 new holes, 4 new rivals and 4 new epic clubs",
+     "Club rework: every club starts at 10, and rarity and level boost your fitted parts",
+     "Pick your ball: Distance, Tour, Soft or Heavy",
+     "Friendlier first few minutes, with tips on your first shots and a quick-start guide"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-05",
+  "type": "announcement",
+  "title": "New for kids: Peekaboo Meadow!",
+  "message": "Our first game for little ones is here. A sunny meadow where everything does something when you tap it: animals pop out of the bushes, the sun giggles and clouds rain flowers. A friendly voice asks your little one to find each animal, so no reading is needed and nobody ever loses.",
+  "changes": [
+   {
+    "game": "Peekaboo Meadow",
+    "items": [
+     "Find the bunny, hedgehog, fox, frog and bird to fill the star jar",
+     "Balloon party every five stars",
+     "Press-and-hold grown-ups settings for sounds, voice and the find-it game"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-05",
+  "type": "announcement",
+  "title": "New game: Garage Code!",
+  "message": "Game number six is the second learn-to-code game, this time set in a car garage. Les the foreman hands you jobs, you write Python to sign them off, and the car on the ramp reacts to every line you write. No experience needed.",
+  "changes": [
+   {
+    "game": "Garage Code",
+    "items": [
+     "10 jobs from print() to functions, with a short manual page for each new idea",
+     "Tyre checks, fault codes and a boss-level MOT day tested on hidden cars",
+     "Make your own jobs and share them with a mate"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-04",
+  "type": "announcement",
+  "title": "New game: Python Kitchen!",
+  "message": "Game number five is a bit different: it teaches you to code. Chef Dorran calls the orders from the pass, you write real Python to clear each ticket, and you work your way up from Kitchen Porter to Head Chef. No experience needed.",
+  "changes": [
+   {
+    "game": "Python Kitchen",
+    "items": [
+     "24 tickets across breakfast, lunch, dinner and late service",
+     "Practice station and a full Python cookbook with runnable examples",
+     "Installs to your home screen and plays offline"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-03",
+  "type": "announcement",
+  "title": "New game: Metropolitan Misadventure!",
+  "message": "Game number four is here. A slapstick open-world crime caper where you nick cars, run dodgy jobs for five district contacts and build a criminal empire. Free to play and installable like the others.",
+  "changes": [
+   {
+    "game": "Metropolitan Misadventure",
+    "items": [
+     "Five districts, each with its own contact and story chain",
+     "Jobs, safe houses, businesses and a casino",
+     "Installs to your home screen and plays offline"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-01",
+  "type": "announcement",
+  "title": "Introducing the public leaderboards!",
+  "message": "Both games now have online leaderboards, so you can see how you stack up against everyone else.",
+  "changes": [
+   {
+    "game": "Tight Lines",
+    "items": [
+     "New public leaderboard: who caught what",
+     "Catches show fish size and star rating"
+    ]
+   },
+   {
+    "game": "Fairway Tales",
+    "items": [
+     "New daily challenge leaderboard",
+     "Best round on each course",
+     "Holes-in-one hall of fame"
+    ]
+   }
+  ]
+ }
+]
