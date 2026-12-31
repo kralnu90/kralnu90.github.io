@@ -2,6 +2,28 @@
  {
   "date": "2026-12-31",
   "type": "update",
+  "title": "Metropolitan Misadventure: a proper map, and no more getting stuck",
+  "image": "/metropolitan-misadventure-map.webp",
+  "imageAlt": "The new Kingsgate city map in Metropolitan Misadventure, with district names, coloured markers and a legend",
+  "message": "Kingsgate has had a good going over. Tap the minimap and you get the whole city, with every district named and every marker explained. You'll always know where to go next and how far it is, and the game picks up right where you left off, in the car you were driving. The nasty one's gone too: you could climb out of a car and end up wedged between two buildings for good. Not any more. And if you haven't been back since launch, take the ferry or the toll road to Lumen City, a whole second city with seven new contacts. Spot anything odd? Leave a review from the pause menu, under More.",
+  "changes": [
+   {
+    "game": "Metropolitan Misadventure",
+    "items": [
+     "City map: tap the minimap, or press M, for district names, a legend and what every marker is",
+     "Getting out of a car can't trap you any more, and there's an I'm stuck button in the pause menu",
+     "Your next job is always on screen, with direction and distance, and new players get two first steps",
+     "Continue where you left off, or start a new game from the main menu",
+     "Busier streets, louder crunches and a warning when the police want you",
+     "A tidier screen on phones, a player you can actually see at night, and keyboard controls listed",
+     "Fixed: job offers now tell you what they really pay"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-31",
+  "type": "update",
   "title": "Crystal Circuit 1.27: pick up the dice and throw them",
   "image": "/crystal-circuit-dice.webp",
   "imageAlt": "The Crystal Circuit board with two gold crystal dice landing on 5 and 6, and the new chat log open beside it",
