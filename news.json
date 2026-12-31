@@ -2,6 +2,27 @@
  {
   "date": "2026-12-31",
   "type": "update",
+  "title": "Crystal Circuit 1.28: the Fate Die is on fire",
+  "image": "/crystal-circuit-fate.webp",
+  "imageAlt": "The new Fate Die on the Crystal Circuit board: a violet twelve-sided crystal showing 12, wrapped in flames, with the line Fate burns: a Deadly fight",
+  "message": "The old Fate Die turned up in a flat little box. Not any more. Now a big crystal drops onto the board, tumbles about and turns to face you, and its glow tells you what you're in for. Gold is good news. Blue, amber and red mean trouble, and it gets worse in that order. And if the whole thing bursts into flames, that's a Deadly fight, so good luck. The odds are exactly what they always were. It just looks the part now. Already got the app? It'll offer you the update next time you open it online.",
+  "changes": [
+   {
+    "game": "Crystal Circuit",
+    "items": [
+     "A new Fate Die: a twelve-sided crystal you can see right into, and no more box",
+     "Its glow shows the stakes: gold is kind, blue an Easy fight, amber a Normal one or a trap, red a Hard one, flames a Deadly one",
+     "Each glow moves in its own way too, so you don't have to rely on the colours",
+     "One short line tells you what fate decided",
+     "Tap to hurry it along, or turn the tumble off in Settings",
+     "Same odds and same rewards as before"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-31",
+  "type": "update",
   "title": "Metropolitan Misadventure: a proper map, and no more getting stuck",
   "image": "/metropolitan-misadventure-map.webp",
   "imageAlt": "The new Kingsgate city map in Metropolitan Misadventure, with district names, coloured markers and a legend",
