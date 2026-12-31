@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-31",
+  "type": "update",
+  "title": "Crystal Circuit 1.27: pick up the dice and throw them",
+  "image": "/crystal-circuit-dice.webp",
+  "imageAlt": "The Crystal Circuit board with two gold crystal dice landing on 5 and 6, and the new chat log open beside it",
+  "message": "There are two crystal dice on the table now, and they're yours to throw. Grab them, flick them onto the board and watch them tumble onto your roll. How hard you throw is just for show: the numbers are picked fairly the moment you let go. There's a chat box too, so when a rival plays a card on you, you'll see it, trash talk and all, without a pop-up to tap away. And Crystal Circuit now has Windows and Mac apps, free like everything else here. They're brand new, so if yours plays up, email hello@kralnugames.com and tell me.",
+  "changes": [
+   {
+    "game": "Crystal Circuit",
+    "items": [
+     "Crystal dice: flick them to roll, or tap for a quick one. Full, Quick and Off in Settings (1.27)",
+     "Chat box on the board: cards played on you, traps, finds and rival chatter come up, then fade (1.27)",
+     "Chat log: read back through your circuit, every roll included (1.27)",
+     "Far fewer pop-ups to tap away (1.27)",
+     "Windows and Mac apps, next to Android and Linux on the download page (1.26)",
+     "They play offline and update themselves (1.26)"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-30",
   "type": "update",
   "title": "Leonida Map 0.1.6: upgrades and missables",
