@@ -1,5 +1,26 @@
 [
  {
+  "date": "2027-01-01",
+  "type": "update",
+  "title": "Crystal Circuit 1.30: draw your own board",
+  "image": "/crystal-circuit-draw.webp",
+  "imageAlt": "Three Crystal Circuit screens: a heart-shaped board being drawn on a grid, the same heart being played with four racers on it, and the merchant's new shop",
+  "message": "You can draw your own boards now. Put your finger down, drag a path round the grid, and when you get back to the start it glows gold. Tap it, and you're racing round the thing you just drew. A heart, a castle, a very long snake, whatever you like, as long as it joins up. The biggest grid is called Ridiculous, and it is. The merchant's had a refit too: there's a proper shop window, and it shows you what a weapon or a bit of armour does to your stats before you hand over your K-Buks. And the whole game's had a tidy, with one look across every menu and text you can read without squinting. Already got the app? It'll offer you the update next time you open it online.",
+  "changes": [
+   {
+    "game": "Crystal Circuit",
+    "items": [
+     "Draw your own board with a finger, the mouse or the arrow keys, on one of three grids (1.30)",
+     "Four examples to start from, and a short code for every board if you want to share one (1.30)",
+     "A new merchant's shop: weapons, cards, items, armour and accessories, with your stats before and after (1.29)",
+     "One look across every menu, pop-up and fight result (1.29)",
+     "The Heroes and Enhance screens redone, and Story chapters keep your goal on the board (1.29.1)",
+     "Bigger small text, and the deck editor shows every word of a card (1.29.1)"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-31",
   "type": "update",
   "title": "Crystal Circuit 1.28: the Fate Die is on fire",
