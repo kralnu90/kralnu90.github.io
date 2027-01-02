@@ -130,7 +130,7 @@ html:has(body.flag){scroll-behavior:smooth;scroll-padding-top:110px}
 .cards-h{margin-top:clamp(64px,8vw,112px)}
 .cards{list-style:none;margin:clamp(28px,3vw,44px) 0 0;padding:6px max(20px,calc((100% - 1200px)/2)) 18px;display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-color:var(--c) transparent}
 .cards li{flex:0 0 204px;scroll-snap-align:start;scroll-margin-left:20px;display:flex;flex-direction:column;background:#090c33;border:2px solid var(--tc);border-radius:12px;overflow:hidden;padding-bottom:14px}
-.cards i{display:block;height:200px;background:url(cards.webp) 0 0/1300% auto no-repeat;margin-bottom:-2px}
+.cards i{display:block;aspect-ratio:1;background:url(cards.webp) 0 0/1300% auto no-repeat;margin-bottom:-2px}
 .cards b{padding:0 14px;font:700 19px/1.2 var(--display);color:#fff}
 .cards p{margin:6px 0 12px;padding:0 14px;font-size:16px;line-height:1.38;color:#dfe4ff}
 .cards small{margin-top:auto;padding:0 14px;font-size:14px;color:#b9c2f2}
