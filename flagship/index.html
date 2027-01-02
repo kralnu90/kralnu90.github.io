@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Crystal Circuit · Kralnu Games</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Crystal Circuit is a board game and an action RPG in one. Race three rivals round a board of living crystal, roll the Fate Die, fight in real time and build your own sky of gems. Free, no ads, in your browser or as an app.">
+<meta property="og:title" content="Crystal Circuit: roll the board, fight the fates, out-play your rivals">
+<meta property="og:description" content="A board game and an action RPG in one. Free, no ads, in your browser or as an app for Windows, Mac, Android and Linux.">
+<meta property="og:image" content="https://kralnugames.com/crystal-circuit/art/share.jpg">
+<meta property="og:url" content="https://kralnugames.com/flagship/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b1040">
+<link rel="icon" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Signika:wght@400;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,800&display=swap">
+<link rel="stylesheet" href="/site.css?v=17">
+<link rel="stylesheet" href="/flagship/flagship.css?v=1">
+</head>
+<body class="flag">
+<nav class="site-nav" aria-label="Site">
+  <div class="wrap nav-in">
+    <a class="brand" href="/"><img src="/logo-256.png" alt="Kralnu Games home" width="34" height="34"><span>Kralnu <b>Games</b></span></a>
+    <div class="nav-links"><a class="nl play" href="/play/">Play</a><a class="nl learn" href="/learn/">Learn</a><a class="nl kids" href="/kids/">Kids</a><a class="nl apps" href="/apps/">Apps</a><a class="nl wip" href="/wip/">WIP</a></div>
+  </div>
+</nav>
+
+<!-- The page is a circuit: every stop below is a tile on this track, and the gold piece moves as you read. -->
+<nav class="track" id="track" aria-label="On this page">
+  <ol>
+    <li><a href="#top"><img src="/flagship/tile-start.webp" alt=""><span>Start</span></a></li>
+    <li><a href="#turn"><img src="/flagship/tile-ember.webp" alt=""><span>Your turn</span></a></li>
+    <li><a href="#fate"><img src="/flagship/tile-ember.webp" alt=""><span>The Fate Die</span></a></li>
+    <li><a href="#fights"><img src="/flagship/tile-frost.webp" alt=""><span>Fights</span></a></li>
+    <li><a href="#bosses"><img src="/flagship/tile-frost.webp" alt=""><span>Bosses</span></a></li>
+    <li><a href="#heroes"><img src="/flagship/tile-storm.webp" alt=""><span>Heroes</span></a></li>
+    <li><a href="#rivals"><img src="/flagship/tile-storm.webp" alt=""><span>Rivals and cards</span></a></li>
+    <li><a href="#sky"><img src="/flagship/tile-gale.webp" alt=""><span>Your sky</span></a></li>
+    <li><a href="#boards"><img src="/flagship/tile-gale.webp" alt=""><span>Boards</span></a></li>
+    <li><a href="#story"><img src="/flagship/tile-merchant.webp" alt=""><span>Story</span></a></li>
+    <li><a href="#modes"><img src="/flagship/tile-merchant.webp" alt=""><span>More to do</span></a></li>
+    <li><a href="#play"><img src="/flagship/tile-start.webp" alt=""><span>Play it</span></a></li>
+  </ol>
+  <img class="piece" id="piece" src="/flagship/pawn.webp" alt="">
+</nav>
+
+<header class="poster" id="top" data-stop>
+  <div class="poster-t">
+    <h1>Crystal Circuit</h1>
+    <p>Roll the board. Fight the fates. Out-play your rivals.</p>
+    <div class="go">
+      <a class="gem gold" href="https://kralnugames.com/crystal-circuit/">Play free in your browser</a>
+      <a class="gem" href="https://kralnugames.com/crystal-circuit/download.html">Get the app</a>
+    </div>
+  </div>
+  <img class="poster-art" src="/flagship/lineup.webp" width="1280" height="720" fetchpriority="high" alt="The six heroes of Crystal Circuit on a floating board of crystal tiles at dusk: Warrior, Mage, Monk, Lancer, Ranger and Guardian, with crystal dice and cards in the air around them">
+</header>
+
+<main>
+
+<section class="band void" aria-labelledby="intro-h">
+  <div class="in intro">
+    <h2 id="intro-h">A board game where every fight is real</h2>
+    <div class="cols">
+      <p>Picture the family board game that always ends in an argument. Dice, a looping track, a pile of money, somebody gloating. Now imagine that when you land on the wrong square, the board drops away and you're standing in an arena with a stone giant winding up to hit you.</p>
+      <p>That's Crystal Circuit. You race three rivals round a board made of living crystal. The dice decide how far you go, a twelve-sided Fate Die decides what's waiting when you get there, and your own two thumbs decide whether you walk away from it.</p>
+      <p>Between rolls you're building a hero: levels, weapons, armour, a deck of cards to ruin everyone else's day, and gems that light up a sky of their own. It's the flagship of Kralnu Games, it's free, and there are no ads in it.</p>
+    </div>
+  </div>
+</section>
+
+<div class="edge ember" aria-hidden="true"></div>
+<section class="band ember" id="turn" data-stop aria-labelledby="turn-h">
+  <div class="in">
+    <div class="lead"><h2 id="turn-h">Your turn goes like this</h2>
+    <p>A full circuit is 30 rounds. When it's over, there are prizes for the three who travelled furthest and the three who dealt the most damage, so you can win by running, by fighting, or by being unbearable at both.</p></div>
+  </div>
+  <a class="shot full" href="/flagship/pc-board.webp"><img src="/flagship/pc-board.webp" width="1600" height="900" loading="lazy" alt="The Grand Circuit on a big screen: a loop of ruby, sapphire, citrine and emerald tiles on round 12 of 30, standings on the left, a hand of five cards and two gold dice on the right"></a>
+  <div class="in">
+    <ol class="turnlist">
+      <li><h3>Play your cards</h3><p>You hold five and can play two a turn. Speed yourself up, set a trap, or send somebody backwards.</p></li>
+      <li><h3>Throw the dice</h3><p>Grab both crystal dice and flick them onto the board. How hard you throw is just for show. Doubles roll again.</p></li>
+      <li><h3>Look before you land</h3><p>The tile you're heading for lights up, and nothing moves yet. Drink a potion, swap your gems, or play a movement card to land somewhere kinder.</p></li>
+      <li><h3>Move</h3><p>Once you press the button, you live with it. Merchants sit on the purple tiles. Everywhere else, fate gets a say.</p></li>
+    </ol>
+    <div class="pair">
+      <div>
+        <h3>Four lands on one loop</h3>
+        <p>Each quarter of the board belongs to an element, and the ground matters. Frost Hollow is where you go for Blizzard gems. Ember Reach is where you go for Fire. Storm Shelf and Gale Steppe look after Thunder and Aero, and where you fight shapes what you find.</p>
+        <p>Lose a fight anywhere and you're sent back to the Sanctuary with a quarter of your K-Buks gone and a fifth of your distance wiped out. Distance wins races, so that one stings.</p>
+      </div>
+      <ul class="lands">
+        <li><img src="/flagship/tile-ember.webp" alt="" width="112" height="112" loading="lazy"><b>Ember Reach</b><span>Fire</span></li>
+        <li><img src="/flagship/tile-frost.webp" alt="" width="112" height="112" loading="lazy"><b>Frost Hollow</b><span>Ice</span></li>
+        <li><img src="/flagship/tile-storm.webp" alt="" width="112" height="112" loading="lazy"><b>Storm Shelf</b><span>Bolt</span></li>
+        <li><img src="/flagship/tile-gale.webp" alt="" width="112" height="112" loading="lazy"><b>Gale Steppe</b><span>Wind</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band ember deep" id="fate" data-stop aria-labelledby="fate-h">
+  <div class="in fate">
+    <div class="fate-l">
+      <h2 id="fate-h">Then fate rolls for you</h2>
+      <p>Land on an ordinary tile and a crystal the size of your head drops onto the board, tumbles about, and turns to face you. Its glow tells you what you're in for. Gold is kind. Blue, amber and red mean a fight, and it gets worse in that order. If the whole thing bursts into flames, good luck.</p>
+      <p>Same odds as the game: one in twelve for each. Go on, have a throw.</p>
+      <div class="die-wrap" id="dieWrap" data-g="deadly">
+        <button class="die" id="die" type="button" aria-describedby="fate-say"><span id="dieFace" style="background-position:100% 50%"></span><i>Throw the Fate Die</i></button>
+      </div>
+      <p class="say" id="fate-say" role="status">Tap the die to see what fate has for you.</p>
+      <button class="gem gold" id="dieBtn" type="button">Throw the Fate Die</button>
+    </div>
+    <ol class="fates" id="fates">
+      <li data-g="even"><b>Easy fight</b><span>A couple of Gloops. You'll be fine.</span></li>
+      <li data-g="calm"><b>A pouch of K-Buks</b><span>Straight in your pocket.</span></li>
+      <li data-g="calm"><b>A free card</b><span>One use, so pick your moment.</span></li>
+      <li data-g="hard"><b>Normal fight</b><span>A proper scrap, at your level.</span></li>
+      <li data-g="calm"><b>Supplies</b><span>Something for your potion belt.</span></li>
+      <li data-g="calm"><b>Healing spring</b><span>A quarter of your health back.</span></li>
+      <li data-g="hard"><b>Hidden snare</b><span>It bites, but it can't finish you off.</span></li>
+      <li data-g="danger"><b>Hard fight</b><span>Tougher than you, and it brought friends.</span></li>
+      <li data-g="calm"><b>Wandering merchant</b><span>A shop, exactly where you didn't expect one.</span></li>
+      <li data-g="calm"><b>A flash of insight</b><span>Free experience.</span></li>
+      <li data-g="calm"><b>A rare find</b><span>A gem for your sky, if you're lucky.</span></li>
+      <li data-g="deadly"><b>Deadly fight</b><span>The die is on fire. That's your warning.</span></li>
+    </ol>
+  </div>
+  <a class="shot full" href="/flagship/pc-fate.webp"><img src="/flagship/pc-fate.webp" width="1800" height="1200" loading="lazy" alt="The Fate Die in flames over the board, showing 12, with the line: Fate burns, a Deadly fight"></a>
+</section>
+
+<div class="edge frost" aria-hidden="true"></div>
+<section class="band frost" id="fights" data-stop aria-labelledby="fights-h">
+  <div class="in"><div class="lead">
+    <h2 id="fights-h">Then it's up to you</h2>
+    <p>No menus, no taking turns, no waiting politely to be hit. Fights happen in real time. You move, swing, guard, dodge and cast, all at once, and the fight is over when somebody falls down.</p>
+  </div></div>
+  <a class="shot full" href="/flagship/pc-gate.webp"><img src="/flagship/pc-gate.webp" width="1600" height="900" loading="lazy" alt="A Warrior casts Storm at the Gatekeeper: lightning bursts out in eight directions as a red circle fills under them both"></a>
+  <div class="in">
+    <div class="three">
+      <div><h3>Read the red</h3><p>Every enemy attack shows itself first. A circle, a line or a lane fills with red, and the hit lands when it's full. Be somewhere else, or be ready.</p></div>
+      <div><h3>Guard late</h3><p>Hold guard to soak up most of a hit. Tap it a heartbeat before the blow for a perfect guard. It's hard to do, and it feels brilliant.</p></div>
+      <div><h3>Stagger them</h3><p>Hit a weakness and the stagger bar fills faster. Fill it and they're helpless for a few seconds, which is when you get to be the unfair one.</p></div>
+    </div>
+    <div class="pair wheel-row">
+      <div>
+        <h3>Everything beats something</h3>
+        <p>Fire beats Wind, Wind beats Bolt, Bolt beats Ice, and Ice beats Fire. Hit a weakness and you'll do half as much damage again. Bring the wrong element and you'll do half.</p>
+        <p>You see what each foe is weak to before the fight starts, so turning up to fight a Cinder with nothing but fireballs is a choice you've made.</p>
+      </div>
+      <svg class="wheel" viewBox="0 0 320 320" role="img" aria-label="A ring of elements: Fire beats Wind, Wind beats Bolt, Bolt beats Ice, Ice beats Fire">
+        <defs><marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#dbe6ff"/></marker></defs>
+        <g fill="none" stroke="#dbe6ff" stroke-width="2.5" marker-end="url(#ah)"><path d="M204 62A110 110 0 0 1 258 116"/><path d="M258 204A110 110 0 0 1 204 258"/><path d="M116 258A110 110 0 0 1 62 204"/><path d="M62 116A110 110 0 0 1 116 62"/></g>
+        <image href="/flagship/tile-ember.webp" x="124" y="14" width="72" height="72"/><image href="/flagship/tile-gale.webp" x="234" y="124" width="72" height="72"/><image href="/flagship/tile-storm.webp" x="124" y="234" width="72" height="72"/><image href="/flagship/tile-frost.webp" x="14" y="124" width="72" height="72"/>
+        <g fill="#fff" font-family="Signika,sans-serif" font-weight="600" font-size="17" text-anchor="middle"><text x="160" y="106">Fire</text><text x="214" y="166">Wind</text><text x="160" y="226">Bolt</text><text x="104" y="166">Ice</text></g>
+      </svg>
+    </div>
+  </div>
+  <div class="phones" tabindex="0" role="region" aria-label="Fights on a phone">
+    <a class="shot ph" href="/flagship/ph-gate.webp"><img src="/flagship/ph-gate.webp" width="624" height="1350" loading="lazy" alt="The Gatekeeper fight on a phone, with lightning bursting from the Warrior"><span>Storm, cast right under the Gatekeeper's nose</span></a>
+    <a class="shot ph" href="/flagship/ph-pack.webp"><img src="/flagship/ph-pack.webp" width="624" height="1350" loading="lazy" alt="A Ranger casts Wildfire at a stone Brute while a Hexer and a Wisp take aim"><span>A Hard fight, and everyone's aiming at you</span></a>
+    <a class="shot ph" href="/flagship/ph-hexarch.webp"><img src="/flagship/ph-hexarch.webp" width="624" height="1350" loading="lazy" alt="A Mage faces the Storm Hexarch and its summoned helpers on a phone"><span>The Storm Hexarch, calling for backup</span></a>
+    <a class="shot ph" href="/flagship/ph-fate.webp"><img src="/flagship/ph-fate.webp" width="624" height="1350" loading="lazy" alt="The Fate Die burning over the board on a phone, showing 12"><span>How most of these evenings begin</span></a>
+  </div>
+</section>
+
+<section class="band frost deep" id="bosses" data-stop aria-labelledby="bosses-h">
+  <div class="in">
+    <div class="lead"><h2 id="bosses-h">Nobody skips the bosses</h2>
+    <p>Four times a circuit, the race stops and everyone has to face the same thing. Your rivals too. It's the only time you'll be rooting for the monster.</p></div>
+    <ol class="boss">
+      <li><img src="/flagship/boss-gatekeeper.webp" width="512" height="512" loading="lazy" alt="The Gatekeeper, a horned giant of cracked stone"><div><b>Round 10</b><h3>The Gatekeeper</h3><p>A giant of stone and iron that bars the road. Slow, heavy, and a very good reason to learn what guard does.</p></div></li>
+      <li><img src="/flagship/boss-hexarch.webp" width="512" height="512" loading="lazy" alt="The Storm Hexarch, a crowned and hooded sorcerer in purple robes"><div><b>Round 20</b><h3>The Storm Hexarch</h3><p>The sky splits, and a sorcerer of the old circuit comes down with its thralls. Keep moving. Then move faster.</p></div></li>
+      <li><img src="/flagship/boss-heartwarden.webp" width="512" height="512" loading="lazy" alt="The Heartwarden, a spiked red crystal with a furious face"><div><b>Round 25</b><h3>The Heartwarden</h3><p>An old guardian near the heart of the circuit. It hits harder than anything you've met by then, and it knows it.</p></div></li>
+      <li class="unk"><span aria-hidden="true">?</span><div><b>Round 30</b><h3>The heart of the circuit</h3><p>Something wakes up. That's all you're getting from this page.</p></div></li>
+    </ol>
+  </div>
+  <a class="shot full" href="/flagship/pc-hexarch.webp"><img src="/flagship/pc-hexarch.webp" width="1600" height="900" loading="lazy" alt="A Mage fires a Plasma beam across the arena for 512 damage while the Storm Hexarch looms overhead and red circles fill the floor"></a>
+</section>
+
+<div class="edge storm" aria-hidden="true"></div>
+<section class="band storm" id="heroes" data-stop aria-labelledby="heroes-h">
+  <div class="in"><div class="lead"><h2 id="heroes-h">Six heroes, six ways to fight</h2>
+  <p>These aren't six coats of paint. Each class has its own weapon, its own rhythm and its own skill, and each one can craft a signature weapon that changes how that skill works. Make as many heroes as you like. They keep their own level, gear and deck.</p></div></div>
+  <div class="heroes" id="heroList">
+    <article class="hero-c on" style="--c:#8ab8ff"><img class="art" src="/flagship/warrior.webp" width="480" height="640" loading="lazy" alt="The Warrior: silver plate, a torn red cape and a crystal blade over one shoulder"><h3><button type="button" aria-expanded="true">Warrior</button></h3>
+      <div class="hi"><p>Balanced, dependable, and very good at standing in the middle of things. A three-hit combo with a blade, and the last swing hits hardest.</p><dl><dt>Whirlwind</dt><dd>Hits everything around you.</dd><dt><img src="/flagship/sig-warrior.webp" alt="" width="64" height="64" loading="lazy">Oathblade</dt><dd>Whirlwind drags nearby enemies in before it hits.</dd></dl></div></article>
+    <article class="hero-c" style="--c:#ffb35c"><img class="art" src="/flagship/monk.webp" width="480" height="640" loading="lazy" alt="The Monk: orange robes, heavy prayer beads and fists wrapped in golden light"><h3><button type="button" aria-expanded="false">Monk</button></h3>
+      <div class="hi"><p>Five punches in the time it takes the Warrior to lift his sword. Quick on his feet, and has to get uncomfortably close to do anything.</p><dl><dt>Chi Prayer</dt><dd>Heals you, speeds up your fists and softens hits for a few seconds.</dd><dt><img src="/flagship/sig-monk.webp" alt="" width="64" height="64" loading="lazy">Tiger Prayer Fists</dt><dd>A bigger heal, and a blessing that lasts longer.</dd></dl></div></article>
+    <article class="hero-c" style="--c:#d3a3ff"><img class="art" src="/flagship/mage.webp" width="480" height="640" loading="lazy" alt="The Mage: a purple hooded robe, a crystal staff and a swirl of violet fire"><h3><button type="button" aria-expanded="false">Mage</button></h3>
+      <div class="hi"><p>Breaks if you look at her funny, and ends fights before that matters. Magic bolts from range, a huge pool of MP that slowly refills, and cheaper spells.</p><dl><dt>Meteor</dt><dd>Exactly what it sounds like.</dd><dt><img src="/flagship/sig-mage.webp" alt="" width="64" height="64" loading="lazy">Starfall Staff</dt><dd>Meteor splits, and two smaller ones fall on other enemies.</dd></dl></div></article>
+    <article class="hero-c" style="--c:#8dffb0"><img class="art" src="/flagship/ranger.webp" width="480" height="640" loading="lazy" alt="The Ranger: a green hooded cloak, leather armour and a drawn bow"><h3><button type="button" aria-expanded="false">Ranger</button></h3>
+      <div class="hi"><p>Fast arrows from far away, in light armour. Arrows lose their bite at point-blank range, so the whole job is keeping your distance.</p><dl><dt>Volley</dt><dd>A fan of seven arrows.</dd><dt><img src="/flagship/sig-ranger.webp" alt="" width="64" height="64" loading="lazy">Piercing Longbow</dt><dd>Volley goes straight through everyone in its path.</dd></dl></div></article>
+    <article class="hero-c" style="--c:#7fe3e3"><img class="art" src="/flagship/lancer.webp" width="480" height="640" loading="lazy" alt="The Lancer: blue plate armour, a winged helm and a crystal-tipped spear"><h3><button type="button" aria-expanded="false">Lancer</button></h3>
+      <div class="hi"><p>Long, narrow thrusts that need good aim and reward it. She keeps enemies at the end of a very pointy stick, where they belong.</p><dl><dt>Jump</dt><dd>Leap where nothing can touch you, then crash down.</dd><dt><img src="/flagship/sig-lancer.webp" alt="" width="64" height="64" loading="lazy">Dragoon Lance</dt><dd>Lands with a wider shockwave that staggers what it hits.</dd></dl></div></article>
+    <article class="hero-c" style="--c:#ffe08a"><img class="art" src="/flagship/guardian.webp" width="480" height="640" loading="lazy" alt="The Guardian: white and gold winged armour with a tall crystal shield"><h3><button type="button" aria-expanded="false">Guardian</button></h3>
+      <div class="hi"><p>Slow, heavy swings and the best guard in the game. He blocks 90% of a hit and gives some of it back. Ideal if you'd rather let them tire themselves out.</p><dl><dt>Bulwark</dt><dd>A shield that soaks up damage and turns part of it into health.</dd><dt><img src="/flagship/sig-guardian.webp" alt="" width="64" height="64" loading="lazy">Mirror Aegis Mace</dt><dd>Bulwark also bounces enemy shots back at whoever fired them.</dd></dl></div></article>
+  </div>
+  <div class="in pair shop">
+    <div><h3>Gear, and a shop worth stopping at</h3><p>Merchants change their stock every visit. There's a page each for weapons, cards, items, armour and accessories, and tapping anything shows you exactly what it does to your stats before you hand over your K-Buks.</p><p>Enemies match your level and your gear, so a better sword keeps a fight fair rather than making it easy. Getting good is still your job.</p></div>
+    <a class="shot" href="/flagship/pc-shop.webp"><img src="/flagship/pc-shop.webp" width="1090" height="695" loading="lazy" alt="The merchant's shop: four lances on the shelf, with the Emberforged Lance's stats compared against the one you're carrying"></a>
+  </div>
+</section>
+
+<section class="band storm deep" id="rivals" data-stop aria-labelledby="rivals-h">
+  <div class="in">
+    <div class="lead"><h2 id="rivals-h">Eight rivals who take it personally</h2>
+    <p>Three of them turn up each time. They play cards on you, leave traps behind them, talk rubbish, and remember who started it. Push one far enough and they'll challenge you to a duel for your last move's tiles. You can pay to get out of it. They'll remember that as well.</p></div>
+    <ul class="riv">
+      <li><i style="background-position:0 0"></i><div><b>Brann</b><q>I'm just giving you lot a head start.</q></div></li>
+      <li><i style="background-position:14.2857% 0"></i><div><b>Sera</b><q>I don't forget. I don't forgive. I simply wait.</q></div></li>
+      <li><i style="background-position:28.5714% 0"></i><div><b>Ilko</b><q>H-hi! I've read all the rules. Twice.</q></div></li>
+      <li><i style="background-position:42.8571% 0"></i><div><b>Maeve</b><q>Every great story needs a villain. I volunteer.</q></div></li>
+      <li><i style="background-position:57.1429% 0"></i><div><b>Dax</b><q>House always wins, and I'm the house.</q></div></li>
+      <li><i style="background-position:71.4286% 0"></i><div><b>Orla</b><q>The sea is patient.</q></div></li>
+      <li><i style="background-position:85.7143% 0"></i><div><b>Tobin</b><q>Mum packed me sandwiches. Anyone want one? After I win, maybe.</q></div></li>
+      <li><i style="background-position:100% 0"></i><div><b>Vessa</b><q>I'll buy your gear for a fair price. Fair to me.</q></div></li>
+    </ul>
+    <div class="lead cards-h"><h2>Twenty-six ways to be difficult</h2>
+    <p>Build a deck of 15 to 20 cards and take it into every circuit. Some help you. Most of them are for other people. Here's the whole set.</p></div>
+  </div>
+  <ul class="cards" tabindex="0" aria-label="All 26 cards">
+<li style="--tc:#22D39A"><i style="background-position:0.000% 0%"></i><b>Haste</b><p>+3 tiles on your move. Play it before or after you roll.</p><small>Common</small></li>
+<li style="--tc:#22D39A"><i style="background-position:8.333% 0%"></i><b>Sprint</b><p>+6 tiles on your move. Play it before or after you roll.</p><small>Rare</small></li>
+<li style="--tc:#22D39A"><i style="background-position:16.667% 0%"></i><b>Pace</b><p>+2 or -2 tiles on your move. Play it before or after you roll.</p><small>Common</small></li>
+<li style="--tc:#FFC93D"><i style="background-position:25.000% 0%"></i><b>Fate Shift</b><p>Choose now: +1 or -1 to your next Fate Die.</p><small>Common</small></li>
+<li style="--tc:#FFC93D"><i style="background-position:33.333% 0%"></i><b>Safe Passage</b><p>Your next Fate Die cannot be an encounter.</p><small>Rare</small></li>
+<li style="--tc:#FFC93D"><i style="background-position:41.667% 0%"></i><b>Call the Hunt</b><p>Your next Fate Die is a Hard fight with double rewards.</p><small>Epic</small></li>
+<li style="--tc:#FFC93D"><i style="background-position:50.000% 0%"></i><b>Warp</b><p>Your next move goes straight to the next Merchant ahead.</p><small>Rare</small></li>
+<li style="--tc:#1FB5C9"><i style="background-position:58.333% 0%"></i><b>Second Wind</b><p>Restore 20% HP and MP now.</p><small>Common</small></li>
+<li style="--tc:#1FB5C9"><i style="background-position:66.667% 0%"></i><b>Windfall</b><p>Gain some K-Buks now.</p><small>Common</small></li>
+<li style="--tc:#FF3D5A"><i style="background-position:75.000% 0%"></i><b>Barrier</b><p>Your next fight starts with a shield worth 30% of your max HP.</p><small>Common</small></li>
+<li style="--tc:#FF3D5A"><i style="background-position:83.333% 0%"></i><b>Surge</b><p>Your next fight starts with at least half a Limit gauge.</p><small>Common</small></li>
+<li style="--tc:#FF3D5A"><i style="background-position:91.667% 0%"></i><b>Opening</b><p>Next fight: enemies start with their stagger bars half full.</p><small>Rare</small></li>
+<li style="--tc:#FF3D5A"><i style="background-position:100.000% 0%"></i><b>Bounty</b><p>Double EXP and K-Buks from your next fight win.</p><small>Rare</small></li>
+<li style="--tc:#3D7BFF"><i style="background-position:0.000% 100%"></i><b>Ward</b><p>Cancels the next hostile card played on you.</p><small>Common</small></li>
+<li style="--tc:#3D7BFF"><i style="background-position:8.333% 100%"></i><b>Mirror</b><p>Bounces the next hostile card back at whoever played it.</p><small>Epic</small></li>
+<li style="--tc:#6B2FD6"><i style="background-position:16.667% 100%"></i><b>Reverse</b><p>A rival's next roll moves them backwards.</p><small>Common</small></li>
+<li style="--tc:#6B2FD6"><i style="background-position:25.000% 100%"></i><b>Slow</b><p>-3 to a rival's next roll.</p><small>Common</small></li>
+<li style="--tc:#6B2FD6"><i style="background-position:33.333% 100%"></i><b>Skip</b><p>A rival misses their next turn.</p><small>Rare</small></li>
+<li style="--tc:#6B2FD6"><i style="background-position:41.667% 100%"></i><b>Curse</b><p>A rival's next encounter is one tier harder.</p><small>Rare</small></li>
+<li style="--tc:#6B2FD6"><i style="background-position:50.000% 100%"></i><b>Sap</b><p>A rival loses 20% of their HP.</p><small>Common</small></li>
+<li style="--tc:#6B2FD6"><i style="background-position:58.333% 100%"></i><b>Pickpocket</b><p>Steal a random card from a rival's hand.</p><small>Rare</small></li>
+<li style="--tc:#B06BFF"><i style="background-position:66.667% 100%"></i><b>Sticky Trap</b><p>Hidden trap on your tile. A rival passing over it is stopped dead there.</p><small>Common</small></li>
+<li style="--tc:#B06BFF"><i style="background-position:75.000% 100%"></i><b>Snare</b><p>Hidden trap on your tile. A rival passing over it loses 20% HP.</p><small>Common</small></li>
+<li style="--tc:#B06BFF"><i style="background-position:83.333% 100%"></i><b>Ambush</b><p>Hidden trap on your tile. A rival who lands on it faces a Hard fight.</p><small>Rare</small></li>
+<li style="--tc:#B06BFF"><i style="background-position:91.667% 100%"></i><b>Pass the Buck</b><p>Play when you roll an encounter: hand it to a rival. They get double rewards if they win.</p><small>Rare</small></li>
+<li style="--tc:#6B2FD6"><i style="background-position:100.000% 100%"></i><b>Time Stop</b><p>Every rival who is not Wary misses their next turn.</p><small>Legendary</small></li>
+</ul>
+  <div class="in pair">
+    <a class="shot" href="/flagship/pc-deck.webp"><img src="/flagship/pc-deck.webp" width="1280" height="900" loading="lazy" alt="The deck editor: spare cards across the top and an 18-card deck fanned out below, ending in Time Stop"></a>
+    <div><h3>Spare cards up top, your deck below</h3><p>Drag cards between the two until it feels right. A smaller deck brings your best cards round more often, a bigger one has an answer for everything, eventually.</p><p>Worth knowing: Pass the Buck hands your fight to a rival, but they get double the rewards if they win it. Choose somebody unlucky.</p></div>
+  </div>
+</section>
+
+<div class="edge gale" aria-hidden="true"></div>
+<section class="band gale" id="sky" data-stop aria-labelledby="sky-h">
+  <div class="in"><div class="lead"><h2 id="sky-h">Every gem lights up your sky</h2>
+  <p>Your gems aren't a list in a menu. They're stars. You start with a dim blue-black and next to nothing in it, and every gem you win adds something that stays: a nebula, a galaxy, a cluster, a constellation. By fifty it's blazing.</p></div></div>
+  <a class="shot sky" href="/flagship/pc-sky.webp"><img src="/flagship/pc-sky.webp" width="1277" height="900" loading="lazy" alt="The Enhance screen with a full sky: nebulae, galaxies and constellations for every gem, around a Mage's staff with Fire and Elemental linked in its sockets"></a>
+  <div class="in">
+    <div class="three">
+      <div><h3>Pluck one down</h3><p>Drag a star out of the sky and drop it into a socket on your weapon or armour. Want it back? Take it back. It costs nothing to change your mind.</p></div>
+      <div><h3>Link them up</h3><p>Some sockets are joined. Put Elemental next to Fire and your sword burns. Put the same pair on your armour and fire only does half to you. Spread splits a spell into three.</p></div>
+      <div><h3>Win them, don't buy them</h3><p>Any fight you win on a circuit can drop a gem, and the land you're fighting on decides which kind is likely. Copies are never wasted: they burn brighter, and they're what you take to the Forge.</p></div>
+    </div>
+    <div class="lead forge-h"><h2>The Celestial Forge</h2><p>Two gems go in and one comes out, with both elements in a single socket and an attack neither had before. Your first fusion is free.</p></div>
+    <ul class="forge">
+      <li style="--a:#ff7a5c;--b:#7fc4ff"><b>Steam</b><small>Fire and Blizzard</small><p>A scalding cloud that hangs about and hurts everyone inside it.</p></li>
+      <li style="--a:#ff7a5c;--b:#ffd94d"><b>Plasma</b><small>Fire and Thunder</small><p>A huge beam, straight through everything in the way.</p></li>
+      <li style="--a:#ff7a5c;--b:#4fe0b0"><b>Wildfire</b><small>Fire and Aero</small><p>A roaring cone of flame, close up and very personal.</p></li>
+      <li style="--a:#7fc4ff;--b:#ffd94d"><b>Tempest</b><small>Blizzard and Thunder</small><p>A spinning storm that leaves you and goes hunting.</p></li>
+      <li style="--a:#7fc4ff;--b:#4fe0b0"><b>Hailstorm</b><small>Blizzard and Aero</small><p>Eight great shards of ice, in a different pattern every time.</p></li>
+      <li style="--a:#ffd94d;--b:#4fe0b0"><b>Storm</b><small>Thunder and Aero</small><p>Lightning out of you in eight directions at once.</p></li>
+    </ul>
+    <p class="after">There are three fused passives as well. And past those, for the properly stubborn, Void, Star and Eclipse. Void asks you to give up ten gems. Star wants five of every kind. Eclipse wants the other two.</p>
+  </div>
+  <div class="phones" tabindex="0" role="region" aria-label="Gear and gems on a phone">
+    <a class="shot ph" href="/flagship/ph-sky.webp"><img src="/flagship/ph-sky.webp" width="624" height="1350" loading="lazy" alt="The Enhance sky on a phone with a staff and its two linked sockets"><span>The same sky, in your pocket</span></a>
+    <a class="shot ph" href="/flagship/ph-forge.webp"><img src="/flagship/ph-forge.webp" width="624" height="1350" loading="lazy" alt="The Celestial Forge on a phone, offering to fuse Fire and Blizzard into Steam"><span>Fire and Blizzard, about to become Steam</span></a>
+    <a class="shot ph" href="/flagship/ph-shop.webp"><img src="/flagship/ph-shop.webp" width="624" height="1350" loading="lazy" alt="The merchant's shop on a phone with weapons for sale"><span>See what it does before you pay</span></a>
+    <a class="shot ph" href="/flagship/ph-deck.webp"><img src="/flagship/ph-deck.webp" width="624" height="1350" loading="lazy" alt="The deck editor on a phone with a fanned deck"><span>Eighteen cards, none of them kind</span></a>
+  </div>
+</section>
+
+<section class="band gale deep" id="boards" data-stop aria-labelledby="boards-h">
+  <div class="in">
+    <div class="lead"><h2 id="boards-h">Seven boards, then draw your own</h2>
+    <p>Crown Square is a quick lap and a good place to start. The Long Coil is 72 tiles of regret. If none of them suit you, put your finger on the grid and draw one.</p></div>
+    <ul class="boards">
+<li><svg viewBox="0 0 15 15" aria-hidden="true"><path fill="#ff5a70" d="M4.58 3.58h.84v.84h-.84zM5.58 3.58h.84v.84h-.84zM6.58 3.58h.84v.84h-.84zM7.58 3.58h.84v.84h-.84zM8.58 3.58h.84v.84h-.84zM9.58 3.58h.84v.84h-.84z"/><path fill="#5c9bff" d="M10.58 3.58h.84v.84h-.84zM10.58 4.58h.84v.84h-.84zM10.58 5.58h.84v.84h-.84zM10.58 6.58h.84v.84h-.84zM10.58 7.58h.84v.84h-.84zM10.58 8.58h.84v.84h-.84zM10.58 9.58h.84v.84h-.84z"/><path fill="#ffc93d" d="M10.58 10.58h.84v.84h-.84zM9.58 10.58h.84v.84h-.84zM8.58 10.58h.84v.84h-.84zM7.58 10.58h.84v.84h-.84zM6.58 10.58h.84v.84h-.84zM5.58 10.58h.84v.84h-.84zM4.58 10.58h.84v.84h-.84z"/><path fill="#2fd6a2" d="M3.58 10.58h.84v.84h-.84zM3.58 9.58h.84v.84h-.84zM3.58 8.58h.84v.84h-.84zM3.58 7.58h.84v.84h-.84zM3.58 6.58h.84v.84h-.84zM3.58 5.58h.84v.84h-.84zM3.58 4.58h.84v.84h-.84z"/><rect fill="#fff" x="3.45" y="3.45" width="1.1" height="1.1" rx=".2"/></svg><b>Crown Square</b><span>28 tiles</span></li>
+<li><svg viewBox="0 0 15 15" aria-hidden="true"><path fill="#ff5a70" d="M3.58 3.58h.84v.84h-.84zM4.58 3.58h.84v.84h-.84zM5.58 3.58h.84v.84h-.84zM6.58 3.58h.84v.84h-.84zM7.58 3.58h.84v.84h-.84zM8.58 3.58h.84v.84h-.84zM9.58 3.58h.84v.84h-.84z"/><path fill="#5c9bff" d="M10.58 3.58h.84v.84h-.84zM11.58 3.58h.84v.84h-.84zM11.58 4.58h.84v.84h-.84zM11.58 5.58h.84v.84h-.84zM11.58 6.58h.84v.84h-.84zM10.58 6.58h.84v.84h-.84zM9.58 6.58h.84v.84h-.84zM8.58 6.58h.84v.84h-.84z"/><path fill="#ffc93d" d="M7.58 6.58h.84v.84h-.84zM7.58 7.58h.84v.84h-.84zM7.58 8.58h.84v.84h-.84zM7.58 9.58h.84v.84h-.84zM7.58 10.58h.84v.84h-.84zM6.58 10.58h.84v.84h-.84zM5.58 10.58h.84v.84h-.84zM4.58 10.58h.84v.84h-.84z"/><path fill="#2fd6a2" d="M3.58 10.58h.84v.84h-.84zM2.58 10.58h.84v.84h-.84zM2.58 9.58h.84v.84h-.84zM2.58 8.58h.84v.84h-.84zM2.58 7.58h.84v.84h-.84zM2.58 6.58h.84v.84h-.84zM2.58 5.58h.84v.84h-.84zM2.58 4.58h.84v.84h-.84z"/><rect fill="#fff" x="2.45" y="3.45" width="1.1" height="1.1" rx=".2"/></svg><b>Serpent's Ell</b><span>32 tiles</span></li>
+<li><svg viewBox="0 0 15 15" aria-hidden="true"><path fill="#ff5a70" d="M6.58 2.58h.84v.84h-.84zM7.58 2.58h.84v.84h-.84zM8.58 2.58h.84v.84h-.84zM8.58 3.58h.84v.84h-.84zM8.58 4.58h.84v.84h-.84zM8.58 5.58h.84v.84h-.84zM9.58 5.58h.84v.84h-.84zM10.58 5.58h.84v.84h-.84z"/><path fill="#5c9bff" d="M11.58 5.58h.84v.84h-.84zM11.58 6.58h.84v.84h-.84zM11.58 7.58h.84v.84h-.84zM11.58 8.58h.84v.84h-.84zM10.58 8.58h.84v.84h-.84zM9.58 8.58h.84v.84h-.84zM8.58 8.58h.84v.84h-.84zM8.58 9.58h.84v.84h-.84zM8.58 10.58h.84v.84h-.84z"/><path fill="#ffc93d" d="M8.58 11.58h.84v.84h-.84zM7.58 11.58h.84v.84h-.84zM6.58 11.58h.84v.84h-.84zM5.58 11.58h.84v.84h-.84zM5.58 10.58h.84v.84h-.84zM5.58 9.58h.84v.84h-.84zM5.58 8.58h.84v.84h-.84zM4.58 8.58h.84v.84h-.84zM3.58 8.58h.84v.84h-.84z"/><path fill="#2fd6a2" d="M2.58 8.58h.84v.84h-.84zM2.58 7.58h.84v.84h-.84zM2.58 6.58h.84v.84h-.84zM2.58 5.58h.84v.84h-.84zM3.58 5.58h.84v.84h-.84zM4.58 5.58h.84v.84h-.84zM5.58 5.58h.84v.84h-.84zM5.58 4.58h.84v.84h-.84zM5.58 3.58h.84v.84h-.84z"/><rect fill="#fff" x="5.45" y="2.45" width="1.1" height="1.1" rx=".2"/></svg><b>The Crossing</b><span>36 tiles</span></li>
+<li><svg viewBox="0 0 15 15" aria-hidden="true"><path fill="#ff5a70" d="M4.08 2.08h.84v.84h-.84zM5.08 2.08h.84v.84h-.84zM6.08 2.08h.84v.84h-.84zM7.08 2.08h.84v.84h-.84zM8.08 2.08h.84v.84h-.84zM9.08 2.08h.84v.84h-.84zM10.08 2.08h.84v.84h-.84zM11.08 2.08h.84v.84h-.84zM11.08 3.08h.84v.84h-.84zM11.08 4.08h.84v.84h-.84z"/><path fill="#5c9bff" d="M11.08 5.08h.84v.84h-.84zM11.08 6.08h.84v.84h-.84zM10.08 6.08h.84v.84h-.84zM9.08 6.08h.84v.84h-.84zM9.08 7.08h.84v.84h-.84zM9.08 8.08h.84v.84h-.84zM10.08 8.08h.84v.84h-.84zM11.08 8.08h.84v.84h-.84zM11.08 9.08h.84v.84h-.84zM11.08 10.08h.84v.84h-.84zM11.08 11.08h.84v.84h-.84z"/><path fill="#ffc93d" d="M11.08 12.08h.84v.84h-.84zM10.08 12.08h.84v.84h-.84zM9.08 12.08h.84v.84h-.84zM8.08 12.08h.84v.84h-.84zM7.08 12.08h.84v.84h-.84zM6.08 12.08h.84v.84h-.84zM5.08 12.08h.84v.84h-.84zM4.08 12.08h.84v.84h-.84zM3.08 12.08h.84v.84h-.84zM3.08 11.08h.84v.84h-.84zM3.08 10.08h.84v.84h-.84z"/><path fill="#2fd6a2" d="M3.08 9.08h.84v.84h-.84zM3.08 8.08h.84v.84h-.84zM4.08 8.08h.84v.84h-.84zM5.08 8.08h.84v.84h-.84zM5.08 7.08h.84v.84h-.84zM5.08 6.08h.84v.84h-.84zM4.08 6.08h.84v.84h-.84zM3.08 6.08h.84v.84h-.84zM3.08 5.08h.84v.84h-.84zM3.08 4.08h.84v.84h-.84zM3.08 3.08h.84v.84h-.84z"/><rect fill="#fff" x="2.95" y="1.95" width="1.1" height="1.1" rx=".2"/></svg><b>The Hourglass</b><span>44 tiles</span></li>
+<li><svg viewBox="0 0 15 15" aria-hidden="true"><path fill="#ff5a70" d="M3.08 0.08h.84v.84h-.84zM4.08 0.08h.84v.84h-.84zM5.08 0.08h.84v.84h-.84zM6.08 0.08h.84v.84h-.84zM7.08 0.08h.84v.84h-.84zM8.08 0.08h.84v.84h-.84zM9.08 0.08h.84v.84h-.84zM10.08 0.08h.84v.84h-.84zM11.08 0.08h.84v.84h-.84zM12.08 0.08h.84v.84h-.84zM12.08 1.08h.84v.84h-.84z"/><path fill="#5c9bff" d="M12.08 2.08h.84v.84h-.84zM12.08 3.08h.84v.84h-.84zM12.08 4.08h.84v.84h-.84zM12.08 5.08h.84v.84h-.84zM12.08 6.08h.84v.84h-.84zM12.08 7.08h.84v.84h-.84zM12.08 8.08h.84v.84h-.84zM12.08 9.08h.84v.84h-.84zM12.08 10.08h.84v.84h-.84zM12.08 11.08h.84v.84h-.84zM12.08 12.08h.84v.84h-.84zM12.08 13.08h.84v.84h-.84z"/><path fill="#ffc93d" d="M12.08 14.08h.84v.84h-.84zM11.08 14.08h.84v.84h-.84zM10.08 14.08h.84v.84h-.84zM9.08 14.08h.84v.84h-.84zM8.08 14.08h.84v.84h-.84zM7.08 14.08h.84v.84h-.84zM6.08 14.08h.84v.84h-.84zM5.08 14.08h.84v.84h-.84zM4.08 14.08h.84v.84h-.84zM3.08 14.08h.84v.84h-.84zM2.08 14.08h.84v.84h-.84zM2.08 13.08h.84v.84h-.84z"/><path fill="#2fd6a2" d="M2.08 12.08h.84v.84h-.84zM2.08 11.08h.84v.84h-.84zM2.08 10.08h.84v.84h-.84zM2.08 9.08h.84v.84h-.84zM2.08 8.08h.84v.84h-.84zM2.08 7.08h.84v.84h-.84zM2.08 6.08h.84v.84h-.84zM2.08 5.08h.84v.84h-.84zM2.08 4.08h.84v.84h-.84zM2.08 3.08h.84v.84h-.84zM2.08 2.08h.84v.84h-.84zM2.08 1.08h.84v.84h-.84z"/><rect fill="#fff" x="1.95" y="-0.05" width="1.1" height="1.1" rx=".2"/></svg><b>Grand Circuit</b><span>48 tiles</span></li>
+<li><svg viewBox="0 0 15 15" aria-hidden="true"><path fill="#ff5a70" d="M3.08 1.08h.84v.84h-.84zM4.08 1.08h.84v.84h-.84zM4.08 2.08h.84v.84h-.84zM4.08 3.08h.84v.84h-.84zM5.08 3.08h.84v.84h-.84zM6.08 3.08h.84v.84h-.84zM6.08 2.08h.84v.84h-.84zM6.08 1.08h.84v.84h-.84zM7.08 1.08h.84v.84h-.84zM8.08 1.08h.84v.84h-.84zM8.08 2.08h.84v.84h-.84zM8.08 3.08h.84v.84h-.84zM9.08 3.08h.84v.84h-.84zM10.08 3.08h.84v.84h-.84z"/><path fill="#5c9bff" d="M10.08 2.08h.84v.84h-.84zM10.08 1.08h.84v.84h-.84zM11.08 1.08h.84v.84h-.84zM12.08 1.08h.84v.84h-.84zM12.08 2.08h.84v.84h-.84zM12.08 3.08h.84v.84h-.84zM12.08 4.08h.84v.84h-.84zM12.08 5.08h.84v.84h-.84zM12.08 6.08h.84v.84h-.84zM12.08 7.08h.84v.84h-.84zM12.08 8.08h.84v.84h-.84zM12.08 9.08h.84v.84h-.84zM12.08 10.08h.84v.84h-.84zM12.08 11.08h.84v.84h-.84zM12.08 12.08h.84v.84h-.84z"/><path fill="#ffc93d" d="M12.08 13.08h.84v.84h-.84zM11.08 13.08h.84v.84h-.84zM10.08 13.08h.84v.84h-.84zM10.08 12.08h.84v.84h-.84zM10.08 11.08h.84v.84h-.84zM9.08 11.08h.84v.84h-.84zM8.08 11.08h.84v.84h-.84zM8.08 12.08h.84v.84h-.84zM8.08 13.08h.84v.84h-.84zM7.08 13.08h.84v.84h-.84zM6.08 13.08h.84v.84h-.84zM6.08 12.08h.84v.84h-.84zM6.08 11.08h.84v.84h-.84zM5.08 11.08h.84v.84h-.84zM4.08 11.08h.84v.84h-.84z"/><path fill="#2fd6a2" d="M4.08 12.08h.84v.84h-.84zM4.08 13.08h.84v.84h-.84zM3.08 13.08h.84v.84h-.84zM2.08 13.08h.84v.84h-.84zM2.08 12.08h.84v.84h-.84zM2.08 11.08h.84v.84h-.84zM2.08 10.08h.84v.84h-.84zM2.08 9.08h.84v.84h-.84zM2.08 8.08h.84v.84h-.84zM2.08 7.08h.84v.84h-.84zM2.08 6.08h.84v.84h-.84zM2.08 5.08h.84v.84h-.84zM2.08 4.08h.84v.84h-.84zM2.08 3.08h.84v.84h-.84zM2.08 2.08h.84v.84h-.84z"/><rect fill="#fff" x="1.95" y="0.95" width="1.1" height="1.1" rx=".2"/></svg><b>Castle Walls</b><span>60 tiles</span></li>
+<li><svg viewBox="0 0 15 15" aria-hidden="true"><path fill="#ff5a70" d="M3.08 2.08h.84v.84h-.84zM4.08 2.08h.84v.84h-.84zM5.08 2.08h.84v.84h-.84zM6.08 2.08h.84v.84h-.84zM7.08 2.08h.84v.84h-.84zM8.08 2.08h.84v.84h-.84zM9.08 2.08h.84v.84h-.84zM10.08 2.08h.84v.84h-.84zM11.08 2.08h.84v.84h-.84zM12.08 2.08h.84v.84h-.84zM12.08 3.08h.84v.84h-.84zM12.08 4.08h.84v.84h-.84zM11.08 4.08h.84v.84h-.84zM10.08 4.08h.84v.84h-.84zM9.08 4.08h.84v.84h-.84zM8.08 4.08h.84v.84h-.84zM7.08 4.08h.84v.84h-.84z"/><path fill="#5c9bff" d="M6.08 4.08h.84v.84h-.84zM5.08 4.08h.84v.84h-.84zM4.08 4.08h.84v.84h-.84zM4.08 5.08h.84v.84h-.84zM4.08 6.08h.84v.84h-.84zM5.08 6.08h.84v.84h-.84zM6.08 6.08h.84v.84h-.84zM7.08 6.08h.84v.84h-.84zM8.08 6.08h.84v.84h-.84zM9.08 6.08h.84v.84h-.84zM10.08 6.08h.84v.84h-.84zM11.08 6.08h.84v.84h-.84zM12.08 6.08h.84v.84h-.84zM12.08 7.08h.84v.84h-.84zM12.08 8.08h.84v.84h-.84zM11.08 8.08h.84v.84h-.84zM10.08 8.08h.84v.84h-.84zM9.08 8.08h.84v.84h-.84z"/><path fill="#ffc93d" d="M8.08 8.08h.84v.84h-.84zM7.08 8.08h.84v.84h-.84zM6.08 8.08h.84v.84h-.84zM5.08 8.08h.84v.84h-.84zM4.08 8.08h.84v.84h-.84zM4.08 9.08h.84v.84h-.84zM4.08 10.08h.84v.84h-.84zM5.08 10.08h.84v.84h-.84zM6.08 10.08h.84v.84h-.84zM7.08 10.08h.84v.84h-.84zM8.08 10.08h.84v.84h-.84zM9.08 10.08h.84v.84h-.84zM10.08 10.08h.84v.84h-.84zM11.08 10.08h.84v.84h-.84zM12.08 10.08h.84v.84h-.84zM12.08 11.08h.84v.84h-.84zM12.08 12.08h.84v.84h-.84zM11.08 12.08h.84v.84h-.84z"/><path fill="#2fd6a2" d="M10.08 12.08h.84v.84h-.84zM9.08 12.08h.84v.84h-.84zM8.08 12.08h.84v.84h-.84zM7.08 12.08h.84v.84h-.84zM6.08 12.08h.84v.84h-.84zM5.08 12.08h.84v.84h-.84zM4.08 12.08h.84v.84h-.84zM3.08 12.08h.84v.84h-.84zM2.08 12.08h.84v.84h-.84zM2.08 11.08h.84v.84h-.84zM2.08 10.08h.84v.84h-.84zM2.08 9.08h.84v.84h-.84zM2.08 8.08h.84v.84h-.84zM2.08 7.08h.84v.84h-.84zM2.08 6.08h.84v.84h-.84zM2.08 5.08h.84v.84h-.84zM2.08 4.08h.84v.84h-.84zM2.08 3.08h.84v.84h-.84z"/><rect fill="#fff" x="1.95" y="1.95" width="1.1" height="1.1" rx=".2"/></svg><b>The Long Coil</b><span>72 tiles</span></li>
+</ul>
+  </div>
+  <div class="in pair">
+    <a class="shot" href="/flagship/pc-heart.webp"><img src="/flagship/pc-heart.webp" width="1446" height="900" loading="lazy" alt="A heart-shaped board of 62 tiles drawn on the grid, closed and ready to play"></a>
+    <div><h3>If it joins up, you can race round it</h3><p>Drag a path round the grid and watch the lands and merchants fill in as you go. When you get back to the start, it glows gold. Tap it and you're playing on the thing you just drew.</p><p>A heart, a castle, a very long snake. There are three sizes, and the biggest is called Ridiculous, because it is. Every board has a short code if you want to inflict yours on a friend.</p></div>
+  </div>
+</section>
+
+<div class="edge merchant" aria-hidden="true"></div>
+<section class="band ameth" id="story" data-stop aria-labelledby="story-h">
+  <div class="in tale">
+    <div>
+      <h2 id="story-h">Felix's Journal</h2>
+      <p>Your older brother Felix trained for years to win the Emberglass Circuit. Then he fell ill. So you're entering in his place, with his crystal piece, his battered journal, and no real idea what you're doing.</p>
+      <p>Story mode is six short chapters set in the world of Aldmere. Each one teaches you one part of the game by making you do it, with Felix scribbling in the margins. Losing a lesson costs nothing. He'll only be a bit smug about it.</p>
+      <p>Not one for stories? Pick Jump in, have one practice fight, and go straight into a ten-round starter circuit.</p>
+    </div>
+    <blockquote>
+      <p>Little one,</p>
+      <p>If you're reading this, you've nicked my journal again. Fine. Keep it. The dice don't care how badly you want it. Roll, move, breathe.</p>
+      <p>And when the ley pulls you in, move first, then hit. Don't stand there swinging at air like you did at the harvest fair. Everyone saw.</p>
+      <cite>Felix</cite>
+    </blockquote>
+    <a class="shot ph" href="/flagship/ph-story.webp"><img src="/flagship/ph-story.webp" width="624" height="1350" loading="lazy" alt="The Story screen on a phone: Felix's Journal and its chapters, from First Steps onwards"></a>
+  </div>
+</section>
+
+<section class="band ameth deep" id="modes" data-stop aria-labelledby="modes-h">
+  <div class="in">
+    <div class="lead"><h2 id="modes-h">When thirty rounds isn't enough</h2>
+    <p>Or when it's far too many. There's plenty to do with ten minutes, and plenty more for a hero you've grown fond of.</p></div>
+  </div>
+  <a class="shot full" href="/flagship/pc-arena.webp"><img src="/flagship/pc-arena.webp" width="1600" height="900" loading="lazy" alt="The Colosseum on a big screen: a Guardian lined up against a group of foes, with Practice, Cups, Gauntlet and Hall along the top"></a>
+  <div class="in">
+    <dl class="modes">
+      <div><dt>The Daily Circuit</dt><dd>Ten rounds, one boss, and the same board, rivals and luck for everyone that day. Replay it as often as you like. Only your best run counts.</dd></div>
+      <div><dt>The Colosseum</dt><dd>Practise any fight with any class, level and gear, with nothing at stake. Or enter your own hero for the Bronze, Silver and Crystal Cups.</dd></div>
+      <div><dt>The Gauntlet</dt><dd>Ten fights, each with its own challenge, like landing the first hit. Cash out whenever you want. Fall, and you leave with nothing. This is where signature weapons begin.</dd></div>
+      <div><dt>Circuit+</dt><dd>Finish the game with a level 30 hero and go again, tougher and better paid, up to five times over.</dd></div>
+      <div><dt>The Hall of Heroes</dt><dd>Retire a hero and they live on in the Hall with their gear, their gems and their habits. Duel them, or hold a tournament between them and just watch.</dd></div>
+      <div><dt>Achievements</dt><dd>Each one earns your hero a title to wear. A few are secrets, and the game won't tell you what they're for.</dd></div>
+    </dl>
+  </div>
+  <div class="phones" tabindex="0" role="region" aria-label="More screens on a phone">
+    <a class="shot ph" href="/flagship/ph-heroes.webp"><img src="/flagship/ph-heroes.webp" width="624" height="1350" loading="lazy" alt="The Heroes screen on a phone with a level 20 Guardian"><span>A level 20 Guardian, looking pleased</span></a>
+    <a class="shot ph" href="/flagship/ph-rivals.webp"><img src="/flagship/ph-rivals.webp" width="624" height="1350" loading="lazy" alt="The Rivals screen on a phone, showing each rival's deck, health, duel gauge and grudges"><span>Know who's holding a grudge</span></a>
+    <a class="shot ph" href="/flagship/ph-board.webp"><img src="/flagship/ph-board.webp" width="624" height="1350" loading="lazy" alt="The Grand Circuit on a phone on round 12 of 30"><span>The whole board fits under your thumb</span></a>
+    <a class="shot ph" href="/flagship/ph-heart.webp"><img src="/flagship/ph-heart.webp" width="624" height="1350" loading="lazy" alt="A heart-shaped board being drawn on a phone"><span>Drawn with one finger</span></a>
+  </div>
+</section>
+
+<section class="finale" id="play" data-stop aria-labelledby="play-h">
+  <img class="finale-art" src="/flagship/board.webp" width="1600" height="900" loading="lazy" alt="A floating crystal board at dusk, a crystal spire glowing at its heart, with dice and cards drifting round it">
+  <div class="finale-t">
+    <h2 id="play-h">Back at the start. Your roll.</h2>
+    <p>Free, with no ads, no account and nothing to buy. It saves on your own device and plays offline once it's installed.</p>
+    <div class="go">
+      <a class="gem gold" href="https://kralnugames.com/crystal-circuit/">Play free in your browser</a>
+      <a class="gem" href="https://kralnugames.com/crystal-circuit/download.html">Get the app</a>
+    </div>
+    <dl class="plat">
+      <div><dt>Browser</dt><dd>Phone, tablet or computer</dd></div>
+      <div><dt>Windows</dt><dd>10 and 11, 64-bit</dd></div>
+      <div><dt>Mac</dt><dd>macOS 13 or newer</dd></div>
+      <div><dt>Android</dt><dd>7.0 or newer</dd></div>
+      <div><dt>Linux</dt><dd>.deb or AppImage</dd></div>
+    </dl>
+    <p class="wipnote">Crystal Circuit is still being built, and it changes a lot. If something's broken, or you've had a good idea, there's a Review button in the game, or email <a href="mailto:hello@kralnugames.com">hello@kralnugames.com</a>.</p>
+  </div>
+</section>
+
+<div class="wrap tail">
+  <section id="news" aria-labelledby="news-h" data-games="Crystal Circuit" data-show="1" hidden>
+    <div class="sec-h"><h2 id="news-h">News from the circuit</h2></div>
+    <div class="news-list" id="news-list"></div>
+  </section>
+  <div class="kofi">
+    <div>
+      <h2>Enjoying the game?</h2>
+      <p>You can support Kralnu Games on Ko-fi. Everything stays free either way.</p>
+    </div>
+    <a class="btn gold" href="https://ko-fi.com/kralnu90" target="_blank" rel="noopener">☕ ko-fi.com/kralnu90</a>
+  </div>
+  <p class="cred">Ideas, design and testing by Kris. Built with Claude, an AI by Anthropic. Art and imagery with Gemini, an AI by Google. Produced with Muse, an AI by Meta. Every screenshot on this page is from the game itself.</p>
+  <footer>
+    <span>© 2026 kralnu90. Made by Kris, built with Claude.</span>
+    <nav aria-label="Footer"><a href="/">Home</a><a href="/play/">Fun games</a><a href="/learn/">Learn to code</a><a href="/kids/">For kids</a><a href="/apps/">Apps</a><a href="/wip/">Work in progress</a><a href="/dev/">Meet the dev</a><a href="mailto:hello@kralnugames.com">hello@kralnugames.com</a><a href="https://github.com/kralnu90" target="_blank" rel="noopener">GitHub</a><a href="https://ko-fi.com/kralnu90" target="_blank" rel="noopener">Ko-fi</a></nav>
+  </footer>
+</div>
+</main>
+
+<dialog class="big" id="big" aria-label="Screenshot"><button type="button" id="bigX">Close</button><img id="bigI" src="data:," alt=""></dialog>
+
+<script src="/news.js?v=11"></script>
+<script src="/flagship/flagship.js?v=1"></script>
+</body>
+</html>

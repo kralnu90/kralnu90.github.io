@@ -25,6 +25,7 @@ Apps:
 - `index.html` — front page: three doorways, all news, about
 - `play/` — fun games (Fairway Tales, Tight Lines, Solaris Gambit, Metropolitan Misadventure, The Grand Tabletop Compendium, Brick by Brick, Anvil & Ember)
 - `learn/` — learn-to-code games (Python Kitchen, Garage Code, Python Quest, Terminal Apprentice)
+- `flagship/` — the full-page tour of Crystal Circuit, with its own `flagship.css` and `flagship.js`. Art, tiles, cards and screenshots are copies from the crystal-circuit repo (v1.38.0), so retake them when the game's look changes
 - `kids/` — games for young children (Peekaboo Meadow)
 - `apps/` — handy non-game apps (What's For Dinner?, Leonida Map)
 - `site.css` — shared styles; each section sets its own theme with a body class (`play`, `learn`, `kids`, `apps`)

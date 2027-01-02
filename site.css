@@ -570,3 +570,14 @@ body.apps .parents h2{color:var(--chalk)} body.apps .parents p{color:var(--mist)
 .ae .latest{border-left-color:#ff8a2b;color:#efdfc6}
 .change.ae{background:linear-gradient(150deg,rgba(44,36,33,.92),rgba(18,14,13,.92))} .change.ae h4{color:#ff8a2b}
 .qp.ae{--qa:#3a2a22;--qb:#120e0d;--qc:#ff8a2b}
+
+/* Flagship feature on the home page: full-width, leads to /flagship/ (that page has its own styles in flagship/flagship.css) */
+.flagship{position:relative;display:block;overflow:hidden;background:#0b1040;color:#fff;text-decoration:none;border-block:1px solid #33429a}
+.flagship img{display:block;width:100%;height:clamp(300px,42vw,620px);object-fit:cover;object-position:50% 42%}
+.flagship div{position:absolute;inset:auto 0 0;padding:90px 20px 28px;text-align:center;background:linear-gradient(transparent,rgba(11,16,64,.9) 62%)}
+.flagship h2{font:700 clamp(36px,7vw,84px)/1 "Cinzel",Georgia,serif;text-shadow:0 0 26px rgba(127,196,255,.8)}
+.flagship p{margin:10px auto 16px;font-size:clamp(16px,2vw,20px);max-width:44ch}
+.flagship .btn{background:#ffd15a;border-color:#ffd15a;color:#1a1200}
+.flagship:hover .btn{filter:brightness(1.1)}
+.flagship:focus-visible{outline:3px solid #ffd15a;outline-offset:-4px}
+@media (max-width:600px){.flagship img{height:66vw}.flagship div{position:relative;margin-top:-54px;padding:40px 20px 24px;background:linear-gradient(transparent,#0b1040 46px)}}
